@@ -26,32 +26,34 @@
 
 Сохранены: BUILDING. Удалены по прямому запросу пользователя: fid, ADDR_CITY, A_STRT, A_SBRB, A_HSNMBR, A_PLACE, A_PSTCD, B_LEVELS, NAME, NAME_EN, NAME_RU, OSM_TYPE, OSM_ID, AREA, levels_real, levels_note, Наименование организации, Численность сотрудников, Группа_дома, Учетный_контур, Адрес_уточненный, Источник_привязки. Связь со строками и исходными идентификаторами: reports/basemap-buildings-source-map-v1.0.0.csv.
 
-Рабочий файл: [GeoJSON](current/basemap-buildings__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 46630}.
+Рабочий файл: [GeoJSON](current/подложки/basemap-buildings__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 46630}.
 
 ### green-zones
 
 Сохранены: нет. Удалены по прямому запросу пользователя: fid, NATURAL, LANDUSE, LEAF_TYPE, LEAF_CYCLE, NAME, NAME_EN, NAME_RU, OSM_TYPE, OSM_ID, MAN_MADE, LEISURE, AMENITY, OFFICE, SHOP, TOURISM, SPORT, layer, path. Связь со строками и исходными идентификаторами: reports/basemap-green-zones-source-map-v1.0.0.csv.
 
-Рабочий файл: [GeoJSON](current/basemap-green-zones__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 4831}.
+Рабочий файл: [GeoJSON](current/подложки/basemap-green-zones__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 4831}.
 
 ### highway
 
 Сохранены: нет. Удалены по прямому запросу пользователя: fid, NAME, NAME_EN, NAME_RU, REF, HIGHWAY, ONEWAY, BRIDGE, TUNNEL, MAXSPEED, LANES, WIDTH, SURFACE, OSM_TYPE, OSM_ID. Связь со строками и исходными идентификаторами: reports/basemap-highway-source-map-v1.0.0.csv.
 
-Рабочий файл: [GeoJSON](current/basemap-highway__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiLineString': 13062}.
+Рабочий файл: [GeoJSON](current/подложки/basemap-highway__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiLineString': 13062}.
 
 ### vegetation
 
 Сохранены: нет. Удалены по прямому запросу пользователя: fid, NATURAL, LANDUSE, LEAF_TYPE, LEAF_CYCLE, NAME, NAME_EN, NAME_RU, OSM_TYPE, OSM_ID. Связь со строками и исходными идентификаторами: reports/basemap-vegetation-source-map-v1.0.0.csv.
 
-Рабочий файл: [GeoJSON](current/basemap-vegetation__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 3607}.
+Рабочий файл: [GeoJSON](current/подложки/basemap-vegetation__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 3607}.
 
 ### water
 
 Сохранены: нет. Удалены по прямому запросу пользователя: fid, NAME, NAME_EN, NAME_RU, NATURAL, WATERWAY, WETLAND, OSM_TYPE, OSM_ID, fid_2, x, y. Связь со строками и исходными идентификаторами: reports/basemap-water-source-map-v1.0.0.csv.
 
-Рабочий файл: [GeoJSON](current/basemap-water__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 319}.
+Рабочий файл: [GeoJSON](current/подложки/basemap-water__spb__v1.0.0__clean.geojson); рядом одноимённый QML. Геометрии: {'MultiPolygon': 319}.
 
 ## Проверки
 
 Проверены SHA-256 всех исходников и копий, повторное чтение всех GeoJSON/QML, количество объектов, точное равенство исходных геометрий/CRS/порядка и BUILDING, пустота остальных атрибутов и совпадение renderer XML. Топология, геометрическая валидность и достоверность категорий не проверялись. Полная исходная и рабочая схемы, размеры, хеши — [отчёт](reports/basemap-v1.0.0.json).
+
+Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Остальные аналитические слои остаются непосредственно в current/.

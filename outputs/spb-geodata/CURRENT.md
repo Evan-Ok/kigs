@@ -4,11 +4,11 @@
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
-| basemap-buildings | [basemap-buildings__spb__v1.0.0__clean.geojson](current/basemap-buildings__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-buildings__spb__v1.0.0.geojson) | Подложка; 46630 объектов; только BUILDING; рядом QML, BASEMAP.md |
-| basemap-green-zones | [basemap-green-zones__spb__v1.0.0__clean.geojson](current/basemap-green-zones__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-green-zones__spb__v1.0.0.geojson) | Подложка; 4831 объектов; без атрибутов; рядом QML, BASEMAP.md |
-| basemap-highway | [basemap-highway__spb__v1.0.0__clean.geojson](current/basemap-highway__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-highway__spb__v1.0.0.geojson) | Подложка; 13062 объектов; без атрибутов; рядом QML, BASEMAP.md |
-| basemap-vegetation | [basemap-vegetation__spb__v1.0.0__clean.geojson](current/basemap-vegetation__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-vegetation__spb__v1.0.0.geojson) | Подложка; 3607 объектов; без атрибутов; рядом QML, BASEMAP.md |
-| basemap-water | [basemap-water__spb__v1.0.0__clean.geojson](current/basemap-water__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-water__spb__v1.0.0.geojson) | Подложка; 319 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-buildings | [basemap-buildings__spb__v1.0.0__clean.geojson](current/подложки/basemap-buildings__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-buildings__spb__v1.0.0.geojson) | Подложка; 46630 объектов; только BUILDING; рядом QML, BASEMAP.md |
+| basemap-green-zones | [basemap-green-zones__spb__v1.0.0__clean.geojson](current/подложки/basemap-green-zones__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-green-zones__spb__v1.0.0.geojson) | Подложка; 4831 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-highway | [basemap-highway__spb__v1.0.0__clean.geojson](current/подложки/basemap-highway__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-highway__spb__v1.0.0.geojson) | Подложка; 13062 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-vegetation | [basemap-vegetation__spb__v1.0.0__clean.geojson](current/подложки/basemap-vegetation__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-vegetation__spb__v1.0.0.geojson) | Подложка; 3607 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-water | [basemap-water__spb__v1.0.0__clean.geojson](current/подложки/basemap-water__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-water__spb__v1.0.0.geojson) | Подложка; 319 объектов; без атрибутов; рядом QML, BASEMAP.md |
 | streets-without-embankments-spb-center | [streets-without-embankments__spb-center__v1.0.0__clean.geojson](current/streets-without-embankments__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/streets-without-embankments__spb-center__v1.0.0.geojson) | 1654 сегмента; 17 без геометрии, дубль линии, короткие части; ширины оценочные, STR-001. STREETS.md |
 | courtyard-areas-spb-center | [courtyard-areas__spb-center__v2.1.0__clean.geojson](current/courtyard-areas__spb-center__v2.1.0__clean.geojson) | [2.1.0](layers/courtyard-areas__spb-center__v2.1.0.geojson) | 2 560 дворов; правки пользователя сохранены, добавлен is_historical по жилым зданиям до 1925 (строго). См. COURTYARD_AREAS.md |
 | building-blocks-spb-center | [building-blocks__spb-center__v1.0.0__clean.geojson](current/building-blocks__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/building-blocks__spb-center__v1.0.0.geojson) | 302 квартала по линии застройки, block_id; CRS84; 4 невалидных контура, см. BUILDING_BLOCKS.md |
@@ -47,3 +47,5 @@
 Наличие файла в current не означает завершённости всех проверок. Ограничения остаются в таблице и документации соответствующих слоёв; задачи — TODO.md. История прежних версий и их контрольные суммы — CATALOG.md, CHANGELOG.md, reports/.
 
 Сотрудники и организации добавлены в buildings-enriched 3.2.0; исходный файл ingest-0011, метод и ограничения BUILDING_EMPLOYMENT.md.
+
+Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Остальные аналитические слои остаются непосредственно в current/.
