@@ -104,3 +104,5 @@
 Сотрудники и организации добавлены в buildings-enriched 3.2.0: [источник и метод](BUILDING_EMPLOYMENT.md).
 
 Улицы без набережных — streets-without-embankments 1.0.0: [схема и ограничения](STREETS.md).
+
+Облегчённая подложка (пять слоёв basemap-* и QML): [BASEMAP.md](BASEMAP.md). Только для отображения; аналитические слои остаются отдельными.

@@ -330,3 +330,7 @@ JSON читается. Найдены две соседние повторяющ
 ## Поступление 0012 — улицы без набережных, 2026-12-11
 
 Исходник `streets_without_embankments.geojson` (1452300 байт), архив `originals/ingest-0012/streets_without_embankments.geojson`, SHA-256 `3c940d5446fdede3e516caf74aac49eb37d8e301953376aab3b84c255689609b`. Рабочая версия [1.0.0](current/streets-without-embankments__spb-center__v1.0.0__clean.geojson), сохранённая `layers/streets-without-embankments__spb-center__v1.0.0.geojson`, SHA-256 `cbf3c5abfb92b4dc22a7707c36a0d3c9a6773c0eac183aacbcc5629262e35628`. 1654 записи, 1637 линий и 17 без геометрии; CRS84; исходный segment_id сохранён. Источник/дата неизвестны. Геометрии и оставленные атрибуты не изменены. Схема, ограничения и отчёты — [STREETS.md](STREETS.md); STR-001. Входящая копия удаляется только после регистрации и проверки архивного хеша.
+
+## Поступление 0013 — облегчённая подложка, 2026-12-11
+
+Пять GeoJSON и пять QML сохранены в originals/ingest-0013. Пять отдельных слоёв basemap-* версии 1.0.0 добавлены в current/layers. У зданий только BUILDING, у остальных properties пустые; координаты не менялись. Подробные схемы, соответствия и размеры: [BASEMAP.md](BASEMAP.md), хеши каждого исходника и версии: reports/basemap-v1.0.0.json. Рабочие QML сохраняют renderer, подписи отключены из-за удаления атрибутов. Аналитические слои не затронуты.

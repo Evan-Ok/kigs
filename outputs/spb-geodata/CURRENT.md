@@ -1,9 +1,14 @@
 # Актуальный рабочий набор
 
-Обновлено 2026-12-11. В `current/` — по одной актуальной версии каждого из девяти слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+Обновлено 2026-12-11. В `current/` — по одной актуальной версии каждого из четырнадцати слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
+| basemap-buildings | [basemap-buildings__spb__v1.0.0__clean.geojson](current/basemap-buildings__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-buildings__spb__v1.0.0.geojson) | Подложка; 46630 объектов; только BUILDING; рядом QML, BASEMAP.md |
+| basemap-green-zones | [basemap-green-zones__spb__v1.0.0__clean.geojson](current/basemap-green-zones__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-green-zones__spb__v1.0.0.geojson) | Подложка; 4831 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-highway | [basemap-highway__spb__v1.0.0__clean.geojson](current/basemap-highway__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-highway__spb__v1.0.0.geojson) | Подложка; 13062 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-vegetation | [basemap-vegetation__spb__v1.0.0__clean.geojson](current/basemap-vegetation__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-vegetation__spb__v1.0.0.geojson) | Подложка; 3607 объектов; без атрибутов; рядом QML, BASEMAP.md |
+| basemap-water | [basemap-water__spb__v1.0.0__clean.geojson](current/basemap-water__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-water__spb__v1.0.0.geojson) | Подложка; 319 объектов; без атрибутов; рядом QML, BASEMAP.md |
 | streets-without-embankments-spb-center | [streets-without-embankments__spb-center__v1.0.0__clean.geojson](current/streets-without-embankments__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/streets-without-embankments__spb-center__v1.0.0.geojson) | 1654 сегмента; 17 без геометрии, дубль линии, короткие части; ширины оценочные, STR-001. STREETS.md |
 | courtyard-areas-spb-center | [courtyard-areas__spb-center__v2.1.0__clean.geojson](current/courtyard-areas__spb-center__v2.1.0__clean.geojson) | [2.1.0](layers/courtyard-areas__spb-center__v2.1.0.geojson) | 2 560 дворов; правки пользователя сохранены, добавлен is_historical по жилым зданиям до 1925 (строго). См. COURTYARD_AREAS.md |
 | building-blocks-spb-center | [building-blocks__spb-center__v1.0.0__clean.geojson](current/building-blocks__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/building-blocks__spb-center__v1.0.0.geojson) | 302 квартала по линии застройки, block_id; CRS84; 4 невалидных контура, см. BUILDING_BLOCKS.md |
@@ -20,6 +25,11 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
+| basemap-buildings__spb__v1.0.0__clean.geojson | 46630 | `6532dc7a865e571206de236fc17890778786ccf6127e89839c170439d175e028` |
+| basemap-green-zones__spb__v1.0.0__clean.geojson | 4831 | `d37df6250363feaae9c7cb65669ed1357a074a1aefd98d93802988ca80dd9afa` |
+| basemap-highway__spb__v1.0.0__clean.geojson | 13062 | `e2d924dc0effffae7a729b98336b504bda66f68ff2b066d3a7bd6a91d1fff16c` |
+| basemap-vegetation__spb__v1.0.0__clean.geojson | 3607 | `b33d53ed4e5e58bc0241d183ea6b35e1bdc33301a473b065dc1ac414fa6e0370` |
+| basemap-water__spb__v1.0.0__clean.geojson | 319 | `6535ec642ff42042421a9d119c9fdd3530096522e53d942a384e7b094e47abe9` |
 | streets-without-embankments__spb-center__v1.0.0__clean.geojson | 1654 | `cbf3c5abfb92b4dc22a7707c36a0d3c9a6773c0eac183aacbcc5629262e35628` |
 | analysis-boundary__spb-center__v1.0.0__clean.geojson | 1 | `e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228` |
 | building-blocks__spb-center__v1.0.0__clean.geojson | 302 | `deaaff9d4eccd8d5082b65f8fd042ef865ed008835581efea161e45f425f3294` |
