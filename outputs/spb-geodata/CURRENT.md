@@ -4,7 +4,7 @@
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
-| poi-nextgis | [poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson](current/poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson) | [1.0.0](layers/poi-nextgis__spb-center-plus-1km__v1.0.0.geojson) | Точки внутри территории + 1 км; атрибуты источника сохранены; POI_NEXTGIS.md |
+| poi-nextgis | [poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson](current/poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson) | [1.1.0](layers/poi-nextgis__spb-center-plus-1km__v1.1.0.geojson) | 15830 тематических POI для анализа конфликтности; группы и основания отбора; территория + 1 км; POI_NEXTGIS.md |
 | analysis-buffer-1km | [analysis-buffer-1km__spb-center__v1.0.0__clean.geojson](current/analysis-buffer-1km__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/analysis-buffer-1km__spb-center__v1.0.0.geojson) | Положительный метрический буфер 1000 м; не пешая доступность; POI_NEXTGIS.md |
 | basemap-buildings | [basemap-buildings__spb__v1.0.0__clean.geojson](current/подложки/basemap-buildings__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-buildings__spb__v1.0.0.geojson) | Подложка; 46630 объектов; только BUILDING; рядом QML, BASEMAP.md |
 | basemap-green-zones | [basemap-green-zones__spb__v1.0.0__clean.geojson](current/подложки/basemap-green-zones__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-green-zones__spb__v1.0.0.geojson) | Подложка; 4831 объектов; без атрибутов; рядом QML, BASEMAP.md |
@@ -27,7 +27,7 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
-| poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson | 24981 | `467b67af39e964420bad41cf3800ff3a246067fe14dc5b1ae03d368f39368bbc` |
+| poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson | 15830 | `aabf6c6e1ed72152f674957f5fc23805c058653ed0638cbb034d1c3b2c6ebcea` |
 | analysis-buffer-1km__spb-center__v1.0.0__clean.geojson | 1 | `74764b167a75614c5df3cd4768f5e8ec8ed10abcf5bd8c47931ae095dc8d3452` |
 | basemap-buildings__spb__v1.0.0__clean.geojson | 46630 | `6532dc7a865e571206de236fc17890778786ccf6127e89839c170439d175e028` |
 | basemap-green-zones__spb__v1.0.0__clean.geojson | 4831 | `d37df6250363feaae9c7cb65669ed1357a074a1aefd98d93802988ca80dd9afa` |
@@ -53,3 +53,5 @@
 Сотрудники и организации добавлены в buildings-enriched 3.2.0; исходный файл ingest-0011, метод и ограничения BUILDING_EMPLOYMENT.md.
 
 Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Остальные аналитические слои остаются непосредственно в current/.
+
+Временное исключение 2026-12-11: старый current/poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson удерживается приложением (WinError 32). Актуальна только 1.1.0. После освобождения убрать старую рабочую копию, сверив SHA-256 с layers/1.0.0; архивную версию не удалять. Не закрывать приложение принудительно.

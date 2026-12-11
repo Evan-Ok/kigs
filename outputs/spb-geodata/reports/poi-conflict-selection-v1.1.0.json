@@ -1,0 +1,157 @@
+{
+  "version": "1.1.0",
+  "source_version": "1.0.0",
+  "source_sha256": "467b67af39e964420bad41cf3800ff3a246067fe14dc5b1ae03d368f39368bbc",
+  "clean_sha256": "aabf6c6e1ed72152f674957f5fc23805c058653ed0638cbb034d1c3b2c6ebcea",
+  "before": 24981,
+  "selected": 15830,
+  "excluded": 9151,
+  "primary_groups": {
+    "Транспорт и автосервис": 345,
+    "Культура и посещение": 423,
+    "Общепит": 2487,
+    "Размещение": 860,
+    "Ночная жизнь": 640,
+    "Социальные объекты": 1396,
+    "Коммерция и учреждения": 8449,
+    "Сбор отходов": 807,
+    "Спорт и досуг": 423
+  },
+  "all_groups_non_additive": {
+    "Транспорт и автосервис": 345,
+    "Культура и посещение": 424,
+    "Общепит": 2487,
+    "Размещение": 861,
+    "Ночная жизнь": 640,
+    "Социальные объекты": 1396,
+    "Коммерция и учреждения": 8770,
+    "Сбор отходов": 807,
+    "Спорт и досуг": 426
+  },
+  "explicit_rules": {
+    "Ночная жизнь": {
+      "AMENITY": "bar pub nightclub hookah_lounge stripclub karaoke_box"
+    },
+    "Общепит": {
+      "AMENITY": "cafe restaurant fast_food food_court ice_cream bakery"
+    },
+    "Размещение": {
+      "TOURISM": "hotel hostel apartment guest_house motel",
+      "AMENITY": "hostel love_hotel student_accommodation"
+    },
+    "Социальные объекты": {
+      "AMENITY": "pharmacy doctors dentist clinic hospital kindergarten childcare school college university social_facility language_school training music_school driving_school dancing_school library community_centre research_institute",
+      "OFFICE": "educational_institution university tutoring library research"
+    },
+    "Культура и посещение": {
+      "AMENITY": "theatre cinema arts_centre events_venue exhibition_centre place_of_worship",
+      "TOURISM": "museum gallery attraction aquarium theme_park zoo viewpoint",
+      "OFFICE": "theatre museum"
+    },
+    "Спорт и досуг": {
+      "LEISURE": "playground fitness_centre dance escape_game sauna fitness_station sports_centre pitch swimming_pool amusement_arcade sports_hall dog_park indoor_play bandstand tanning_salon bowling_alley ice_rink marina busking_spot",
+      "AMENITY": "dojo spa dive_centre studio rehearsal_studio music_rehearsal_place busking_spot"
+    },
+    "Транспорт и автосервис": {
+      "AMENITY": "parking parking_entrance motorcycle_parking ferry_terminal fuel car_wash vehicle_inspection car_rental",
+      "SHOP": "car_repair motorcycle_repair tyres car car_parts motorcycle"
+    },
+    "Сбор отходов": {
+      "AMENITY": "waste_disposal recycling"
+    },
+    "Коммерция и учреждения": {
+      "AMENITY": "bank post_office parcel_locker post_locker marketplace internet_cafe veterinary veterinary_pharmacy coworking_space bureau_de_change payment_centre animal_boarding printing_establishment money_transfer credit_union police courthouse townhall fire_station rescue_station customs"
+    }
+  },
+  "additional_rules": {
+    "SHOP": "any nonempty token except inactive",
+    "OFFICE": "any nonempty token except inactive",
+    "SPORT": "any nonempty token except inactive",
+    "inactive_tokens": [
+      "abandoned",
+      "closed",
+      "disused",
+      "fixme",
+      "no",
+      "none",
+      "vacant"
+    ]
+  },
+  "excluded_tag_counts_non_additive": {
+    "MAN_MADE=surveillance": 440,
+    "AMENITY=atm": 347,
+    "AMENITY=post_box": 104,
+    "MAN_MADE=guard_stone": 12,
+    "AMENITY=toilets": 92,
+    "AMENITY=fountain": 32,
+    "TOURISM=artwork": 401,
+    "AMENITY=bench": 3486,
+    "AMENITY=waste_basket": 2400,
+    "SHOP=vacant": 16,
+    "AMENITY=clock": 71,
+    "MAN_MADE=address_plate": 4,
+    "MAN_MADE=obelisk": 7,
+    "MAN_MADE=chimney": 77,
+    "TOURISM=information": 81,
+    "AMENITY=bicycle_parking": 314,
+    "MAN_MADE=bombshelter": 1,
+    "AMENITY=security_booth": 1,
+    "AMENITY=telephone": 1,
+    "MAN_MADE=address_nameboard": 21,
+    "MAN_MADE=monitoring_station": 2,
+    "MAN_MADE=survey_point": 3,
+    "MAN_MADE=tower": 13,
+    "AMENITY=photo_booth": 14,
+    "AMENITY=payment_terminal": 35,
+    "AMENITY=vending_machine": 439,
+    "AMENITY=bicycle_rental": 6,
+    "LEISURE=picnic_table": 1,
+    "MAN_MADE=street_cabinet": 9,
+    "MAN_MADE=crane": 6,
+    "MAN_MADE=mineshaft": 1,
+    "AMENITY=smoking_area": 8,
+    "MAN_MADE=flagpole": 65,
+    "AMENITY=charging_station": 10,
+    "AMENITY=binoculars": 3,
+    "AMENITY=bell": 1,
+    "MAN_MADE=manhole": 200,
+    "MAN_MADE=works": 2,
+    "AMENITY=public_bookcase": 2,
+    "AMENITY=compressed_air": 3,
+    "MAN_MADE=cross": 2,
+    "MAN_MADE=mast": 6,
+    "MAN_MADE=ventilation_shaft": 15,
+    "AMENITY=shower": 1,
+    "MAN_MADE=water_tap": 1,
+    "MAN_MADE=planter": 363,
+    "TOURISM=trail_riding_station": 1,
+    "MAN_MADE=antenna": 1,
+    "SHOP=no": 1,
+    "AMENITY=luggage_locker": 2,
+    "AMENITY=fixme": 2,
+    "AMENITY=shelter": 5,
+    "LEISURE=outdoor_seating": 5,
+    "AMENITY=boat_storage": 1,
+    "MAN_MADE=advertising": 1,
+    "MAN_MADE=traffic_signals": 2,
+    "MAN_MADE=utility_pole": 6,
+    "AMENITY=lounger": 4,
+    "MAN_MADE=water_well": 1,
+    "MAN_MADE=plamber": 1,
+    "TOURISM=yes": 1,
+    "MAN_MADE=charge_point": 1
+  },
+  "checks": {
+    "all_retained_attributes_and_geometries_unchanged": true,
+    "unique_poi_id": true,
+    "current_layers_hash_equal": true
+  },
+  "limitations": [
+    "Functional relevance is not evidence or a score of conflict",
+    "Office includes administrative/public institutions, not only private businesses",
+    "No capacity, opening hours, noise, attendance or current operation verified",
+    "Multiple mapped nodes may refer to one establishment; no deduplication",
+    "Point-only source may omit establishments mapped as polygons",
+    "Primary group uses documented precedence; poi_groups records overlaps"
+  ]
+}
