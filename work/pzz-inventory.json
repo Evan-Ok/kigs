@@ -1,0 +1,182 @@
+{
+  "features": 744,
+  "fields": [
+    "zone"
+  ],
+  "invalid": [
+    {
+      "index": 2,
+      "reason": "Self-intersection[30.3675057416149 59.9476441060432]"
+    },
+    {
+      "index": 48,
+      "reason": "Self-intersection[30.3907972085839 59.9376138780352]"
+    },
+    {
+      "index": 143,
+      "reason": "Self-intersection[30.4021374359493 59.910296380971]"
+    },
+    {
+      "index": 144,
+      "reason": "Self-intersection[30.4034808293652 59.9147490134694]"
+    },
+    {
+      "index": 145,
+      "reason": "Self-intersection[30.4149688707077 59.8933212975428]"
+    },
+    {
+      "index": 146,
+      "reason": "Self-intersection[30.4280233757703 59.8938405074973]"
+    },
+    {
+      "index": 149,
+      "reason": "Self-intersection[30.4258184203698 59.9017873421093]"
+    },
+    {
+      "index": 151,
+      "reason": "Self-intersection[30.4080288402892 59.9122713557834]"
+    },
+    {
+      "index": 152,
+      "reason": "Self-intersection[30.4094505516224 59.896166936399]"
+    },
+    {
+      "index": 154,
+      "reason": "Self-intersection[30.4204916619475 59.8978383305282]"
+    },
+    {
+      "index": 158,
+      "reason": "Self-intersection[30.3980629909737 59.9082504963026]"
+    },
+    {
+      "index": 161,
+      "reason": "Self-intersection[30.3928023741071 59.9029395614401]"
+    },
+    {
+      "index": 162,
+      "reason": "Self-intersection[30.3971895846957 59.9114540976914]"
+    },
+    {
+      "index": 163,
+      "reason": "Self-intersection[30.3637474002841 59.9135045428164]"
+    },
+    {
+      "index": 164,
+      "reason": "Self-intersection[30.4004815684349 59.9172649145288]"
+    },
+    {
+      "index": 180,
+      "reason": "Self-intersection[30.4202406329583 59.8997503450125]"
+    },
+    {
+      "index": 181,
+      "reason": "Self-intersection[30.4166143863193 59.9056222344619]"
+    },
+    {
+      "index": 189,
+      "reason": "Self-intersection[30.3990262614138 59.9131170532358]"
+    },
+    {
+      "index": 201,
+      "reason": "Self-intersection[30.4213548545798 59.9041621800662]"
+    },
+    {
+      "index": 205,
+      "reason": "Self-intersection[30.4235747317938 59.902779421968]"
+    },
+    {
+      "index": 210,
+      "reason": "Self-intersection[30.4167212793506 59.8919801233247]"
+    },
+    {
+      "index": 222,
+      "reason": "Self-intersection[30.402322096554 59.897893539416]"
+    },
+    {
+      "index": 223,
+      "reason": "Self-intersection[30.3911849123426 59.8939279967789]"
+    },
+    {
+      "index": 450,
+      "reason": "Self-intersection[30.3091946184209 59.9183212879749]"
+    },
+    {
+      "index": 530,
+      "reason": "Self-intersection[30.3444634597271 59.9369591956977]"
+    },
+    {
+      "index": 646,
+      "reason": "Self-intersection[30.3101106982998 59.931628809515]"
+    },
+    {
+      "index": 655,
+      "reason": "Self-intersection[30.3083156736928 59.9242872546647]"
+    },
+    {
+      "index": 657,
+      "reason": "Self-intersection[30.3055325963634 59.9219370283963]"
+    },
+    {
+      "index": 659,
+      "reason": "Self-intersection[30.3110039 59.9234362]"
+    },
+    {
+      "index": 673,
+      "reason": "Self-intersection[30.3178536262375 59.9362520110887]"
+    },
+    {
+      "index": 681,
+      "reason": "Self-intersection[30.3240805048744 59.9350318750124]"
+    },
+    {
+      "index": 686,
+      "reason": "Ring Self-intersection[30.3219796 59.9310417]"
+    },
+    {
+      "index": 717,
+      "reason": "Self-intersection[30.3384859184116 59.9361474702253]"
+    },
+    {
+      "index": 718,
+      "reason": "Self-intersection[30.3384391999451 59.9361399204645]"
+    },
+    {
+      "index": 719,
+      "reason": "Self-intersection[30.3284689520379 59.9397520632956]"
+    },
+    {
+      "index": 727,
+      "reason": "Self-intersection[30.3287543596489 59.9417077431164]"
+    },
+    {
+      "index": 731,
+      "reason": "Ring Self-intersection[30.3236926 59.9384085]"
+    },
+    {
+      "index": 736,
+      "reason": "Ring Self-intersection[30.3288532146384 59.9405760552251]"
+    }
+  ],
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "source_sha256": "de6bcebb5a0d1fdadbc699a8f56f2b1fb46e4e528986cf585260d931414cfe81",
+  "coverage_percent": 78.74641593574539,
+  "outside_boundary_m2": 18028585.792719677,
+  "sum_overlap_m2": 51735.91363007948,
+  "zone_counts": {
+    "Общественно-деловая зона": 298,
+    "Жилые зоны": 143,
+    "Производственные зоны": 43,
+    "Зоны транспортной инфраструктуры": 28,
+    "Зоны инженерной инфраструктуры": 15,
+    "Зоны рекреационного назначения": 194,
+    "Зоны особого назначения": 13,
+    "Зона строительства": 8,
+    "Не указано": 1,
+    "Не определено": 1
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-01",
+  "version": "1.0.0",
+  "sha256": "247099fdf6a754d80838148ceed60203f5e76093b3e78d998ceecaca26a2855a",
+  "file_bytes": 25716180,
+  "current_path": "current/buildings-enriched__spb-center.geojson",
+  "version_path": "layers/buildings-enriched__spb-center__v1.0.0.geojson",
+  "reference_year": 2026,
+  "input_hashes": {
+    "osm": "3e2aac7083b694a408db8933530b2b5c45b8c33b23ffbd29864b6df77b2c5db4",
+    "ages": "836f1373340d110f2e50e1b72901ffcf7da9112c4f39cb9b4a9a147a7af13199"
+  },
+  "protected_existing_file_hashes": {
+    "inputs\\buildingAges.gpkg": "836f1373340d110f2e50e1b72901ffcf7da9112c4f39cb9b4a9a147a7af13199",
+    "outputs\\spb-geodata\\current\\analysis-boundary__spb-center.geojson": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228",
+    "outputs\\spb-geodata\\current\\buildings__spb-center.geojson": "01ac5203c2a919881f0bd36387ef8f60ccb67af558249351c53bb17a29062f90",
+    "outputs\\spb-geodata\\current\\station-buffers__spb-center.geojson": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+    "outputs\\spb-geodata\\current\\station-markers__spb-center.geojson": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+    "outputs\\spb-geodata\\layers\\analysis-boundary__spb-center__v1.0.0.geojson": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228",
+    "outputs\\spb-geodata\\layers\\buildings__spb-center__v1.0.0.geojson": "01ac5203c2a919881f0bd36387ef8f60ccb67af558249351c53bb17a29062f90",
+    "outputs\\spb-geodata\\layers\\station-buffers__spb-center__v1.0.0.geojson": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+    "outputs\\spb-geodata\\layers\\station-markers__spb-center__v1.0.0.geojson": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+    "outputs\\spb-geodata\\originals\\ingest-0004\\building_all.geojson": "3e2aac7083b694a408db8933530b2b5c45b8c33b23ffbd29864b6df77b2c5db4"
+  },
+  "all_existing_files_unchanged": true,
+  "exact_original_osm_geometry_and_order_preserved": true,
+  "age_original_left_in_inputs": true,
+  "counts": {
+    "osm_geometries_unchanged": 6297,
+    "ages_source_records": 5827,
+    "ages_source_records_with_effective_links": 5373,
+    "ages_source_records_without_effective_links": 454,
+    "osm_with_ages": 5655,
+    "osm_without_ages": 642,
+    "osm_with_year": 4592,
+    "osm_with_livingQuarters": 2251,
+    "is_living_known": 6297,
+    "positive_floors_before": 5850,
+    "positive_floors_after": 6110,
+    "invalid_osm_geometries_retained": 11,
+    "match_confidence": {
+      "high": 3267,
+      "medium": 1602,
+      "low": 786,
+      "none": 642
+    },
+    "floor_conflicts": 2200,
+    "records_with_complex_year_text": 1852,
+    "osm_with_multiple_ages": 160,
+    "is_living_false_to_true": 303,
+    "weighted_multiple_different_years": 59,
+    "osm_floor_gaps_filled": 260
+  },
+  "premises_count_balance": {
+    "source_total": 59901.0,
+    "allocated_to_osm_estimate": 58919.897011,
+    "unallocated_in_source_audit": 981.1029837977762,
+    "no_double_count_check_passed": true
+  },
+  "source_field_counts": {
+    "osm": 18,
+    "ages": 22,
+    "merged": 90
+  },
+  "field_names": [
+    "building_id",
+    "source_id",
+    "abandoned",
+    "addr2:housenumber",
+    "addr2:street",
+    "addr:housenumber",
+    "addr:postcode",
+    "addr:street",
+    "addr:street2",
+    "building",
+    "is_living",
+    "building:levels",
+    "record_origin",
+    "ages_record_count",
+    "ages_fids",
+    "ages_coverage",
+    "match_confidence",
+    "match_method",
+    "match_iou",
+    "apartment_evidence_coverage",
+    "isApartmentBuilding",
+    "is_living_conflict",
+    "is_living_source",
+    "levels_ages_weighted",
+    "levels_ages_min",
+    "levels_ages_max",
+    "levels_ages_coverage",
+    "levels_conflict",
+    "levels_source",
+    "construction_year_estimate",
+    "construction_year_min",
+    "construction_year_max",
+    "construction_year_text",
+    "year_coverage",
+    "construction_year_method",
+    "age_reference_year",
+    "age_years_estimate",
+    "livingQuarters",
+    "livingQuarters_method",
+    "livingQuarters_coverage",
+    "name",
+    "full_address",
+    "architect",
+    "architectural_style",
+    "history_source_urls",
+    "osm__id",
+    "osm__@id",
+    "osm__abandoned",
+    "osm__abandoned:building",
+    "osm__access",
+    "osm__addr2:housenumber",
+    "osm__addr2:street",
+    "osm__addr:city",
+    "osm__addr:country",
+    "osm__addr:housenumber",
+    "osm__addr:housenumber2",
+    "osm__addr:postcode",
+    "osm__addr:street",
+    "osm__addr:street2",
+    "osm__building",
+    "osm__type",
+    "osm__is_living",
+    "osm__building:levels",
+    "ages_records_json",
+    "ages__fid",
+    "ages__r_year_int",
+    "ages__r_name",
+    "ages__r_adress",
+    "ages__r_style",
+    "ages__r_url",
+    "ages__isApartmentBuilding",
+    "ages__livingQuarters",
+    "ages__r_floors",
+    "ages__city",
+    "ages__r_architect",
+    "ages__r_photo_url",
+    "ages__r_years_str",
+    "ages__r_mkrf",
+    "ages__r_wikipedia",
+    "ages__r_wikidata",
+    "ages__r_cw_url",
+    "ages__r_copyrights",
+    "ages__city_russian",
+    "ages__city_english",
+    "ages__area_python",
+    "ages__area_qgis",
+    "geometry_valid",
+    "geometry_issue",
+    "needs_review",
+    "review_reasons"
+  ],
+  "geometry_repairs_for_matching_only": [
+    {
+      "source": "osm",
+      "index": 1387,
+      "reason": "Too few points in geometry component[349797.419055862 6646588.2371694]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 1862,
+      "reason": "Ring Self-intersection[352204.687614959 6645947.92705549]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 2900,
+      "reason": "Too few points in geometry component[352201.383222492 6645938.48253735]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 2900,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4300,
+      "reason": "Too few points in geometry component[350774.715245268 6647387.40869026]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4300,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4302,
+      "reason": "Too few points in geometry component[350542.931168657 6647493.42265638]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4302,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4303,
+      "reason": "Ring Self-intersection[350550.225649489 6647515.26925593]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4311,
+      "reason": "Too few points in geometry component[350484.816478055 6648122.67210031]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4311,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4312,
+      "reason": "Self-intersection[350484.877345522 6648122.57575256]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4312,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4313,
+      "reason": "Too few points in geometry component[350495.958070256 6648130.12584446]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4313,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4314,
+      "reason": "Too few points in geometry component[350480.709015359 6648094.97733577]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4314,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    },
+    {
+      "source": "osm",
+      "index": 4973,
+      "reason": "Too few points in geometry component[348363.224193035 6646941.63002093]",
+      "use": "matching only; input geometry unchanged"
+    },
+    {
+      "source": "osm",
+      "index": 4973,
+      "reason": "No positive polygon area after validation",
+      "use": "excluded from matching; original feature retained"
+    }
+  ],
+  "methods": {
+    "metric_crs": "EPSG:32636",
+    "output_crs": "OGC:CRS84",
+    "primary_geometry": "exact original OSM geometry, no additions, clipping or repair",
+    "address_matching_used": false,
+    "candidate_gate": "accepted 1:1 anchor OR (OSM coverage>=0.25 OR Ages coverage>=0.60) AND intersection>=max(1m2,1% OSM area)",
+    "overlapping_donors": "partition each OSM polygon, anchor first then descending IoU; already-covered source area not counted again",
+    "year": "intersection-area weighted source numerical year; raw date text and component min/max retained; no date fabricated for missing donors",
+    "floors": "keep positive OSM floors; fill gaps with intersection-area weighted positive Ages floors; preserve all disagreements",
+    "residential": "keep original; correct false to true with positive apartment evidence covering >=25% footprint or accepted single donor; null never means non-residential",
+    "livingQuarters": "additive source counts allocated among OSM by disjoint intersection area; normalize at >=80% source coverage, otherwise retain uncovered fraction in audit; never population"
+  },
+  "limitations": [
+    "Different source universes: source-row count and final non-null counts cannot be required equal after many-to-many aggregation. All source records retained in audit, not all can be reliably located in OSM.",
+    "Source dates, addresses and apartments counts are unverified. Weighted construction year/age is an estimate, not necessarily original construction date.",
+    "Medium/low overlay associations require review, especially partial year coverage and complex recorded dates.",
+    "Historical styles/architects and full raw attributes are retained; unsupported historical attributes not treated as verified.",
+    "11 invalid OSM shapes are retained exactly and flagged; repaired geometries used only in memory to calculate intersections.",
+    "Original sources and existing datasets unchanged; Ages source remains in inputs to honor instruction not to alter old files."
+  ],
+  "verification": {
+    "passed": true,
+    "checks": [
+      "exact 6297 original OSM geometries and order",
+      "all 18 original OSM fields retained for every row",
+      "all 5827 Ages attribute records retained in audit without changes",
+      "both output copies identical",
+      "all existing source/current/version file hashes unchanged",
+      "years and premises independently recalculated from saved matching table",
+      "per-source premises fractions never exceed 1",
+      "positive original floors and original residential true retained",
+      "all raw attributes in linked source records checked against GeoPackage",
+      "GDAL/OGR read succeeded: 6297 features and 90 fields"
+    ],
+    "gdal_field_count": 90
+  },
+  "all_source_attributes_embedded_in_single_geojson": true,
+  "unmatched_ages_embedded_in_collection_metadata": 454
+}

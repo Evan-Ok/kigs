@@ -1,0 +1,49 @@
+{
+  "source_name": "Общие дворы.geojson",
+  "source_sha256": "acc92e3a1a5f2c137aa7166cc4478673c3070b5fa13775d1ece078f67b6530a3",
+  "feature_count": 302,
+  "metadata": {
+    "type": "FeatureCollection",
+    "name": "Общие дворы",
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+      }
+    }
+  },
+  "fields": {},
+  "geometry_types": {
+    "Polygon": 302
+  },
+  "bounds": [
+    30.2648999,
+    59.9144994,
+    30.3884887,
+    59.94668260000001
+  ],
+  "invalid": [
+    {
+      "source_feature_index_1based": 102,
+      "reason": "Ring Self-intersection[30.3282405 59.9451432]"
+    },
+    {
+      "source_feature_index_1based": 153,
+      "reason": "Self-intersection[30.339071 59.9247242]"
+    },
+    {
+      "source_feature_index_1based": 171,
+      "reason": "Ring Self-intersection[30.3148562 59.9381239]"
+    },
+    {
+      "source_feature_index_1based": 182,
+      "reason": "Ring Self-intersection[30.3383814 59.9381953]"
+    }
+  ],
+  "empty_count": 0,
+  "exact_duplicate_geometries": 0,
+  "coverage_percent": 56.34333414584327,
+  "outside_boundary_m2": 0.0,
+  "sum_overlap_m2": 5.587935447692871e-09,
+  "total_union_m2": 8702873.45894488
+}

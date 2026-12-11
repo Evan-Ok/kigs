@@ -1,0 +1,5678 @@
+[
+  {
+    "source_index_1based": 4,
+    "osm_id": 190340,
+    "osm_type": "relation",
+    "name": "ООО \"ТРАНС-ЭКС\"",
+    "employees": 2,
+    "group": "рубинштейна | 27",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001827"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 16,
+    "osm_id": 284113,
+    "osm_type": "relation",
+    "name": "ООО \"СТЭНН\"",
+    "employees": 10,
+    "group": "якубовича | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004318"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 18,
+    "osm_id": 367383,
+    "osm_type": "relation",
+    "name": "ООО \"СПК К-С\"",
+    "employees": 1,
+    "group": "большая московская | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001832"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 29,
+    "osm_id": 376806,
+    "osm_type": "relation",
+    "name": "ООО \"ЕВРОГАЗПРОЕКТ\"",
+    "employees": 32,
+    "group": "разъезжая | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001843"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 33,
+    "osm_id": 400339,
+    "osm_type": "relation",
+    "name": "ООО \"РЕГИОН\"; ООО \"РЕГИОН\" | ООО \"ИНЕТКОМП СПБ\"",
+    "employees": 7,
+    "group": "колокольная | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001847"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 34,
+    "osm_id": 401987,
+    "osm_type": "relation",
+    "name": "ООО \"СИТ\"",
+    "employees": 7,
+    "group": "большая морская | 31",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004319"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 35,
+    "osm_id": 417922,
+    "osm_type": "relation",
+    "name": "ООО \"НАСТАВНИК\"",
+    "employees": 172,
+    "group": "невский | 139",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002902"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 41,
+    "osm_id": 446140,
+    "osm_type": "relation",
+    "name": "ООО \"ОМЕК МОТОРС РУС\"",
+    "employees": 4,
+    "group": "невский | 65",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001850"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 43,
+    "osm_id": 448431,
+    "osm_type": "relation",
+    "name": "ООО \"ФЕНИКС\"",
+    "employees": 2,
+    "group": "малая морская | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000005"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 46,
+    "osm_id": 448434,
+    "osm_type": "relation",
+    "name": "ООО \"АНТОН И К\"",
+    "employees": 3,
+    "group": "большая морская | 21",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000008"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 50,
+    "osm_id": 449470,
+    "osm_type": "relation",
+    "name": "ООО \"ЮМАКС\"",
+    "employees": 1,
+    "group": "рубинштейна | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001852"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 51,
+    "osm_id": 449471,
+    "osm_type": "relation",
+    "name": "ООО \"ИК\"",
+    "employees": 1,
+    "group": "владимирский | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001853"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 54,
+    "osm_id": 545140,
+    "osm_type": "relation",
+    "name": "ООО \"МИП \"БОНЧ АЙТИ\"",
+    "employees": 9,
+    "group": "мойки реки | 61",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000012"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 64,
+    "osm_id": 946837,
+    "osm_type": "relation",
+    "name": "ООО \"ЖЕЛдорогаСЕРВИС\" | ООО \"СФЕРА\"",
+    "employees": 200,
+    "group": "лиговский | 87",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001863",
+        "intersection_m2": 1052.5521117756448,
+        "source_coverage": 0.6291163168303985,
+        "target_coverage": 1.0000000000000002,
+        "iou": 0.6291163168303986
+      },
+      {
+        "target_id": "bldg-002899",
+        "intersection_m2": 620.4697405570458,
+        "source_coverage": 0.37085825349345325,
+        "target_coverage": 1.0000000000000002,
+        "iou": 0.3708582534934533
+      },
+      {
+        "target_id": "bldg-002900",
+        "intersection_m2": 0.04231972445728083,
+        "source_coverage": 2.529473731702213e-05,
+        "target_coverage": 1.0,
+        "iou": 2.529473731702213e-05
+      }
+    ]
+  },
+  {
+    "source_index_1based": 71,
+    "osm_id": 955028,
+    "osm_type": "relation",
+    "name": "ООО \"ТГС\" | ООО \"НПП РЭИВ\"",
+    "employees": 2,
+    "group": "пушкинская | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001870"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 73,
+    "osm_id": 955107,
+    "osm_type": "relation",
+    "name": "ООО \"ПРОФЭКО\" | ООО \"МАТОШИН ЭЛЕКТРИК\"",
+    "employees": 7,
+    "group": "марата | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001872"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 77,
+    "osm_id": 956709,
+    "osm_type": "relation",
+    "name": "ООО \"ЦЕНЗОР\"",
+    "employees": 1,
+    "group": "коломенская | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001876"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 105,
+    "osm_id": 969622,
+    "osm_type": "relation",
+    "name": "ООО \"ГАЗПРОМ ТЕХ\" | ООО \"НОРДЛАЙТ\"",
+    "employees": 87,
+    "group": "миллионная | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003885"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 107,
+    "osm_id": 1018994,
+    "osm_type": "relation",
+    "name": "ООО \"АКС\"",
+    "employees": 5,
+    "group": "белинского | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005192"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 117,
+    "osm_id": 1027335,
+    "osm_type": "relation",
+    "name": "ООО \"МулицаЬТИСЕРВИС\"",
+    "employees": 1,
+    "group": "гороховая | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000014"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 123,
+    "osm_id": 1027342,
+    "osm_type": "relation",
+    "name": "ООО \"АВ-АВТО\" | ООО \"ИТКОР\" | ООО \"СТ ПАРТНЕР\" | ООО \"СКА-ФОРЕСТ\"",
+    "employees": 11,
+    "group": "малая морская | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000020"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 125,
+    "osm_id": 1027344,
+    "osm_type": "relation",
+    "name": "ООО \"ЭВЕРЕСТ\"",
+    "employees": 1,
+    "group": "малая морская | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000022"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 126,
+    "osm_id": 1027898,
+    "osm_type": "relation",
+    "name": "ООО \"АБСОЛЮТ ФОРВАРДИНГ\" | АО \"НПО РСП\" | ООО \"ВРК\" | ООО \"ЭЙЧ ЭС ЭС ГРУПП\" | ООО \"Т78 ГРУПП\"",
+    "employees": 40,
+    "group": "грибоедова канала | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003887"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 131,
+    "osm_id": 1028078,
+    "osm_type": "relation",
+    "name": "ООО \"СЗ \"БЕЛЕВСКОЕ\" | АО \"ТРЕСТ-36\"",
+    "employees": 27,
+    "group": "грибоедова канала | 25",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000024"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 134,
+    "osm_id": 1028082,
+    "osm_type": "relation",
+    "name": "ООО \"ТЕХНИК-ЦЕРТУС\"",
+    "employees": 1,
+    "group": "казанская | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000027"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 140,
+    "osm_id": 1028088,
+    "osm_type": "relation",
+    "name": "ООО \"АДВЕРТАЛАЙЗ\"",
+    "employees": 21,
+    "group": "казанская | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000033"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 151,
+    "osm_id": 1028526,
+    "osm_type": "relation",
+    "name": "ООО \"НИХАО ТРЕЙД\"",
+    "employees": 1,
+    "group": "казанская | 33",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004328"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 154,
+    "osm_id": 1028798,
+    "osm_type": "relation",
+    "name": "ООО \"МЕГАФАРМ\"",
+    "employees": 3,
+    "group": "апраксин | 20",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000037"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 165,
+    "osm_id": 1043273,
+    "osm_type": "relation",
+    "name": "ООО \"ЛСР-СТРОЙ\" | АО \"А площадьЮС ЕСТЕЙТ\" | ПАО \"ГРУППА ЛСР\" | АО \"НПО \"РЕКОНСТРУКЦИЯ\"",
+    "employees": 529,
+    "group": "казанская | 36",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001395"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 166,
+    "osm_id": 1043274,
+    "osm_type": "relation",
+    "name": "ООО \"ЛАФЕТ\"",
+    "employees": 1,
+    "group": "казанская | 42",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001396"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 181,
+    "osm_id": 1043523,
+    "osm_type": "relation",
+    "name": "ООО\"СТЕЛЛА площадьЮС\"",
+    "employees": 1,
+    "group": "столярный | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001411",
+        "intersection_m2": 2493.2876060990993,
+        "source_coverage": 0.8578195895587201,
+        "target_coverage": 0.9999999999999998,
+        "iou": 0.8578195895587201
+      },
+      {
+        "target_id": "bldg-001825",
+        "intersection_m2": 301.04921144414243,
+        "source_coverage": 0.1035764628060828,
+        "target_coverage": 0.8573996015564685,
+        "iou": 0.10182241299601015
+      }
+    ]
+  },
+  {
+    "source_index_1based": 190,
+    "osm_id": 1051888,
+    "osm_type": "relation",
+    "name": "ООО \"ЕВРОПА ОТЕЛЬ\"",
+    "employees": 294,
+    "group": "михайловская | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003891"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 198,
+    "osm_id": 1060304,
+    "osm_type": "relation",
+    "name": "ООО \"РУСМОЛ\" | ООО \"КАРИНА\" | ООО \"ЦИЭР \"ЭМБРИЛАЙФ\" | ООО \"ДЗП-ЦЕНТР\"",
+    "employees": 39,
+    "group": "спасский | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001420"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 203,
+    "osm_id": 1060311,
+    "osm_type": "relation",
+    "name": "ООО \"РУД ЛИФТИНГ\"",
+    "employees": 5,
+    "group": "спасский | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001425"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 205,
+    "osm_id": 1061392,
+    "osm_type": "relation",
+    "name": "АО \"ДИЕТА-18\"",
+    "employees": 90,
+    "group": "гороховая | 51",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001427"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 207,
+    "osm_id": 1061395,
+    "osm_type": "relation",
+    "name": "ООО \"СМП № 802\"",
+    "employees": 42,
+    "group": "реки фонтанки | 85",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001429"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 215,
+    "osm_id": 1067120,
+    "osm_type": "relation",
+    "name": "ООО \"ЭКО-ЛОГИСТИКА\" | ООО \"МАНУФАКТУРА\" | ООО \"КОРАС\" | ООО \"ЗВ\"",
+    "employees": 8,
+    "group": "корсакова римского | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001437"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 217,
+    "osm_id": 1067130,
+    "osm_type": "relation",
+    "name": "ООО \"СМАГИН ПТО\"",
+    "employees": 1,
+    "group": "вознесенский | 25",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004332"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 220,
+    "osm_id": 1067135,
+    "osm_type": "relation",
+    "name": "ООО \"АКРИТЕХ\"",
+    "employees": 6,
+    "group": "большая подьяческая | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004335"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 226,
+    "osm_id": 1067155,
+    "osm_type": "relation",
+    "name": "ООО \"МЕХ\"",
+    "employees": 7,
+    "group": "большая подьяческая | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004341"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 234,
+    "osm_id": 1067815,
+    "osm_type": "relation",
+    "name": "ООО \"ЛАВ-МЬЮЗИК\"",
+    "employees": 5,
+    "group": "подьяческая средняя | 15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004349"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 238,
+    "osm_id": 1067876,
+    "osm_type": "relation",
+    "name": "ООО \"НИКА площадьЮС\"",
+    "employees": 1,
+    "group": "декабристов | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004353"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 239,
+    "osm_id": 1067877,
+    "osm_type": "relation",
+    "name": "ООО \"ОЛЬВЕКС ДИАГНОСТИКУМ\"",
+    "employees": 20,
+    "group": "декабристов | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004354"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 242,
+    "osm_id": 1067881,
+    "osm_type": "relation",
+    "name": "ООО \" ТЕХСЕРВИС \" | ООО \"АДАМАНТ\" | ООО \"АДАМАНТ - ПРОЕКТ\"",
+    "employees": 374,
+    "group": "мойки реки | 72",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004357"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 250,
+    "osm_id": 1069799,
+    "osm_type": "relation",
+    "name": "ООО \"КАСТЛПАРК\"",
+    "employees": 1,
+    "group": "большая морская | 50",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-004364",
+        "intersection_m2": 1068.461207163308,
+        "source_coverage": 0.7254399854177896,
+        "target_coverage": 1.0000000000000002,
+        "iou": 0.7254399854177899
+      },
+      {
+        "target_id": "bldg-004970",
+        "intersection_m2": 404.3837121216174,
+        "source_coverage": 0.27455944329840326,
+        "target_coverage": 1.0000000000000002,
+        "iou": 0.2745594432984033
+      }
+    ]
+  },
+  {
+    "source_index_1based": 252,
+    "osm_id": 1069801,
+    "osm_type": "relation",
+    "name": "АО \"БАЛТИЙСКАЯ переулокСПЕКТИВА\"",
+    "employees": 1,
+    "group": "большая морская | 46",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004366"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 258,
+    "osm_id": 1082854,
+    "osm_type": "relation",
+    "name": "ООО \"АПОЛЛОН - МЕРКУРИЙ\" | ООО \"СПОРТОПТ\"",
+    "employees": 9,
+    "group": "большая подьяческая | 29",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004371"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 267,
+    "osm_id": 1082970,
+    "osm_type": "relation",
+    "name": "ООО \"ПРИМА ВИКТОРИЯ\"",
+    "employees": 1,
+    "group": "никольская | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004380"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 275,
+    "osm_id": 1083412,
+    "osm_type": "relation",
+    "name": "ООО \"АРТЛАЙФ\" | ООО \"ТРОЙКА РИАЛ ЭСТЕЙТ\" | ООО\"БАЛТКОМ\"",
+    "employees": 165,
+    "group": "грибоедова канала | 107",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004388"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 276,
+    "osm_id": 1083480,
+    "osm_type": "relation",
+    "name": "ООО \"СЕРВИС К.Т.\"",
+    "employees": 11,
+    "group": "декабристов | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004389"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 295,
+    "osm_id": 1101407,
+    "osm_type": "relation",
+    "name": "ООО \"САМАРОВО СЗ\"",
+    "employees": 3,
+    "group": "большая морская | 53",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004404"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 299,
+    "osm_id": 1102507,
+    "osm_type": "relation",
+    "name": "ООО \"ГЕРМЕС ГРУПП\"",
+    "employees": 278,
+    "group": "почтамтская | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004408"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 307,
+    "osm_id": 1102515,
+    "osm_type": "relation",
+    "name": "ООО \"СОАГАЗ\"",
+    "employees": 9,
+    "group": "большая морская | 57",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004416"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 312,
+    "osm_id": 1109063,
+    "osm_type": "relation",
+    "name": "ООО \"ОРИОН\" | ООО \"НЕФТЕБАЗА ЮЖНАЯ\"",
+    "employees": 2,
+    "group": "глинки | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004421"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 314,
+    "osm_id": 1109065,
+    "osm_type": "relation",
+    "name": "ООО \"СПБ НИЦ\" | ООО \"НГК\"",
+    "employees": 2,
+    "group": "пирогова | 19",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004423"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 317,
+    "osm_id": 1123214,
+    "osm_type": "relation",
+    "name": "ООО \"ЛАДЕНБАУ\"",
+    "employees": 18,
+    "group": "садовая | 62",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001440"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 333,
+    "osm_id": 1130768,
+    "osm_type": "relation",
+    "name": "ООО \"АДМИРАЛТЕЙСКИЙ\"",
+    "employees": 8,
+    "group": "московский | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001455"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 334,
+    "osm_id": 1130769,
+    "osm_type": "relation",
+    "name": "ООО\"КАПИТАЛ\"",
+    "employees": 1,
+    "group": "московский | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001456"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 336,
+    "osm_id": 1130772,
+    "osm_type": "relation",
+    "name": "ООО \"АЛЬЯНС\"",
+    "employees": 1,
+    "group": "московский | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001458"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 338,
+    "osm_id": 1130774,
+    "osm_type": "relation",
+    "name": "ООО \"МАРКЕТИНГ ТЕХНОЛОДЖИЗ\"",
+    "employees": 9,
+    "group": "московский | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001460"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 340,
+    "osm_id": 1131627,
+    "osm_type": "relation",
+    "name": "ООО \"КОНСулица\" | ООО \"СМАРТ-СИСТЕМЫ\" | ООО \"ДЭЛИОН-ГАРАНТ\"",
+    "employees": 8,
+    "group": "ефимова | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001462"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 341,
+    "osm_id": 1147588,
+    "osm_type": "relation",
+    "name": "\" КАПИТАЛ \" ЗАО | АО \"ГОСТИНЫЙ ДВОР\"",
+    "employees": 34,
+    "group": "невский | 35",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000043"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 352,
+    "osm_id": 1206403,
+    "osm_type": "relation",
+    "name": "ООО \"ЛК \"СТИВИдорога\"",
+    "employees": 2,
+    "group": "садовая | 107",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000405",
+        "intersection_m2": 972.7386445450672,
+        "source_coverage": 0.9999999999960371,
+        "target_coverage": 0.9999999999815925,
+        "iou": 0.9999999999776296
+      },
+      {
+        "target_id": "bldg-000407",
+        "intersection_m2": 3.855450700287078e-09,
+        "source_coverage": 3.963501112958174e-12,
+        "target_coverage": 2.8096778911925478e-12,
+        "iou": 1.6441557859299917e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 355,
+    "osm_id": 1206493,
+    "osm_type": "relation",
+    "name": "ООО \"АРХИТЕКТОН\" | ООО\"РЕКОНСТРУКЦИЯ\" | ООО \"ФЛАВИО\"",
+    "employees": 5,
+    "group": "садовая | 91",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000408",
+        "intersection_m2": 779.5566294928809,
+        "source_coverage": 0.9999999881548465,
+        "target_coverage": 0.9999999881544699,
+        "iou": 0.9999999763093167
+      },
+      {
+        "target_id": "bldg-000626",
+        "intersection_m2": 1.1940733821635616e-08,
+        "source_coverage": 1.531733966262785e-11,
+        "target_coverage": 2.0360657218466176e-11,
+        "iou": 8.741272762921577e-12
+      },
+      {
+        "target_id": "bldg-000630",
+        "intersection_m2": 1.5202842664234148e-09,
+        "source_coverage": 1.9501909045458227e-12,
+        "target_coverage": 2.287592368170462e-12,
+        "iou": 1.0527300578209266e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 361,
+    "osm_id": 1207536,
+    "osm_type": "relation",
+    "name": "ООО \"ВЕЙЛАНД\"",
+    "employees": 3,
+    "group": "лермонтовский | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000414",
+        "intersection_m2": 1683.073115941885,
+        "source_coverage": 0.9999999999639594,
+        "target_coverage": 0.9999999999556819,
+        "iou": 0.9999999999196413
+      },
+      {
+        "target_id": "bldg-000417",
+        "intersection_m2": 5.456188887490213e-08,
+        "source_coverage": 3.241801461631787e-11,
+        "target_coverage": 4.0840448316668104e-11,
+        "iou": 1.807253657098651e-11
+      }
+    ]
+  },
+  {
+    "source_index_1based": 374,
+    "osm_id": 1240158,
+    "osm_type": "relation",
+    "name": "ООО \"Л1-ЭЛИТ\" | ООО \"ЛОМБАРД НА НЕВСКОМ\"",
+    "employees": 3,
+    "group": "невский | 90-92",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005195"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 375,
+    "osm_id": 1240293,
+    "osm_type": "relation",
+    "name": "ООО \" САТУРН \" | ООО \"БИЗНЕС-ФИНАНСЫ\" | ООО \"ЭМП\"",
+    "employees": 11,
+    "group": "мойки реки | 42",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003901"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 376,
+    "osm_id": 1251285,
+    "osm_type": "relation",
+    "name": "АО \"РУСЭКСпереулокТ\"",
+    "employees": 1,
+    "group": "большая морская | 37",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004426"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 378,
+    "osm_id": 1258397,
+    "osm_type": "relation",
+    "name": "АО \"ГИЛК\"",
+    "employees": 44,
+    "group": "малая морская | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004428"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 382,
+    "osm_id": 1268113,
+    "osm_type": "relation",
+    "name": "ООО \"РКЦПП\"",
+    "employees": 2,
+    "group": "невский | 23",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000044"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 387,
+    "osm_id": 1307722,
+    "osm_type": "relation",
+    "name": "ООО \"РИГ ТЕХНИКАЛ\"",
+    "employees": 3,
+    "group": "херсонская | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005964"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 391,
+    "osm_id": 1309917,
+    "osm_type": "relation",
+    "name": "АО \"ЛЕНТЕХСТРОМ\" | ООО \"КАРЬЕР \"ЕГОРКИНА ГОРКА\"",
+    "employees": 10,
+    "group": "старорусская | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005968"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 392,
+    "osm_id": 1312389,
+    "osm_type": "relation",
+    "name": "ООО \"ЛИВИЗ\"",
+    "employees": 1,
+    "group": "синопская | 56-58",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005971"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 397,
+    "osm_id": 1318391,
+    "osm_type": "relation",
+    "name": "ООО \"СОЛСПАК\"",
+    "employees": 1,
+    "group": "кирилловская | 22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005943"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 421,
+    "osm_id": 1386332,
+    "osm_type": "relation",
+    "name": "ЗАО НИПКБ \" СТРОЙТЕХНИКА\"",
+    "employees": 1,
+    "group": "невский | 74-76",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005196"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 431,
+    "osm_id": 1397059,
+    "osm_type": "relation",
+    "name": "ООО \"ЕС МЕДИА ГРУПП\"",
+    "employees": 2,
+    "group": "жуковского | 57",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005957"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 433,
+    "osm_id": 1402601,
+    "osm_type": "relation",
+    "name": "ООО \"ОКНА ЭКСКЛЮЗИВ\"",
+    "employees": 1,
+    "group": "литейный | 40",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005200"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 437,
+    "osm_id": 1403911,
+    "osm_type": "relation",
+    "name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ЭНЕРГОМАШСЕРВИС\"",
+    "employees": 1,
+    "group": "галерная | 20-22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004443"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 445,
+    "osm_id": 1404106,
+    "osm_type": "relation",
+    "name": "ООО \"АЛЯСКА\"",
+    "employees": 7,
+    "group": "труда | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004451"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 459,
+    "osm_id": 1410730,
+    "osm_type": "relation",
+    "name": "ООО \"СКФ ГЕО\" | ООО \"СКФ ПРИРАЗЛОМНОЕ\"",
+    "employees": 208,
+    "group": "мойки реки | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003904"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 460,
+    "osm_id": 1410731,
+    "osm_type": "relation",
+    "name": "ООО \"НЕДВИЖИМОСТЬ И РЕКОНСТРУКЦИЯ\"",
+    "employees": 1,
+    "group": "конюшенная | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003905"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 462,
+    "osm_id": 1411162,
+    "osm_type": "relation",
+    "name": "ООО \"КАЙРОС\"",
+    "employees": 1,
+    "group": "восстания | 24",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005173"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 463,
+    "osm_id": 1411163,
+    "osm_type": "relation",
+    "name": "ООО \"СЕРВАЛ\"",
+    "employees": 2,
+    "group": "восстания | 22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005176"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 464,
+    "osm_id": 1411268,
+    "osm_type": "relation",
+    "name": "ООО \"АСР\"",
+    "employees": 1,
+    "group": "ковенский | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005175"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 480,
+    "osm_id": 1426077,
+    "osm_type": "relation",
+    "name": "ООО \"РЕДИ-МЕЙД\"",
+    "employees": 11,
+    "group": "английская | 38",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004465"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 498,
+    "osm_id": 1432342,
+    "osm_type": "relation",
+    "name": "ООО \"СОФТ БИЛДИНГ\"",
+    "employees": 2,
+    "group": "корсакова римского | 83-85",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000432",
+        "intersection_m2": 1807.2147458973088,
+        "source_coverage": 0.999999999996145,
+        "target_coverage": 0.9999999999502097,
+        "iou": 0.9999999999463545
+      }
+    ]
+  },
+  {
+    "source_index_1based": 517,
+    "osm_id": 1437984,
+    "osm_type": "relation",
+    "name": "ООО \"ЭЛЕКТРОСПБ\"",
+    "employees": 15,
+    "group": "большая конюшенная | 15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003925"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 523,
+    "osm_id": 1440845,
+    "osm_type": "relation",
+    "name": "ООО \"АРГУСТРАНС\"",
+    "employees": 3,
+    "group": "корсакова римского | 113",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000443",
+        "intersection_m2": 757.2320742202978,
+        "source_coverage": 1.000000001507413,
+        "target_coverage": 1.0000000014745016,
+        "iou": 1.000000002981915
+      }
+    ]
+  },
+  {
+    "source_index_1based": 526,
+    "osm_id": 1443453,
+    "osm_type": "relation",
+    "name": "ООО \"СП \"АВТОТРАНСПОРТНЫЕ ТЕХНОЛОГИИ\" | ООО \"ОЛИМПИК ТРАНС\"",
+    "employees": 91,
+    "group": "7 советская | 16",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005994"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 528,
+    "osm_id": 1443455,
+    "osm_type": "relation",
+    "name": "ООО \"СМУ 17\" | ООО \"ГРАНДСТРОЙ\"",
+    "employees": 37,
+    "group": "7 советская | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005996"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 541,
+    "osm_id": 1446278,
+    "osm_type": "relation",
+    "name": "ООО \"ВЕЛЬЮ\"",
+    "employees": 4,
+    "group": "греческий | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005976"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 564,
+    "osm_id": 1494149,
+    "osm_type": "relation",
+    "name": "ООО \"РИССКО\" | ООО \"ГАЗПРОМ НЕДВИЖИМОСТЬ\" | ООО \"площадьЕЙОНА\"",
+    "employees": 23,
+    "group": "островского | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000050"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 567,
+    "osm_id": 1502550,
+    "osm_type": "relation",
+    "name": "ООО \"ЦМОП\"",
+    "employees": 1,
+    "group": "инженерная | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003947"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 569,
+    "osm_id": 1502558,
+    "osm_type": "relation",
+    "name": "АО \"СИ-ПРОДЖЕКТ\" | ООО \"АК \"БУХ-ГАЛ-ПРОФ\"",
+    "employees": 109,
+    "group": "садовая | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003949"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 584,
+    "osm_id": 1587663,
+    "osm_type": "relation",
+    "name": "ООО \"ХОЛДИНГОВАЯ КОМПАНИЯ \"ОРГАНИЧЕСКИЙ РОСТ\"",
+    "employees": 1,
+    "group": "восстания | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005180"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 587,
+    "osm_id": 1587815,
+    "osm_type": "relation",
+    "name": "ООО \"РЕКОНТ\"",
+    "employees": 2,
+    "group": "литейный | 58",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005181"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 596,
+    "osm_id": 1588153,
+    "osm_type": "relation",
+    "name": "ООО \"ИНДАСТРИОИЛ\"",
+    "employees": 54,
+    "group": "рубинштейна | 20",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001932"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 597,
+    "osm_id": 1588154,
+    "osm_type": "relation",
+    "name": "ООО \"ГЕЕРС АКУСТИКА\"",
+    "employees": 22,
+    "group": "владимирский | 15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001933"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 599,
+    "osm_id": 1588156,
+    "osm_type": "relation",
+    "name": "ООО \"ЗАЙДИ-УВИДИШЬ\"",
+    "employees": 498,
+    "group": "владимирский | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001935"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 614,
+    "osm_id": 1597946,
+    "osm_type": "relation",
+    "name": "ООО \"ИНЖИНИРИНГ.РУ\"",
+    "employees": 2,
+    "group": "лиговский | 57-59",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001949"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 618,
+    "osm_id": 1598162,
+    "osm_type": "relation",
+    "name": "ООО \"ПСП\"",
+    "employees": 2,
+    "group": "3 советская | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005984"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 619,
+    "osm_id": 1598163,
+    "osm_type": "relation",
+    "name": "ООО \"ТАКЕЛАЖНО-МОНТАЖНАЯ СЛУЖБА\"",
+    "employees": 3,
+    "group": "3 советская | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005987"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 622,
+    "osm_id": 1598166,
+    "osm_type": "relation",
+    "name": "ЗАО \"ПЕТЕРБУРГСКИЙ ГИПРОАВИАПРОМ\"",
+    "employees": 3,
+    "group": "невский | 95",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002905"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 625,
+    "osm_id": 1598169,
+    "osm_type": "relation",
+    "name": "ООО \"ССРК\"",
+    "employees": 10,
+    "group": "1 советская | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006023"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 627,
+    "osm_id": 1598172,
+    "osm_type": "relation",
+    "name": "ООО \"МЕРИДИАН\" | ООО \"АЛЬФА СОФТ\" | ООО \"НЕВАПРОМСТРОЙ\"",
+    "employees": 4,
+    "group": "2 советская | 27",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006025"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 631,
+    "osm_id": 1598177,
+    "osm_type": "relation",
+    "name": "ООО \"ТУРБУС\" | ООО \"ГРОМКАМЕНЬ\" | ООО \"ВулицаКАН\" | ООО \"ОМБ ГРУПП\"",
+    "employees": 22,
+    "group": "лиговский | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006026"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 638,
+    "osm_id": 1676451,
+    "osm_type": "relation",
+    "name": "ООО \"НОВЫЕ ТЕХНОЛОГИИ ЗАМОРОЗКИ\"",
+    "employees": 1,
+    "group": "марата | 53",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001954",
+        "intersection_m2": 62.01857192416504,
+        "source_coverage": 0.9999999999999983,
+        "target_coverage": 0.022795209376977224,
+        "iou": 0.02279520937697722
+      }
+    ]
+  },
+  {
+    "source_index_1based": 640,
+    "osm_id": 1694112,
+    "osm_type": "relation",
+    "name": "ОАО \" СЕВЗАПТРАНСЛЕСПРОМ \" | ООО \"СОФТМАСТЕР\"",
+    "employees": 3,
+    "group": "реки фонтанки | 117",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001466"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 653,
+    "osm_id": 1745667,
+    "osm_type": "relation",
+    "name": "ООО\"ЭНЕРГОАРМ\" | ООО \"ТЕХНОПРОЕКТЪ\"",
+    "employees": 22,
+    "group": "маяковского | 22-24",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005227"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 657,
+    "osm_id": 1784115,
+    "osm_type": "relation",
+    "name": "ООО \"УПРАВЛЕНИЕ ТК\" | ООО \"НЕВСКИЙ ЦЕНТР\"",
+    "employees": 20,
+    "group": "невский | 114-116",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005226"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 664,
+    "osm_id": 1809185,
+    "osm_type": "relation",
+    "name": "ООО \"НОВЫЕ РЕСУРСЫ\"",
+    "employees": 5,
+    "group": "гороховая | 40",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000062"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 672,
+    "osm_id": 1930011,
+    "osm_type": "relation",
+    "name": "ООО \"ТЕКФОРС ПРОЕКТЫ\"",
+    "employees": 3,
+    "group": "казанская | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000064"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 679,
+    "osm_id": 2207290,
+    "osm_type": "relation",
+    "name": "ЗАО \"ЛЕНТИСИЗ\" | АО \"ЭЛЕКТРОТЕХМАШ\" | ООО \"ЛЕНИНЖИНИРИНГ\"",
+    "employees": 326,
+    "group": "реки фонтанки | 113",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001473"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 687,
+    "osm_id": 2400943,
+    "osm_type": "relation",
+    "name": "ООО \"ПХ\" | АО \"ЭНЕРГОМАШСТРОЙ\"",
+    "employees": 6,
+    "group": "полтавская | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002909"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 701,
+    "osm_id": 2425804,
+    "osm_type": "relation",
+    "name": "ООО \"ЕВРОВЕНТ КОМФОРТ\" | ООО \"переулокВАЯ ЛИНИЯ\"",
+    "employees": 32,
+    "group": "невский | 158",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006008"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 703,
+    "osm_id": 2425806,
+    "osm_type": "relation",
+    "name": "ООО \"МИЛЛЕНИУМ\"",
+    "employees": 1,
+    "group": "невский | 156",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006010"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 711,
+    "osm_id": 2857993,
+    "osm_type": "relation",
+    "name": "ООО \"ИЛОСОС-СЕРВИС\" | ЗАО \"СГЭМ-КОМплощадьЕКТ\"",
+    "employees": 8,
+    "group": "невский | 111",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002919"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 717,
+    "osm_id": 2862195,
+    "osm_type": "relation",
+    "name": "ООО \"ВАКАНТ ТЕХНОЛОГИИ\" | ООО \"СПЕКТР\"",
+    "employees": 16,
+    "group": "полтавский | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002920"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 719,
+    "osm_id": 2873196,
+    "osm_type": "relation",
+    "name": "ООО \"СЕВЕР-МЕТРОПОЛЬ\"",
+    "employees": 365,
+    "group": "невский | 46",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003955"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 722,
+    "osm_id": 2925514,
+    "osm_type": "relation",
+    "name": "ООО \"СК ПРОГАЗ\" | ООО \"КОМПАНИЯ ОСОБАЯ МАРКА\"",
+    "employees": 2,
+    "group": "восстания | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005229"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 738,
+    "osm_id": 3107674,
+    "osm_type": "relation",
+    "name": "ООО \"ТД АКАДЕМСнабережная\"",
+    "employees": 9,
+    "group": "большая морская | 42",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004493"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 744,
+    "osm_id": 3132622,
+    "osm_type": "relation",
+    "name": "ООО \"ЛОНДОН РЕАЛ ИНВЕСТ\" | ООО \"ДЖИ-АР ГРУПП\" | ООО \"ПИТЕР-МС\" | ООО \"ПРАЙМ ЭКСпереулокТ\" | ООО \"СМУ-67\" | ООО \"КАБЕЛЬНЫЙ ДИЛЕР\"",
+    "employees": 44,
+    "group": "александра невского | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006013"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 787,
+    "osm_id": 3296546,
+    "osm_type": "relation",
+    "name": "ООО \"ЦОН\"",
+    "employees": 1,
+    "group": "садовая | 54",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001499"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 814,
+    "osm_id": 4027972,
+    "osm_type": "relation",
+    "name": "ООО \"ИГЛА\"",
+    "employees": 1,
+    "group": "коломенская | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001975"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 817,
+    "osm_id": 4539258,
+    "osm_type": "relation",
+    "name": "ООО \"ЗЕМСТРОЙ\"",
+    "employees": 21,
+    "group": "кременчугская | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002935"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 819,
+    "osm_id": 4539260,
+    "osm_type": "relation",
+    "name": "ООО \"ТЕЛТРАНС\" | ООО \"АКСИОМА\"",
+    "employees": 3,
+    "group": "кременчугская | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002937"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 821,
+    "osm_id": 4539263,
+    "osm_type": "relation",
+    "name": "ООО \"ВЕРТИКАЛЬ\"",
+    "employees": 1,
+    "group": "кременчугская | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002939"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 823,
+    "osm_id": 4539265,
+    "osm_type": "relation",
+    "name": "ООО \"СЭЙНТ КЛИН\" | ООО \"СТРОЙ ЭНЕРГО площадьЮС\" | ООО \"ПРОВЕНТУС\" | ООО \"ТИМШИ\"",
+    "employees": 4,
+    "group": "кременчугская | 19",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002941"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 826,
+    "osm_id": 4575977,
+    "osm_type": "relation",
+    "name": "ООО \"ФЭС\"",
+    "employees": 1,
+    "group": "невский | 147",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002944"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 837,
+    "osm_id": 5332919,
+    "osm_type": "relation",
+    "name": "АО \"ЭРА\" | ООО \"РЕСТ64\" | ЗАО \"СММ\"",
+    "employees": 1536,
+    "group": "гривцова | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001501"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 841,
+    "osm_id": 5334869,
+    "osm_type": "relation",
+    "name": "ООО \"ЛИДЕР\"",
+    "employees": 1,
+    "group": "казначейская | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001504"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 845,
+    "osm_id": 5374656,
+    "osm_type": "relation",
+    "name": "ООО \"ДОМИНА РУС\"",
+    "employees": 72,
+    "group": "большая морская | 54",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004507"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 856,
+    "osm_id": 5895956,
+    "osm_type": "relation",
+    "name": "ООО \"БИЗНЕС МОБАЙЛ\" | ООО \"КРИСТАЛЛ ТРЕЙД\" | ООО \"ТТК\"",
+    "employees": 4,
+    "group": "садовая | 28-30",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000073"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 865,
+    "osm_id": 6313214,
+    "osm_type": "relation",
+    "name": "ООО \"АЗИМУТ\"",
+    "employees": 1,
+    "group": "невский | 128",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006018"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 871,
+    "osm_id": 6344344,
+    "osm_type": "relation",
+    "name": "ООО \"НОУРУТС\" | ООО \"СВОРДФИШ СЕКЬЮРИТИ\" | ООО \"ЛИДЕР ЭКСпереулокТ\"",
+    "employees": 80,
+    "group": "херсонская | 43",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006021"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 879,
+    "osm_id": 7033584,
+    "osm_type": "relation",
+    "name": "ООО \"ГВТ\"",
+    "employees": 1,
+    "group": "аптекарский | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003962"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 880,
+    "osm_id": 7033585,
+    "osm_type": "relation",
+    "name": "ООО \"ЭСТЕЛИОР\"",
+    "employees": 17,
+    "group": "мойки реки | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003963"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 883,
+    "osm_id": 7034612,
+    "osm_type": "relation",
+    "name": "ООО \"ИТАМАА\" | АО \"ЛВИС-ПРОЕКТИТ\"",
+    "employees": 4,
+    "group": "большая конюшенная | 4-6-8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003966"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 885,
+    "osm_id": 7034614,
+    "osm_type": "relation",
+    "name": "ООО \"СЕЙВКАРС\" | ООО \"МАКСАН ГРУПП\" | ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ЭДЛУК АДВ\" | ООО \"МИЦАР СПБ\"",
+    "employees": 15,
+    "group": "невский | 30",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003968"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 887,
+    "osm_id": 7034616,
+    "osm_type": "relation",
+    "name": "ЗАО \"ТЕплощадьОМАГИСТРАЛЬ\" | ООО \"АЛЬГИЗ\" | ООО \"ИНВЕСТЛАЙН\" | АО \"НПК \"НОВАТЕК\"",
+    "employees": 18,
+    "group": "конюшенная малая | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003970"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 894,
+    "osm_id": 7732397,
+    "osm_type": "relation",
+    "name": "ООО \"АВРОРА\"",
+    "employees": 1,
+    "group": "большая морская | 17",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000079"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 901,
+    "osm_id": 8257823,
+    "osm_type": "relation",
+    "name": "ООО \"АНАЛИТИКА площадьЮС\"",
+    "employees": 3,
+    "group": "итальянская | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003978"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 922,
+    "osm_id": 9280060,
+    "osm_type": "relation",
+    "name": "ООО \"МД ГРУПП\"",
+    "employees": 1,
+    "group": "невский | 109",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002982"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 945,
+    "osm_id": 9817551,
+    "osm_type": "relation",
+    "name": "ООО \"ТЕХЭКСПО\"",
+    "employees": 86,
+    "group": "гончарная | 27",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003005"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 949,
+    "osm_id": 9817556,
+    "osm_type": "relation",
+    "name": "ООО \"ЦССТ\"",
+    "employees": 3,
+    "group": "полтавская | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003009"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 972,
+    "osm_id": 12570669,
+    "osm_type": "relation",
+    "name": "ООО \"КОМПАНИЯ ТРАНСРЕГИОН\" | ООО \"ТЕХНОМИР\" | ООО \"АКОН\" | ООО \"РСУ-173\" | ООО \"ТЕХНОКОМ\" | ООО \"АВТОСПЕЦ\" | ООО \"БСА-ИНЖИНИРИНГ\" | ООО \"АЛЗА\"",
+    "employees": 32,
+    "group": "лиговский | 56",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003017"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 976,
+    "osm_id": 13269832,
+    "osm_type": "relation",
+    "name": "ООО \"САНВЕЙ ЛОГИСТИКС\" | ООО \"АНТ-ЦС\" | ООО \"ШРИФТ\"",
+    "employees": 79,
+    "group": "конногвардейский | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004514"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1001,
+    "osm_id": 15081491,
+    "osm_type": "relation",
+    "name": "ООО \"АСТРОплощадьАСТИКА\"",
+    "employees": 2,
+    "group": "стремянная | 22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002016"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1003,
+    "osm_id": 15081493,
+    "osm_type": "relation",
+    "name": "ООО \"СИЭЛСИТИ\" | ООО \"ГЛОБАЛЬНЫЕ ИНВЕСТИЦИИ\"",
+    "employees": 3,
+    "group": "марата | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002018"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1013,
+    "osm_id": 15343421,
+    "osm_type": "relation",
+    "name": "ООО \"СМАРТ ИННОВАЦИИ\"",
+    "employees": 1,
+    "group": "большая морская | 63",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004532"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1016,
+    "osm_id": 15411803,
+    "osm_type": "relation",
+    "name": "ООО \"ЕДИНЫЙ МЕДИЦИНСКИЙ ЦЕНТР\" | ООО \"ИНТЕГРИРОВАННЫЕ ТЕХНОЛОГИИ\"",
+    "employees": 5,
+    "group": "гончарная | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003025"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1017,
+    "osm_id": 15411804,
+    "osm_type": "relation",
+    "name": "ООО \"АЛЬЯНС\"",
+    "employees": 1,
+    "group": "невский | 97",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003026"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1020,
+    "osm_id": 15573272,
+    "osm_type": "relation",
+    "name": "ООО \"КОЛОРТЕК\"",
+    "employees": 4,
+    "group": "невский | 72",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005206"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1021,
+    "osm_id": 15657556,
+    "osm_type": "relation",
+    "name": "ООО \"СЕВ-ЗАП ИЦ\" | ООО \"2К\" | ООО \"СИГМА.РУ\" | ООО \"ЛЕНОБЛСТРОЙ\"",
+    "employees": 26,
+    "group": "караванная | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003982"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1026,
+    "osm_id": 15755875,
+    "osm_type": "relation",
+    "name": "ООО \"АБСОЛЮТСТРОЙ\"",
+    "employees": 1,
+    "group": "галерная | 73",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004534"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1057,
+    "osm_id": 16660172,
+    "osm_type": "relation",
+    "name": "ООО \"ГАЗПРОМНЕФТЬ БИЗНЕС-СЕРВИС\"",
+    "employees": 1846,
+    "group": "мойки реки | 74",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004538"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1072,
+    "osm_id": 17283235,
+    "osm_type": "relation",
+    "name": "ООО \"АРТНЕРУД\"",
+    "employees": 3,
+    "group": "пушкинская | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002027"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1084,
+    "osm_id": 17331204,
+    "osm_type": "relation",
+    "name": "ООО \"ЛИТЕРА\"",
+    "employees": 3,
+    "group": "реки фонтанки | 57",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000087"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1086,
+    "osm_id": 17331232,
+    "osm_type": "relation",
+    "name": "ООО \"СТ-ТРЕЙД\" | ООО \"площадьАТФОРМА\"",
+    "employees": 3,
+    "group": "гороховая | 47",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001512"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1088,
+    "osm_id": 17335346,
+    "osm_type": "relation",
+    "name": "ООО \"АСПЕКТ-М\"",
+    "employees": 9,
+    "group": "гражданская | 13-15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001513"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1089,
+    "osm_id": 17335347,
+    "osm_type": "relation",
+    "name": "ООО \"ЦВЕТ\" | ООО \"ВТС\"",
+    "employees": 4,
+    "group": "грибоедова канала | 35",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000088"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1104,
+    "osm_id": 17361721,
+    "osm_type": "relation",
+    "name": "ООО \"СТРОЙОТДЕЛ\"",
+    "employees": 3,
+    "group": "невский | 146",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006051"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1121,
+    "osm_id": 17822679,
+    "osm_type": "relation",
+    "name": "ООО \"НПП \"СЕВЕРО-ЗАПАД\" | АО \"ФЕРМЕНКОЛ\" | ООО \"Т-ДАТА\"",
+    "employees": 12,
+    "group": "маяковского | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005214"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1136,
+    "osm_id": 18083348,
+    "osm_type": "relation",
+    "name": "ООО \"ПРОГРЕСССТРОЙ\" | ООО \"КОНВЕНТ\"",
+    "employees": 3,
+    "group": "невский | 88",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005219"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1152,
+    "osm_id": 18996430,
+    "osm_type": "relation",
+    "name": "АО \"РЭС\" | ООО \"ТЕХНОЛОГИИ НОВОГО ДНЯ\" | ООО \"МЕТЭКО-НЕВА\"",
+    "employees": 6,
+    "group": "херсонский | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006095"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1161,
+    "osm_id": 19612680,
+    "osm_type": "relation",
+    "name": "ООО \"ЕВРОХАУС\"",
+    "employees": 26,
+    "group": "пушкинская | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002051"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1188,
+    "osm_id": 20269374,
+    "osm_type": "relation",
+    "name": "ООО \"ГРАНД СЕРКЛ КРУИЗ ЛАЙН\"",
+    "employees": 1,
+    "group": "невский | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004010"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1191,
+    "osm_id": 20271182,
+    "osm_type": "relation",
+    "name": "ООО \"ЭКС ТЕХНОЛОГИИ\" | ООО \"ПРОДИЗАЙНСТРОЙ\"\"",
+    "employees": 5,
+    "group": "большая морская | 3-5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004013"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1250,
+    "osm_id": 28966473,
+    "osm_type": "way",
+    "name": "ООО \"СДМ-БАЛТ-АВТОМАТИКА\"",
+    "employees": 3,
+    "group": "грибоедова канала | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004027"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1256,
+    "osm_id": 29076483,
+    "osm_type": "way",
+    "name": "ООО \"АСТРО\" | ООО \"КАРГО\" | ООО \"ДИДЖИТАЛ БИЛД\" | ООО \"БАЛТПРОМХИМ\"",
+    "employees": 5,
+    "group": "монастырки реки | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003083"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1258,
+    "osm_id": 29076561,
+    "osm_type": "way",
+    "name": "ООО \"СПИИК\" | ООО \"ТД \"АГРОКОМплощадьЕКТ\" | ООО \"БАТТИМ\"",
+    "employees": 7,
+    "group": "невский | 151",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003085"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1270,
+    "osm_id": 30324280,
+    "osm_type": "way",
+    "name": "ООО \"Т-СЕРВИС\"",
+    "employees": 1,
+    "group": "5 советская | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006080"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1276,
+    "osm_id": 30651326,
+    "osm_type": "way",
+    "name": "ООО \"СТРОЙНЭТ\" | ООО \" НПФ \" ТЕХМАШЗАВОД\" | ООО \"НЕВАТОМ\" | ООО \"ВМТ\" | ООО \"СОЛИДУС-КОМПАНИ\" | ООО\"ПСК \"АРМАН\" | ООО \"АНКОРСТРОЙ\" | ООО \"КОМПАНИЯ ОЙЛТРЕЙД\" | АО \"ЛЕННИИХИММАШ-СЕРВИС\" | ООО \"ИНГЕРТЕК\" | ООО \"ЕВРОТЕСТ\"",
+    "employees": 391,
+    "group": "александра невского | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006082"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1283,
+    "osm_id": 32595284,
+    "osm_type": "way",
+    "name": "ООО \"АНД КОНСТРАКШН\" | ООО \"АНХЕЛЬ ГРУПП\" | ООО \"АВТОР\" | ООО \"ФОТОпереулокЕВОД\"",
+    "employees": 7,
+    "group": "новгородская | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006120"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1293,
+    "osm_id": 34176768,
+    "osm_type": "way",
+    "name": "ООО \"РПК \"АЛИСА\" | ООО \"ТулицаС ПОИНТ\" | ООО \"РЕМСТРОЙ\" | ООО \"ВИЛАШ-КШВ\" | ООО \"И.К.Т.\" | ООО \"ПЕТРО-ИНДУСТРИЯ\"",
+    "employees": 189,
+    "group": "тележная | 37",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003096"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1306,
+    "osm_id": 38578114,
+    "osm_type": "way",
+    "name": "АО \"БГИ СПБ\" | ООО \"ИСТ РЕАЛ\"",
+    "employees": 4,
+    "group": "владимирский | 23",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002057"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1308,
+    "osm_id": 38578116,
+    "osm_type": "way",
+    "name": "ООО \"СТК \"СЕВЕРО-ЗАПАД\" | ООО \"СКВАЛА\" | ООО \"АМГ\" | ООО \"АГИ\" | ООО \"ВИКОННЕКТ\" | ООО \"ТЗК СПУТНИК\" | ООО \"ЗЕЛЕННИКЛЕС\" | ООО \"НПО БАЛТЭК\"",
+    "employees": 54,
+    "group": "щербаков | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002059"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1310,
+    "osm_id": 38588208,
+    "osm_type": "way",
+    "name": "АО \"АНИТА\"",
+    "employees": 5,
+    "group": "щербаков | 17",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002061"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1311,
+    "osm_id": 38588209,
+    "osm_type": "way",
+    "name": "ООО \"КДМ\" | ООО \"ТАЛАЙ\"",
+    "employees": 2,
+    "group": "щербаков | 15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002062"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1330,
+    "osm_id": 40894206,
+    "osm_type": "way",
+    "name": "ООО ТК \"ПОЛИМЕРТОРГ\"",
+    "employees": 1,
+    "group": "исполкомская | 9-11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006105"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1339,
+    "osm_id": 41570822,
+    "osm_type": "way",
+    "name": "ЗАО \"ВКЗ ДАГВИНО\"",
+    "employees": 48,
+    "group": "александра невского | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006108"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1343,
+    "osm_id": 41601818,
+    "osm_type": "way",
+    "name": "ООО \"ЦЕНТР НА ОЛЕКО ДУНДИЧА\" | ООО \"СИТИСЕРВИС\" | ООО \"АДМ-ФИНАНС\"",
+    "employees": 54,
+    "group": "мойки реки | 78",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004556"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1344,
+    "osm_id": 41602124,
+    "osm_type": "way",
+    "name": "ЗАО\"НЕВИНПАТ\"",
+    "employees": 57,
+    "group": "пирогова | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004557"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1353,
+    "osm_id": 46369423,
+    "osm_type": "way",
+    "name": "ООО \"БЛАГО\" | ООО \"ЭТАЛОН СТРОЙСЕРВИС\" | ООО \"СИЕННА\" | ООО \"СТИМ\"",
+    "employees": 16,
+    "group": "загородный | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002084"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1355,
+    "osm_id": 46737513,
+    "osm_type": "way",
+    "name": "ООО \"ПУСКАТЕЛЬ\"",
+    "employees": 1,
+    "group": "реки фонтанки | 52",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002086"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1378,
+    "osm_id": 47218347,
+    "osm_type": "way",
+    "name": "ООО \"ГРАНДСТРОЙ\" | ООО \"НОРДФОРТ\" | ООО \"ПРОМСТРОЙКОНСТРУКЦИИ\"",
+    "employees": 219,
+    "group": "новгородская | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006158"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1395,
+    "osm_id": 47457765,
+    "osm_type": "way",
+    "name": "ООО \"БЛАНКТРЭЙДИНГ БР\"",
+    "employees": 1,
+    "group": "реки фонтанки | 50",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002093"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1397,
+    "osm_id": 47514615,
+    "osm_type": "way",
+    "name": "ООО \"ИНТЕРКОМ\" | ООО \"ДИВЕКС\"",
+    "employees": 14,
+    "group": "загородный | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002095"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1398,
+    "osm_id": 47514616,
+    "osm_type": "way",
+    "name": "ООО \"ЮТС ГЛОБАЛ\"",
+    "employees": 1,
+    "group": "кузнечный | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002096"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1408,
+    "osm_id": 48437535,
+    "osm_type": "way",
+    "name": "ООО \"СПБ А2\" | АО \"ГСМК\"",
+    "employees": 150,
+    "group": "кузнечный | 2-4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002106"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1409,
+    "osm_id": 48437538,
+    "osm_type": "way",
+    "name": "ООО \"НАВИГАЦИОННЫЙ ДОМ\" | ООО \"СК ФЕНИКС\"",
+    "employees": 17,
+    "group": "колокольная | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002107"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1428,
+    "osm_id": 51257176,
+    "osm_type": "way",
+    "name": "ООО \"улицаЬТРАПОЛИМЕРЫ\"",
+    "employees": 6,
+    "group": "невский | 180",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006143"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1433,
+    "osm_id": 51260422,
+    "osm_type": "way",
+    "name": "ООО \"АЙСБЕРГ\"",
+    "employees": 1,
+    "group": "конная | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006142"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1439,
+    "osm_id": 51260674,
+    "osm_type": "way",
+    "name": "ООО \"АЗС КОМПАНИ\"",
+    "employees": 10,
+    "group": "невский | 170",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006148"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1447,
+    "osm_id": 51262863,
+    "osm_type": "way",
+    "name": "ООО \"АРМКО\"",
+    "employees": 4,
+    "group": "невский | 148",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006188"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1449,
+    "osm_id": 51262905,
+    "osm_type": "way",
+    "name": "ООО \"БАУМОДулицаЬ\"",
+    "employees": 1,
+    "group": "конная | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006190"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1460,
+    "osm_id": 51264470,
+    "osm_type": "way",
+    "name": "ООО \"ЦЕНТР-ИНВЕСТ-СТРОЙ\"",
+    "employees": 46,
+    "group": "невский | 117",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003119"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1466,
+    "osm_id": 51264891,
+    "osm_type": "way",
+    "name": "ООО \"ИНТЕР-ГЕО\"",
+    "employees": 4,
+    "group": "невский | 131",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003125"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1480,
+    "osm_id": 51328506,
+    "osm_type": "way",
+    "name": "ООО \"РА\" | ООО \"ЗНАК\"",
+    "employees": 2,
+    "group": "невский | 107",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003139"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1492,
+    "osm_id": 51411008,
+    "osm_type": "way",
+    "name": "ООО \"ФИРМА РЕМИЗ ЛТД\" | ООО \"УК \"ЧЕЛЯБИНСКАЯ\"",
+    "employees": 8,
+    "group": "кирпичный | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000100"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1506,
+    "osm_id": 52153158,
+    "osm_type": "way",
+    "name": "АО \"СИНЕРГИЯ\" | ООО \"СПЕЦИАЛИЗИРОВАННЫЙ ЗАСТРОЙЩИК \"КРОНУНГ ЮГ\" | ООО \"ООО КДВ ГРУПП\"",
+    "employees": 22,
+    "group": "гороховая | 16",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000112"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1507,
+    "osm_id": 52153160,
+    "osm_type": "way",
+    "name": "ООО \"СПБ-ГИПРОШАХТ\"",
+    "employees": 312,
+    "group": "гороховая | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000113"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1550,
+    "osm_id": 53501059,
+    "osm_type": "way",
+    "name": "ООО \"СЕРВИС Кулица\"",
+    "employees": 1,
+    "group": "перевозная | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000522",
+        "intersection_m2": 287.9564406558987,
+        "source_coverage": 1.0000000360404975,
+        "target_coverage": 1.0000000358994046,
+        "iou": 1.0000000719399047
+      }
+    ]
+  },
+  {
+    "source_index_1based": 1551,
+    "osm_id": 53501060,
+    "osm_type": "way",
+    "name": "ООО \"СУДОЭЛАН\"",
+    "employees": 181,
+    "group": "реки фонтанки | 203",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000523",
+        "intersection_m2": 26613.629413036524,
+        "source_coverage": 1.0000000258590853,
+        "target_coverage": 1.000000025856865,
+        "iou": 1.000000051715952
+      }
+    ]
+  },
+  {
+    "source_index_1based": 1556,
+    "osm_id": 53513082,
+    "osm_type": "way",
+    "name": "ООО \"ЭВОХИМ\"",
+    "employees": 2,
+    "group": "днепропетровская | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003148"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1557,
+    "osm_id": 53513083,
+    "osm_type": "way",
+    "name": "ООО \"С-КОПИ\"",
+    "employees": 35,
+    "group": "днепропетровская | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003149"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1570,
+    "osm_id": 53513100,
+    "osm_type": "way",
+    "name": "ООО \"КОНТУР СПБ\" | АО \"НИИ ПРОБЛЕМ АВТОМАТИЗАЦИИ \"СЕВЕРЭВМКОМплощадьЕКС\"",
+    "employees": 14,
+    "group": "днепропетровская | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003162"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1572,
+    "osm_id": 53513102,
+    "osm_type": "way",
+    "name": "ООО \"ДИСКАРТ СТУДИО\" | ООО \"ВИК-ВИДЕО\"",
+    "employees": 4,
+    "group": "роменская | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003164"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1595,
+    "osm_id": 53573864,
+    "osm_type": "way",
+    "name": "ООО \"МОДЕРН-ПРОЕКТ\" | ООО \"ДАЛЬПИТЕРСВЯЗЬ\" | ООО \"ФИНКОМ\" | ООО \"ЦЕНТР \"ДЕТСКИЙ ХОР ТЕЛЕ-РАДИО СПБ\" | ООО \"ИНВЕСТСПБ\" | ООО \"ТЕХМОНТАЖСТРОЙ\" | ООО \"СТРОЙГРУПП\" | ООО \"ТК \"АЛХО-НЕРУД\" | ООО \"ГЕОС СТАТИКА\"",
+    "employees": 130,
+    "group": "лиговский | 94",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003187"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1601,
+    "osm_id": 53573870,
+    "osm_type": "way",
+    "name": "ООО \"КОРОЗ\" | ООО \"БЕТОНСТРОЙ\"",
+    "employees": 6,
+    "group": "транспортный | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003193"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1605,
+    "osm_id": 53573874,
+    "osm_type": "way",
+    "name": "ООО \"МАГИСТРАЛЬ\"",
+    "employees": 3,
+    "group": "транспортный | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003197"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1607,
+    "osm_id": 53573876,
+    "osm_type": "way",
+    "name": "ООО \"НБП\" | ООО \"РСГ АРМАТУРА\"",
+    "employees": 24,
+    "group": "лиговский | 92",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003199"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1617,
+    "osm_id": 53646327,
+    "osm_type": "way",
+    "name": "ООО \"ЭКСПРЕСС-ГРУЗЧИКИ ПЕТЕРБУРГ\" | ООО \"ЦЕХ М300\" | ООО \"ВСТ\"",
+    "employees": 3,
+    "group": "лиговский | 126",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003207"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1630,
+    "osm_id": 53646348,
+    "osm_type": "way",
+    "name": "ООО \"ТАЙВАС\" | ООО \"НЭК-СПБ\"",
+    "employees": 5,
+    "group": "черняховского | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003220"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1653,
+    "osm_id": 53755261,
+    "osm_type": "way",
+    "name": "ООО \"НАСЛЕДИЕ\"",
+    "employees": 4,
+    "group": "роменская | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003243"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1662,
+    "osm_id": 53755270,
+    "osm_type": "way",
+    "name": "ООО \"СИСТЕМА ИНТЕГРАЦИИ КАДРОВ\"",
+    "employees": 38,
+    "group": "канала обводного | 53",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003252"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1663,
+    "osm_id": 53755272,
+    "osm_type": "way",
+    "name": "ООО \"ПРОМЫШЛЕННОЕ СнабережнаяЖЕНИЕ ПРЕДПРИЯТИЙ\"",
+    "employees": 1,
+    "group": "черняховского | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003253"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1689,
+    "osm_id": 53755325,
+    "osm_type": "way",
+    "name": "ООО \"МЕРГЕР\" | ООО \"ВИРХАУС\"",
+    "employees": 6,
+    "group": "черняховского | 35",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003279"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1719,
+    "osm_id": 56020015,
+    "osm_type": "way",
+    "name": "ООО \"БЕТА\"",
+    "employees": 1,
+    "group": "разъезжая | 26-28",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002224"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1725,
+    "osm_id": 56020029,
+    "osm_type": "way",
+    "name": "ООО \"ТК \"НЕРУДНЫХ МАТЕРИАЛОВ\"",
+    "employees": 2,
+    "group": "марата | 51",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002230"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1726,
+    "osm_id": 56020030,
+    "osm_type": "way",
+    "name": "ООО \"ПРОФСИТИ\"",
+    "employees": 9,
+    "group": "достоевского | 24",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002231"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1733,
+    "osm_id": 56020042,
+    "osm_type": "way",
+    "name": "ООО \"ОПК\"",
+    "employees": 27,
+    "group": "марата | 47-49",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002238"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1746,
+    "osm_id": 56077111,
+    "osm_type": "way",
+    "name": "ООО \"ЭКСпереулокТ\"",
+    "employees": 3,
+    "group": "лиговский | 72",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003306"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1758,
+    "osm_id": 56077126,
+    "osm_type": "way",
+    "name": "ООО \"ВЕРЕСК\" | ООО \"СМУ-27\" | ООО \"ДИНАМИКА\" | ООО \"ФС\" | ООО \"ЮПИТЕР\"",
+    "employees": 33,
+    "group": "лиговский | 74",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003318"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1776,
+    "osm_id": 56230995,
+    "osm_type": "way",
+    "name": "ООО \"АВРОРА АРТ\"",
+    "employees": 2,
+    "group": "грибоедова канала | 168",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000543",
+        "intersection_m2": 525.3866250638321,
+        "source_coverage": 1.0,
+        "target_coverage": 0.9999999999795014,
+        "iou": 0.9999999999795012
+      }
+    ]
+  },
+  {
+    "source_index_1based": 1779,
+    "osm_id": 56761163,
+    "osm_type": "way",
+    "name": "ООО \"ПРОФТОРГ\" | ООО \"СП ЛОЯЛТИ\"",
+    "employees": 2,
+    "group": "рубинштейна | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002246"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1783,
+    "osm_id": 56761172,
+    "osm_type": "way",
+    "name": "АО \"ЛИДЕР\" | АО \"ТРИУМФ\"",
+    "employees": 2,
+    "group": "рубинштейна | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002250"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1785,
+    "osm_id": 57769102,
+    "osm_type": "way",
+    "name": "ООО \"СКАНДИТЕК ИНЖИНИРИНГ\" | ООО \"АЗИМУТ\"",
+    "employees": 2,
+    "group": "садовая | 121",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000544",
+        "intersection_m2": 398.7507204564605,
+        "source_coverage": 0.999999999948194,
+        "target_coverage": 0.9999999999674943,
+        "iou": 0.9999999999156883
+      }
+    ]
+  },
+  {
+    "source_index_1based": 1809,
+    "osm_id": 60195639,
+    "osm_type": "way",
+    "name": "ООО \"МЕТКЕМ\" | АО \"НЕВА АЛЬЯНС ГРУПП\" | ООО \"ЦВО\" | ООО \"ПСС. ЦИФРОВЫЕ РЕШЕНИЯ\" | АО \"СКАНДИНАВИАН ИНТЕРИОРС\"",
+    "employees": 32,
+    "group": "невский | 104",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005257"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1810,
+    "osm_id": 60195641,
+    "osm_type": "way",
+    "name": "ООО \"ТЕХАВТО\" | ООО \"СК \"РЕНОВАЦИЯ\"",
+    "employees": 8,
+    "group": "невский | 98",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005256"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1818,
+    "osm_id": 60196036,
+    "osm_type": "way",
+    "name": "ООО \"ПРОСПЕКТ-М\"",
+    "employees": 1,
+    "group": "невский | 80",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005264"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1822,
+    "osm_id": 60198689,
+    "osm_type": "way",
+    "name": "ООО \"ИНИЦИАТИВА\"",
+    "employees": 4,
+    "group": "невский | 68",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005266"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1827,
+    "osm_id": 60203061,
+    "osm_type": "way",
+    "name": "ООО \"СИТ-Р СПБ\"",
+    "employees": 25,
+    "group": "невский | 48",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004047"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1850,
+    "osm_id": 60227745,
+    "osm_type": "way",
+    "name": "ООО \"ТРЕ БИКЬЕРИ\"",
+    "employees": 9,
+    "group": "транспортный | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003359"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1881,
+    "osm_id": 60353339,
+    "osm_type": "way",
+    "name": "ООО \"НЕВСКИЙ ЗНАК\"",
+    "employees": 2,
+    "group": "жуковского | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005249"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1898,
+    "osm_id": 60354394,
+    "osm_type": "way",
+    "name": "ООО \"ПРАВОВОЕ И ФИНАНСОВОЕ АГЕНТСТВО \"АНТИРЕЙДЕР\"",
+    "employees": 1,
+    "group": "маяковского | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005296"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1899,
+    "osm_id": 60913173,
+    "osm_type": "way",
+    "name": "ООО \"ИГНИС ЛОГИСТИК\"",
+    "employees": 1,
+    "group": "лиговский | 89",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002252"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1909,
+    "osm_id": 60913187,
+    "osm_type": "way",
+    "name": "ООО \"БАЛТдорогаСТРОЙ\"",
+    "employees": 5,
+    "group": "лиговский | 75-77",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002262"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1912,
+    "osm_id": 60913191,
+    "osm_type": "way",
+    "name": "ООО \"ВЫБОР\"",
+    "employees": 17,
+    "group": "лиговский | 85",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002265"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1919,
+    "osm_id": 60913204,
+    "osm_type": "way",
+    "name": "АО \"ЛИГОВКА\" | ООО \"ПМРК\" | ООО \"ДТСК\"",
+    "employees": 45,
+    "group": "лиговский | 73",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002272"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1923,
+    "osm_id": 60913210,
+    "osm_type": "way",
+    "name": "ООО \"ПИЩЕВОЙ КОМБИНАТ \"ЛИНФАС\" | ООО \"УТКИНА ЗАВОДЬ СПБ\"",
+    "employees": 38,
+    "group": "коломенская | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002276"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1936,
+    "osm_id": 61485535,
+    "osm_type": "way",
+    "name": "ООО \"СОЛДЕР ГРУП\" | ООО \"СИТЭК СПБ\" | ООО \"ПРОМЫШЛЕННЫЕ ИЗМЕРЕНИЯ\"",
+    "employees": 24,
+    "group": "лиговский | 43-45",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002286"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1948,
+    "osm_id": 61490771,
+    "osm_type": "way",
+    "name": "ООО \"МЕДСИ САНКТ-ПЕТЕРБУРГ\"",
+    "employees": 287,
+    "group": "марата | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002298"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1959,
+    "osm_id": 61580027,
+    "osm_type": "way",
+    "name": "ООО \"ОВИ ОУ\"",
+    "employees": 3,
+    "group": "марата | 26",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002309"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1976,
+    "osm_id": 61588513,
+    "osm_type": "way",
+    "name": "ООО \"ВЫМПЕЛ-ПРАЙМ\"",
+    "employees": 1,
+    "group": "марата | 54",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002326"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1978,
+    "osm_id": 61588517,
+    "osm_type": "way",
+    "name": "ООО \"площадьК\"",
+    "employees": 1,
+    "group": "коломенская | 25",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002328"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1983,
+    "osm_id": 61647613,
+    "osm_type": "way",
+    "name": "ООО \"СФЕРА\"",
+    "employees": 4,
+    "group": "стремянная | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002333"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 1995,
+    "osm_id": 61650429,
+    "osm_type": "way",
+    "name": "ООО \"ПРОМ-ТЕХНО\"",
+    "employees": 1,
+    "group": "поварской | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002342"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2016,
+    "osm_id": 61679126,
+    "osm_type": "way",
+    "name": "ООО \"ВЕЛЕНА ВЕЛЕС\"",
+    "employees": 1,
+    "group": "графский | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002363"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2019,
+    "osm_id": 61679137,
+    "osm_type": "way",
+    "name": "ООО \"БОГАТЫРЬ\"",
+    "employees": 1,
+    "group": "владимирский | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002366"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2022,
+    "osm_id": 61679148,
+    "osm_type": "way",
+    "name": "ООО \"ИЗДАТЕЛЬСТВО \"ДИЛЯ\"",
+    "employees": 10,
+    "group": "стремянная | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002369"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2056,
+    "osm_id": 61738340,
+    "osm_type": "way",
+    "name": "ООО \"МТК\"",
+    "employees": 1,
+    "group": "достоевского | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002403"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2069,
+    "osm_id": 61738360,
+    "osm_type": "way",
+    "name": "ООО \"СПЕЦСТРОЙ СЕВЕРО-ЗАПАД\"",
+    "employees": 11,
+    "group": "достоевского | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002416"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2097,
+    "osm_id": 66067670,
+    "osm_type": "way",
+    "name": "ООО \"М-ГРАФИКА\" | ООО \"МЕТАЛЛОГРАФИКА\"",
+    "employees": 48,
+    "group": "малая морская | 21",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004574"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2125,
+    "osm_id": 66309907,
+    "osm_type": "way",
+    "name": "ООО \"ТЕплощадьОЭНЕРГОСТРОЙ ТМ\" | ООО \"НВТ\"",
+    "employees": 2,
+    "group": "казанская | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000132"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2139,
+    "osm_id": 66319045,
+    "osm_type": "way",
+    "name": "ООО \"АРМАТОР\"",
+    "employees": 11,
+    "group": "гороховая | 38",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000146"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2147,
+    "osm_id": 66319515,
+    "osm_type": "way",
+    "name": "ООО \"РУСМЕТ-К\" | ООО \"АЗБУКА СПБ\" | ООО \"ДАЛЯ\"",
+    "employees": 71,
+    "group": "тележная | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003395"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2148,
+    "osm_id": 66319516,
+    "osm_type": "way",
+    "name": "ООО \"АБЗ-КОТЕЛЬНИКИ\" | ООО \"ЛИКАРД\" | ООО \"АЙВОРИ\" | ООО \"ГНБ-СЕРВИС\" | ООО \"СМОЛЬНИНСКОЕ\" | ООО \"РЕСУРСТРАНС\" | ООО \"АВТОКРАТИЯ\"",
+    "employees": 58,
+    "group": "тележная | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003396"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2170,
+    "osm_id": 66331463,
+    "osm_type": "way",
+    "name": "ООО \"МЕДИКАЛДЕВАЙС\"",
+    "employees": 1,
+    "group": "мойки реки | 58",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001523"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2189,
+    "osm_id": 66339285,
+    "osm_type": "way",
+    "name": "ООО \"БЕЛЫЙ КОТ\"",
+    "employees": 1,
+    "group": "гривцова | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001541"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2222,
+    "osm_id": 66349444,
+    "osm_type": "way",
+    "name": "ООО \"ЭЛЛЕРОН\"",
+    "employees": 5,
+    "group": "апраксин | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000156"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2256,
+    "osm_id": 66462829,
+    "osm_type": "way",
+    "name": "ООО \"КОМПРОМИСС\" | ООО \"ИЗМЕРИТЕЛЬНЫЕ МАШИНЫ\" | ООО ПСК \"НАСТРОЙ\" | ООО \"РЕКПРОФ\" | ООО \"ЭТАЛОНСТРОЙ\" | ООО \"ЛЮМИ\"",
+    "employees": 75,
+    "group": "реки фонтанки | 59",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000190"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2288,
+    "osm_id": 66501009,
+    "osm_type": "way",
+    "name": "ООО \"ТЕплощадьОБАЛТ\" | ООО \"ТИПОГРАФИКА\" | ООО \"НЕВА СТАР\" | ООО \"К-33\" | ООО \"СТРОИТЕЛЬНЫЕ ТЕХНОЛОГИИ\" | ООО \"ТСК\" | ООО \"ГЛОБУС-МАРИН\" | ООО \"АВИА\" | ЗАО \"ЭНЕРГОПРИБОР\"",
+    "employees": 48,
+    "group": "атаманская | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003459"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2315,
+    "osm_id": 66519259,
+    "osm_type": "way",
+    "name": "ООО \"МЕГАПОЛИС-ПРОЕКТ\"",
+    "employees": 5,
+    "group": "крылова | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000206"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2323,
+    "osm_id": 66578548,
+    "osm_type": "way",
+    "name": "ООО\"КОМПАНИЯ \"АТК-СТУДИО\"",
+    "employees": 2,
+    "group": "исполкомская | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006194"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2325,
+    "osm_id": 66578570,
+    "osm_type": "way",
+    "name": "ООО \"НОРД-ВЕСТ МЕНЕДЖМЕНТ\"",
+    "employees": 20,
+    "group": "херсонская | 39",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006196"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2374,
+    "osm_id": 66867013,
+    "osm_type": "way",
+    "name": "ООО \"АКВАРЕАГЕНТ\"",
+    "employees": 1,
+    "group": "банковский | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000227"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2378,
+    "osm_id": 66875037,
+    "osm_type": "way",
+    "name": "ООО \"ТРАНЗИТ-СЕРВИС\"",
+    "employees": 12,
+    "group": "итальянская | 15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004068"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2386,
+    "osm_id": 66925437,
+    "osm_type": "way",
+    "name": "ООО \"НЕКСТОНС СТП\" | ООО \"СПЕЦИАЛЬНЫЕ ТЕХНОЛОГИИ СТРОИТЕЛЬСТВА\" | ООО \"Ф1 СЕВЕРО-ЗАПАД\" | ООО \"КАВАНТИ\" | ООО \"ФЕРНОУ КАПИТАЛ\"",
+    "employees": 72,
+    "group": "невский | 32-34",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-004071",
+        "intersection_m2": 2024.616000499303,
+        "source_coverage": 0.638048866284807,
+        "target_coverage": 1.0,
+        "iou": 0.638048866284807
+      },
+      {
+        "target_id": "bldg-004299",
+        "intersection_m2": 1148.400729610476,
+        "source_coverage": 0.361913460818202,
+        "target_coverage": 0.9999999999257828,
+        "iou": 0.3619134608084809
+      },
+      {
+        "target_id": "bldg-004300",
+        "intersection_m2": 0.12466653859533494,
+        "source_coverage": 3.928811369404762e-05,
+        "target_coverage": 1.0000003812691438,
+        "iou": 3.928811369463613e-05
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2405,
+    "osm_id": 67143266,
+    "osm_type": "way",
+    "name": "ООО \"МИЛКСЕРВИС\" | ООО \"ПАРИТУС\" | ООО \"ХИМТЕХ АЛЬЯНС\"",
+    "employees": 6,
+    "group": "гороховая | 49",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001585"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2409,
+    "osm_id": 67143280,
+    "osm_type": "way",
+    "name": "ООО \"МЕГАЛИТ-СЗ\"",
+    "employees": 1,
+    "group": "садовая | 40",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001589"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2412,
+    "osm_id": 67143290,
+    "osm_type": "way",
+    "name": "ООО \"РУБЕЖПРОДУКТ\" | ООО \"ИЗЕНМАНН РУС\" | ООО МКК \"АДЕЛАИДА\" | ООО\"МЛМ НЕВА ТРЕЙД\"",
+    "employees": 251,
+    "group": "ефимова | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001592"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2438,
+    "osm_id": 67386868,
+    "osm_type": "way",
+    "name": "ООО \"ТАЗМАР\"",
+    "employees": 29,
+    "group": "подьяческая средняя | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004602"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2462,
+    "osm_id": 67548590,
+    "osm_type": "way",
+    "name": "ООО \"ЧЕРНИЛА\"",
+    "employees": 1,
+    "group": "мойки реки | 35",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004078"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2468,
+    "osm_id": 68048373,
+    "osm_type": "way",
+    "name": "ООО \"ЗИП-ЦЕНТР\"",
+    "employees": 1,
+    "group": "грибоедова канала | 109",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004626"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2515,
+    "osm_id": 68944032,
+    "osm_type": "way",
+    "name": "ООО \"ПК \"ЗВЕЗДА\"",
+    "employees": 1,
+    "group": "пирогова | 15",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004672"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2519,
+    "osm_id": 68944056,
+    "osm_type": "way",
+    "name": "ООО \"площадьАТФОРМА КИР\" | ООО \"ИНТЕР БАЗЛ\" | ООО \"КАЙЛАС\"",
+    "employees": 5,
+    "group": "пирогова | 17",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004676"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2542,
+    "osm_id": 69741410,
+    "osm_type": "way",
+    "name": "ООО \"СПЕЦТЕХНИКА+\"",
+    "employees": 1,
+    "group": "почтамтская | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004690"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2572,
+    "osm_id": 70732361,
+    "osm_type": "way",
+    "name": "ООО \"ВПТ\"",
+    "employees": 1,
+    "group": "мойки реки | 90",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004719"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2591,
+    "osm_id": 72115033,
+    "osm_type": "way",
+    "name": "ООО \"АСА-СТРОЙ\"",
+    "employees": 9,
+    "group": "большая подьяческая | 39",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001608"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2606,
+    "osm_id": 72115143,
+    "osm_type": "way",
+    "name": "ООО \"ТИШБИ\" | ООО \"ГАРМОНИЯ\"",
+    "employees": 2,
+    "group": "реки фонтанки | 137",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001619"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2617,
+    "osm_id": 72115246,
+    "osm_type": "way",
+    "name": "ООО \"ТЕТРИС МОДулицаЬ\"",
+    "employees": 1,
+    "group": "макаренко | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000560",
+        "intersection_m2": 938.7724311535775,
+        "source_coverage": 0.9999999999715692,
+        "target_coverage": 0.9999999999602945,
+        "iou": 0.9999999999318636
+      },
+      {
+        "target_id": "bldg-000395",
+        "intersection_m2": 1.1785825875789899e-08,
+        "source_coverage": 1.2554507870424168e-11,
+        "target_coverage": 1.1498947936516052e-11,
+        "iou": 6.001783424808391e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2628,
+    "osm_id": 72890361,
+    "osm_type": "way",
+    "name": "ООО \"Е А ИНТЕРНЕШНЛ\" | ООО \"МОТИВАТОР\"",
+    "employees": 7,
+    "group": "ефимова | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001637"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2637,
+    "osm_id": 74164952,
+    "osm_type": "way",
+    "name": "ООО \"МЕТРОСПЕЦСТРОЙ-2\" | ООО \"ТРАНС АЛЬЯНС СПБ\" | ЗАО \"НПФ \"АРГОС\" | ЗАО\"БАЛАМА\"",
+    "employees": 97,
+    "group": "бойцова | 4",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001642"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2640,
+    "osm_id": 74173201,
+    "osm_type": "way",
+    "name": "ООО \"КАНДЕЛЛЯБРА ПИК\" | ООО \"ВЕКТОР ПБ\"",
+    "employees": 6,
+    "group": "ефимова | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001645"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2710,
+    "osm_id": 79095341,
+    "osm_type": "way",
+    "name": "ООО \"ЗКП\"",
+    "employees": 4,
+    "group": "садовая | 117",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000621",
+        "intersection_m2": 306.78896139621554,
+        "source_coverage": 0.9999999999234102,
+        "target_coverage": 0.9999999999297514,
+        "iou": 0.9999999998531616
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2723,
+    "osm_id": 79095360,
+    "osm_type": "way",
+    "name": "ООО \"ГРИН СТРИМ ЛОГИСТИКА\"",
+    "employees": 9,
+    "group": "садовая | 77",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000634",
+        "intersection_m2": 1655.918217586394,
+        "source_coverage": 0.9999999999770539,
+        "target_coverage": 0.9999999999570038,
+        "iou": 0.9999999999340579
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2734,
+    "osm_id": 79885428,
+    "osm_type": "way",
+    "name": "ООО \"ЛИНТЕХН\"",
+    "employees": 1,
+    "group": "реки фонтанки | 183",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000645",
+        "intersection_m2": 1792.5685786165507,
+        "source_coverage": 0.9999999999917365,
+        "target_coverage": 0.9999999999591963,
+        "iou": 0.9999999999509328
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2741,
+    "osm_id": 79885437,
+    "osm_type": "way",
+    "name": "ООО \"АЛЬЯНС-ПРОЕКТИРОВАНИЕ\" | ООО \"ПАК-ЛАЙН СЕРВИС\" | ООО \"ПАК-ЛАЙН.РУ\"",
+    "employees": 4,
+    "group": "английский | 43",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000652",
+        "intersection_m2": 540.3859318401882,
+        "source_coverage": 0.9999999782147432,
+        "target_coverage": 0.9999999782364482,
+        "iou": 0.9999999564511923
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2748,
+    "osm_id": 79885449,
+    "osm_type": "way",
+    "name": "ООО \"ИМЭКС\" | ООО \"СКАРАБЕЙ\"",
+    "employees": 8,
+    "group": "садовая | 104",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000659",
+        "intersection_m2": 674.6419656717327,
+        "source_coverage": 0.9999999999683891,
+        "target_coverage": 0.9999999999828285,
+        "iou": 0.9999999999512175
+      },
+      {
+        "target_id": "bldg-000402",
+        "intersection_m2": 7.230136159046274e-09,
+        "source_coverage": 1.0716997350763328e-11,
+        "target_coverage": 1.0805164706976483e-11,
+        "iou": 5.3804502182069455e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2754,
+    "osm_id": 80260096,
+    "osm_type": "way",
+    "name": "ООО \"АЛЬБУКС ГРУПП\"",
+    "employees": 1,
+    "group": "жуковского | 29",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005268"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2759,
+    "osm_id": 80260633,
+    "osm_type": "way",
+    "name": "ООО \"НАШ ДОМ\"",
+    "employees": 7,
+    "group": "жуковского | 47",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005275"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2785,
+    "osm_id": 80329824,
+    "osm_type": "way",
+    "name": "ООО \"переулокСОНАЛЬНОЕ ДЕЛО\"",
+    "employees": 1,
+    "group": "грибоедова канала | 136",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000679",
+        "intersection_m2": 518.1355599772752,
+        "source_coverage": 0.9999999999561519,
+        "target_coverage": 0.9999999999706477,
+        "iou": 0.9999999999267996
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2800,
+    "osm_id": 80329863,
+    "osm_type": "way",
+    "name": "ООО \"ГРИН ХАУЗ ТРЕЙДИНГ\"",
+    "employees": 1,
+    "group": "грибоедова канала | 132",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000694",
+        "intersection_m2": 1093.5947157386372,
+        "source_coverage": 0.999999999979131,
+        "target_coverage": 0.9999999999850738,
+        "iou": 0.9999999999642047
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2805,
+    "osm_id": 80329881,
+    "osm_type": "way",
+    "name": "АО НПК \"ТЕХЭЛЕКТРО\" | ООО \"АРИЯ ТВ\" | ООО \"ВИРИДИАН ТРЕЙД\"",
+    "employees": 240,
+    "group": "грибоедова канала | 130",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000699",
+        "intersection_m2": 848.9978499326148,
+        "source_coverage": 0.9999999999840731,
+        "target_coverage": 0.9999999999999994,
+        "iou": 0.9999999999840725
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2824,
+    "osm_id": 80343001,
+    "osm_type": "way",
+    "name": "ООО \"МЕГАСТРОЙ\" | ООО \"А-ОПТИМУС\" | ООО \"РУСФАРМТЕХ\" | ООО \"АМЛ-РУС\" | ООО \"СТИМулица\" | ООО \"СТАЛЕГ\" | ООО \"СЗТП\"",
+    "employees": 48,
+    "group": "грибоедова канала | 126",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000718",
+        "intersection_m2": 1947.6992446240436,
+        "source_coverage": 0.9999999997019948,
+        "target_coverage": 0.9999999997137377,
+        "iou": 0.9999999994157325
+      },
+      {
+        "target_id": "bldg-001331",
+        "intersection_m2": 2.9214515251396733e-09,
+        "source_coverage": 1.4999500217154838e-12,
+        "target_coverage": 3.521944903533285e-10,
+        "iou": 1.4935890224742474e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2841,
+    "osm_id": 80372613,
+    "osm_type": "way",
+    "name": "ООО \"ЛЕНОБЛТРАНС\"",
+    "employees": 28,
+    "group": "жуковского | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004994"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2860,
+    "osm_id": 80415282,
+    "osm_type": "way",
+    "name": "ООО \"СТАНДАРТ площадьЮС\" | ООО \"ДА-ТРЕВЕЛ\"",
+    "employees": 40,
+    "group": "корсакова римского | 45",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000746",
+        "intersection_m2": 1437.5753460767796,
+        "source_coverage": 0.9999999999820011,
+        "target_coverage": 0.9999999999750656,
+        "iou": 0.9999999999570665
+      },
+      {
+        "target_id": "bldg-001052",
+        "intersection_m2": 1.1589690984692425e-08,
+        "source_coverage": 8.06197116284215e-12,
+        "target_coverage": 5.79311533134065e-11,
+        "iou": 7.077090093139421e-12
+      },
+      {
+        "target_id": "bldg-001346",
+        "intersection_m2": 5.836839906477216e-09,
+        "source_coverage": 4.060197555767222e-12,
+        "target_coverage": 2.0028194501728286e-11,
+        "iou": 3.3758345583435745e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 2874,
+    "osm_id": 80424624,
+    "osm_type": "way",
+    "name": "ООО \"АЙ ПИ ЭН ИНЖИНИРИНГ\"",
+    "employees": 3,
+    "group": "лермонтовский | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000760"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2888,
+    "osm_id": 82515934,
+    "osm_type": "way",
+    "name": "ООО \"СТ ТЕЛЕКОМ\"",
+    "employees": 1,
+    "group": "мойки реки | 40",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004090"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2908,
+    "osm_id": 84734083,
+    "osm_type": "way",
+    "name": "ООО \"АВА- ПЕТЕР- СТРОЙ\"",
+    "employees": 5,
+    "group": "невский | 22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004091"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2911,
+    "osm_id": 84734089,
+    "osm_type": "way",
+    "name": "ООО \"ПАЛИСАНДР\"",
+    "employees": 8,
+    "group": "большая конюшенная | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004094"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2914,
+    "osm_id": 84832529,
+    "osm_type": "way",
+    "name": "ООО \"ЛОМБАРД \"НОВОЕ ВРЕМЯ\"",
+    "employees": 1,
+    "group": "большая конюшенная | 17",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004097"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2918,
+    "osm_id": 84832732,
+    "osm_type": "way",
+    "name": "ООО \"АМГ\"",
+    "employees": 52,
+    "group": "волынский | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004101"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2920,
+    "osm_id": 87215273,
+    "osm_type": "way",
+    "name": "ООО \"СТРОЙКОМплощадьЕКТ\"",
+    "employees": 1,
+    "group": "лиговский | 48",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003481"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2928,
+    "osm_id": 87294740,
+    "osm_type": "way",
+    "name": "ООО \"ЭНЕРГЕТИК\"",
+    "employees": 3,
+    "group": "исполкомская | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006180"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2947,
+    "osm_id": 87563646,
+    "osm_type": "way",
+    "name": "ООО \"ФРАЙДЭЙ\"",
+    "employees": 4,
+    "group": "конная | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006201"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2960,
+    "osm_id": 87994691,
+    "osm_type": "way",
+    "name": "ООО \"КОМПАНИЯ \"НОВЫЙ ТЕЛЕФОН\"",
+    "employees": 2,
+    "group": "бакунина | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006208"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2967,
+    "osm_id": 88260577,
+    "osm_type": "way",
+    "name": "ООО \"СИНЕРГИЯ УСПЕХА\"",
+    "employees": 1,
+    "group": "бакунина | 19-25",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006249"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2989,
+    "osm_id": 88524808,
+    "osm_type": "way",
+    "name": "ООО \"ПРОГРЕСС\" | ООО \"САТА\" | ООО \"ИНМЕДПРО\" | ООО \"ПК БКЗ\" | ООО \"ГЕО площадьЮС\"",
+    "employees": 54,
+    "group": "бакунина | 29",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006237"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2996,
+    "osm_id": 88703741,
+    "osm_type": "way",
+    "name": "ООО \"ЭКОЭНЕРДЖИСПБ\" | ООО \"СТАУТ\"",
+    "employees": 15,
+    "group": "моисеенко | 41",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006242"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 2999,
+    "osm_id": 88703754,
+    "osm_type": "way",
+    "name": "ООО \"ВИНТОРГ\"",
+    "employees": 1,
+    "group": "синопская | 64",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006279"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3007,
+    "osm_id": 88703775,
+    "osm_type": "way",
+    "name": "ООО \"СТРАТЕГИЯ 2020\" | ООО \"АТТ\" | ООО \"СКИФ\"",
+    "employees": 30,
+    "group": "синопская | 50",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006287"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3012,
+    "osm_id": 88703798,
+    "osm_type": "way",
+    "name": "ООО \"СТ СИСТЕМЫ\"",
+    "employees": 6,
+    "group": "моисеенко | 39",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-006290"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3033,
+    "osm_id": 88718209,
+    "osm_type": "way",
+    "name": "ООО \"КОЛОРИТ ЭКСпереулокТ\" | ООО \"ПРОМСЕРВИС\"",
+    "employees": 4,
+    "group": "новгородская | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005313"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3055,
+    "osm_id": 89579729,
+    "osm_type": "way",
+    "name": "ООО \"ТРАСТ\" | ООО \"АВРОРА\" | ООО \"КОНСАЛТ ПАРТНЕР\" | ООО \"РУСКАМЕНЬ\" | ООО МКК \"МИКРОКЛАД\"",
+    "employees": 25,
+    "group": "8 советская | 48",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005300"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3067,
+    "osm_id": 89582377,
+    "osm_type": "way",
+    "name": "ООО \"ЦЕНТР ИНФОРМАЦИОННЫХ ТЕХНОЛОГИЙ \"МЕБИУС\"",
+    "employees": 3,
+    "group": "лоцманская | 10-14",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000773",
+        "intersection_m2": 1125.2736690996826,
+        "source_coverage": 1.000000837249665,
+        "target_coverage": 1.0000008372349343,
+        "iou": 1.0000016744860012
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3070,
+    "osm_id": 89582384,
+    "osm_type": "way",
+    "name": "АО \"МОНТАЖНАЯ БАЗА\"",
+    "employees": 13,
+    "group": "английский | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000776",
+        "intersection_m2": 1266.686353594725,
+        "source_coverage": 0.9999999999887538,
+        "target_coverage": 0.9999999999873159,
+        "iou": 0.9999999999760698
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3089,
+    "osm_id": 89707421,
+    "osm_type": "way",
+    "name": "ООО \"УК \"МУРИНО\" | ООО \"КАПИТАЛСТРОЙ\"",
+    "employees": 18,
+    "group": "мытнинская | 13",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005346"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3120,
+    "osm_id": 90864686,
+    "osm_type": "way",
+    "name": "ООО \"СТРОЙМОНТАЖ\"",
+    "employees": 1,
+    "group": "4 советская | 29",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005376"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3127,
+    "osm_id": 90864705,
+    "osm_type": "way",
+    "name": "ООО \"ТРАНСЛОГИСТИКА\"",
+    "employees": 4,
+    "group": "4 советская | 27",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005385"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3136,
+    "osm_id": 91482318,
+    "osm_type": "way",
+    "name": "ООО \"ГОРИЗОНТ\" | ООО \"ПФК СЕВЕРО-ЗАПАД\"",
+    "employees": 2,
+    "group": "4 советская | 34-36",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005360"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3159,
+    "osm_id": 93101020,
+    "osm_type": "way",
+    "name": "АО \"ДИАПАЗОН\" | ООО \"ДВА К\" | ООО \"АЗИМУТ\" | ООО \"НОВЫЙ ФОРМАТ\" | ООО \"ПК \"РЕТВИЗАН\"",
+    "employees": 6,
+    "group": "5 советская | 28",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005409"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3162,
+    "osm_id": 93101033,
+    "osm_type": "way",
+    "name": "ООО \"СЗЭМК\" | ЗАО \"ТРЕСТ СЗЭМ\"",
+    "employees": 60,
+    "group": "6 советская | 21",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005410"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3164,
+    "osm_id": 93101041,
+    "osm_type": "way",
+    "name": "ООО \"ТБА\"",
+    "employees": 1,
+    "group": "6 советская | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005412"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3185,
+    "osm_id": 96123583,
+    "osm_type": "way",
+    "name": "ООО \"ИНТЕГРА\" | ООО \"СК ЛАХТА\"",
+    "employees": 9,
+    "group": "реки фонтанки | 38",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005024"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3193,
+    "osm_id": 96332614,
+    "osm_type": "way",
+    "name": "ООО \"РСК СТРОЙИНВЕСТ\"",
+    "employees": 21,
+    "group": "лиговский | 27",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005398"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3210,
+    "osm_id": 96364613,
+    "osm_type": "way",
+    "name": "ООО \"СЕВЕН РЕФРАКТОРИЗ\"",
+    "employees": 42,
+    "group": "жуковского | 63",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005446"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3230,
+    "osm_id": 96395858,
+    "osm_type": "way",
+    "name": "ООО \"СИКОМ\" | ООО \"ИННИОН\" | ООО \"ВК АУТСОРСИНГ\" | ООО \"ЭКОСЕРВИС\" | ООО \"СЭТКОМ\"",
+    "employees": 85,
+    "group": "мытнинская | 12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005434"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3242,
+    "osm_id": 96849441,
+    "osm_type": "way",
+    "name": "ООО \"М-ИМПОРТ\"",
+    "employees": 3,
+    "group": "6 советская | 24-26",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005478"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3251,
+    "osm_id": 97135784,
+    "osm_type": "way",
+    "name": "ООО \"НЕРУДТРАНССТРОЙ\"",
+    "employees": 3,
+    "group": "8 советская | 23",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005457"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3253,
+    "osm_id": 97135793,
+    "osm_type": "way",
+    "name": "ООО \"НОВИКОМ\"",
+    "employees": 3,
+    "group": "7 советская | 30",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005459"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3257,
+    "osm_id": 97135809,
+    "osm_type": "way",
+    "name": "ООО \"ВОЛГА+\"",
+    "employees": 1,
+    "group": "7 советская | 26",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005463"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3258,
+    "osm_id": 97135811,
+    "osm_type": "way",
+    "name": "ООО \"СТРОЙГРАД\"",
+    "employees": 3,
+    "group": "7 советская | 28",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005462"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3278,
+    "osm_id": 97821653,
+    "osm_type": "way",
+    "name": "ООО \"НОВАЯ ГОЛЛАНДИЯ ДЕВЕЛОПМЕНТ\"",
+    "employees": 11,
+    "group": "адмиралтейского канала | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004752"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3296,
+    "osm_id": 97952893,
+    "osm_type": "way",
+    "name": "ООО \"КИТЕЙ\" | ООО \"ЛИДЕР\"",
+    "employees": 9,
+    "group": "суворовский | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005469"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3305,
+    "osm_id": 98350044,
+    "osm_type": "way",
+    "name": "ООО \"МАКСТОРГ\" | ООО \"КРОКУС\"",
+    "employees": 3,
+    "group": "некрасова | 37",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005505"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3306,
+    "osm_id": 98350045,
+    "osm_type": "way",
+    "name": "ООО \"НЕВА РЕСУРС\"",
+    "employees": 1,
+    "group": "некрасова | 29",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005504"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3325,
+    "osm_id": 98384450,
+    "osm_type": "way",
+    "name": "ООО \"АЛЬФ-ЛОДЖИСТИК\"",
+    "employees": 1,
+    "group": "ковенский | 14",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005026"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3327,
+    "osm_id": 98384452,
+    "osm_type": "way",
+    "name": "ООО \"НИПИ \"ЭРКОН\"",
+    "employees": 34,
+    "group": "маяковского | 17",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005028"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3339,
+    "osm_id": 98391371,
+    "osm_type": "way",
+    "name": "ООО \"СИГМА\" | АО \"СЗ \"БФА-ДЕВЕЛОПМЕНТ\" | ООО \"БЦ НЕКРАСОВА\"",
+    "employees": 105,
+    "group": "восстания | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005008"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3352,
+    "osm_id": 98394818,
+    "osm_type": "way",
+    "name": "ООО \"СОНОРО\"",
+    "employees": 1,
+    "group": "лиговский | 17",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005492"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3366,
+    "osm_id": 98396419,
+    "osm_type": "way",
+    "name": "ЗАО \"ВЕСТПОСТ\"",
+    "employees": 2,
+    "group": "невский | 84-86",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005022"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3401,
+    "osm_id": 99310276,
+    "osm_type": "way",
+    "name": "АО \"ПРОИЗВОДСТВЕННОЕ ОБЪЕДИНЕНИЕ \"ЛЕНСТРОЙМАТЕРИАЛЫ\"",
+    "employees": 8,
+    "group": "миллионная | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004121"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3409,
+    "osm_id": 99318934,
+    "osm_type": "way",
+    "name": "ООО РЕКЛАМНАЯ КОМПАНИЯ \"ИДЕЯ ПРИНТ\"",
+    "employees": 3,
+    "group": "миллионная | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004129"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3421,
+    "osm_id": 99677600,
+    "osm_type": "way",
+    "name": "ООО \"ВАН ПРАЙС\"",
+    "employees": 9,
+    "group": "галерная | 43",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-004775",
+        "intersection_m2": 751.7109767027009,
+        "source_coverage": 0.6820105797249296,
+        "target_coverage": 0.9999999999999999,
+        "iou": 0.6820105797249296
+      },
+      {
+        "target_id": "bldg-004964",
+        "intersection_m2": 349.55415795045366,
+        "source_coverage": 0.3171426802289928,
+        "target_coverage": 1.000000000003796,
+        "iou": 0.3171426802293746
+      },
+      {
+        "target_id": "bldg-004965",
+        "intersection_m2": 0.9325565369930886,
+        "source_coverage": 0.0008460877173973611,
+        "target_coverage": 0.9999999986183261,
+        "iou": 0.0008460877173963719
+      },
+      {
+        "target_id": "bldg-004474",
+        "intersection_m2": 0.700601464128484,
+        "source_coverage": 0.0006356400604954543,
+        "target_coverage": 0.00036082383945114637,
+        "iou": 0.00023022097365541782
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3427,
+    "osm_id": 99698219,
+    "osm_type": "way",
+    "name": "ООО \"ЛУОЗИН\"",
+    "employees": 1,
+    "group": "писарева | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000793",
+        "intersection_m2": 1362.9501368595245,
+        "source_coverage": 0.9999999979913781,
+        "target_coverage": 0.9999999979868412,
+        "iou": 0.9999999959782191
+      },
+      {
+        "target_id": "bldg-001148",
+        "intersection_m2": 8.298550735474919e-10,
+        "source_coverage": 6.088667878876023e-13,
+        "target_coverage": 7.377111553369208e-12,
+        "iou": 5.624455794209016e-13
+      },
+      {
+        "target_id": "bldg-000818",
+        "intersection_m2": 4.5848608243304056e-10,
+        "source_coverage": 3.363924101937782e-13,
+        "target_coverage": 7.219257363718135e-13,
+        "iou": 2.2946817951404843e-13
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3440,
+    "osm_id": 99698247,
+    "osm_type": "way",
+    "name": "ООО \"С-ЗПК\"",
+    "employees": 1,
+    "group": "английский | 20",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000806",
+        "intersection_m2": 735.1932798497069,
+        "source_coverage": 0.9999999999948587,
+        "target_coverage": 0.9999999999842744,
+        "iou": 0.9999999999791329
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3472,
+    "osm_id": 99698292,
+    "osm_type": "way",
+    "name": "ООО \"ВЫГОДА ОНЛАЙН-ТРЕЙД\"",
+    "employees": 2,
+    "group": "английский | 16",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000838",
+        "intersection_m2": 3084.0967441468647,
+        "source_coverage": 1.0,
+        "target_coverage": 1.0,
+        "iou": 1.0
+      },
+      {
+        "target_id": "bldg-000822",
+        "intersection_m2": 3.0766947149707402e-15,
+        "source_coverage": 9.9759993612711e-19,
+        "target_coverage": 2.3968759713902665e-18,
+        "iou": 7.044160515819759e-19
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3545,
+    "osm_id": 100265697,
+    "osm_type": "way",
+    "name": "ООО \"ЦТО МАСТЕР\" | ООО \"СК ДИК\" | ООО \"ВЕРОНА\"",
+    "employees": 23,
+    "group": "корсакова римского | 73",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000910",
+        "intersection_m2": 943.6926776264332,
+        "source_coverage": 0.9999999245363252,
+        "target_coverage": 0.9999999245382545,
+        "iou": 0.999999849074591
+      },
+      {
+        "target_id": "bldg-000434",
+        "intersection_m2": 7.217411476762936e-09,
+        "source_coverage": 7.648052277213497e-12,
+        "target_coverage": 4.387003065301044e-12,
+        "iou": 2.787858288053505e-12
+      },
+      {
+        "target_id": "bldg-000906",
+        "intersection_m2": 3.063333538493463e-09,
+        "source_coverage": 3.2461132527041787e-12,
+        "target_coverage": 2.4535858469744403e-11,
+        "iou": 2.8668294727614117e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3553,
+    "osm_id": 100273650,
+    "osm_type": "way",
+    "name": "ООО \"БЭЙС ЭЛЕКТРИКС\" | ООО \"ЭЛФОРС НЕВА\"",
+    "employees": 4,
+    "group": "пряжки реки | 32",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000918",
+        "intersection_m2": 983.8981763542879,
+        "source_coverage": 0.9999999999741898,
+        "target_coverage": 0.9999999999999999,
+        "iou": 0.9999999999741895
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3574,
+    "osm_id": 100422742,
+    "osm_type": "way",
+    "name": "ООО \"МАКСИШОП\"",
+    "employees": 2,
+    "group": "озерной | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005522"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3578,
+    "osm_id": 100425814,
+    "osm_type": "way",
+    "name": "ООО \"НЬЮКОМ ГРУПП\"",
+    "employees": 3,
+    "group": "корсакова римского | 103",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000937",
+        "intersection_m2": 506.61695513599346,
+        "source_coverage": 1.000000047822402,
+        "target_coverage": 1.0000000478205964,
+        "iou": 1.000000095643003
+      },
+      {
+        "target_id": "bldg-000938",
+        "intersection_m2": 7.503478356989286e-09,
+        "source_coverage": 1.481095063983686e-11,
+        "target_coverage": 1.5274181803859133e-11,
+        "iou": 7.51949997846714e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3626,
+    "osm_id": 100645939,
+    "osm_type": "way",
+    "name": "ООО \"ВИТА\"",
+    "employees": 1,
+    "group": "большая конюшенная | 9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004150"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3632,
+    "osm_id": 100787207,
+    "osm_type": "way",
+    "name": "ООО \"БЕРЕСТА\"",
+    "employees": 1,
+    "group": "витебская | 31",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-000977",
+        "intersection_m2": 436.97409523496236,
+        "source_coverage": 0.9999999999481185,
+        "target_coverage": 0.9999999999322006,
+        "iou": 0.9999999998803192
+      },
+      {
+        "target_id": "bldg-000983",
+        "intersection_m2": 1.3304671784615139e-08,
+        "source_coverage": 3.044727806294995e-11,
+        "target_coverage": 4.7410603867917927e-11,
+        "iou": 1.8540497163888623e-11
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3658,
+    "osm_id": 100904719,
+    "osm_type": "way",
+    "name": "ООО \"ОСА - СЕВЕР\" | ООО \"ХОЛДИНГ МСС\"",
+    "employees": 681,
+    "group": "волынский | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004153"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3672,
+    "osm_id": 101290341,
+    "osm_type": "way",
+    "name": "ООО \"КОМПАС\" | ООО \"ЛИМЕТАЛЛГРУПП\" | ООО \"КВАНТ\"",
+    "employees": 6,
+    "group": "6 советская | 8",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005528"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3678,
+    "osm_id": 101290356,
+    "osm_type": "way",
+    "name": "АО \"НЕВАЛЬ\"",
+    "employees": 11,
+    "group": "суворовский | 18",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005534"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3689,
+    "osm_id": 101499602,
+    "osm_type": "way",
+    "name": "ООО \"ИНТЕЛЛЕКТ - СТАНДАРТ\" | ООО \"АГРОТЕХ\" | ООО \"АРМАДА\"",
+    "employees": 26,
+    "group": "перевозная | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001017",
+        "intersection_m2": 649.1975327562016,
+        "source_coverage": 0.9999999999340512,
+        "target_coverage": 0.9999999999999998,
+        "iou": 0.9999999999340509
+      },
+      {
+        "target_id": "bldg-000446",
+        "intersection_m2": 2.7755501655585095e-08,
+        "source_coverage": 4.2753553815765814e-11,
+        "target_coverage": 1.503440882999787e-11,
+        "iou": 1.11229809389345e-11
+      },
+      {
+        "target_id": "bldg-000530",
+        "intersection_m2": 6.9326233642641455e-09,
+        "source_coverage": 1.0678758026658139e-11,
+        "target_coverage": 1.1445771130044284e-12,
+        "iou": 1.0337744712687477e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3699,
+    "osm_id": 101500709,
+    "osm_type": "way",
+    "name": "АО \"ДАКСПОЛ\"",
+    "employees": 18,
+    "group": "пряжки реки | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001027",
+        "intersection_m2": 1364.4697910999007,
+        "source_coverage": 0.9999999999961071,
+        "target_coverage": 0.9999999999841184,
+        "iou": 0.9999999999802253
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3705,
+    "osm_id": 101524681,
+    "osm_type": "way",
+    "name": "ООО \"РУБУС\"",
+    "employees": 1,
+    "group": "6 советская | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005574"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3715,
+    "osm_id": 101524710,
+    "osm_type": "way",
+    "name": "ООО \"РЕКОРД\" | ООО \"А-СТРОЙ\" | ООО \"АВИКС\" | ООО \"СнабережнаяСЕРВИС\"",
+    "employees": 10,
+    "group": "4 советская | 16",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005552"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3730,
+    "osm_id": 101539852,
+    "osm_type": "way",
+    "name": "ООО \"МАГИЯ СВЕТА СПБ\"",
+    "employees": 4,
+    "group": "3 советская | 16",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005601"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3736,
+    "osm_id": 101539866,
+    "osm_type": "way",
+    "name": "ООО \"ТМТ\"",
+    "employees": 3,
+    "group": "4 советская | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005607"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3750,
+    "osm_id": 101648203,
+    "osm_type": "way",
+    "name": "ООО\"КАПИТАЛ-ХОЛДИНГ СПБ\"",
+    "employees": 1,
+    "group": "2 советская | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005589"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3756,
+    "osm_id": 101648218,
+    "osm_type": "way",
+    "name": "ООО \"7 ДОКТОРОВ\"",
+    "employees": 1,
+    "group": "10 советская | 4-6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005595"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3770,
+    "osm_id": 101648261,
+    "osm_type": "way",
+    "name": "ООО \"ГК \"СТОРН\"",
+    "employees": 1,
+    "group": "8 советская | 33",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005641"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3782,
+    "osm_id": 101648299,
+    "osm_type": "way",
+    "name": "ООО \"СИНТЕЗ СПБ\"",
+    "employees": 16,
+    "group": "1 советская | 10",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005621"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3794,
+    "osm_id": 102122480,
+    "osm_type": "way",
+    "name": "ООО \"ГЕЛИОС\"",
+    "employees": 3,
+    "group": "большая морская | 6",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004156"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3804,
+    "osm_id": 102273582,
+    "osm_type": "way",
+    "name": "ООО ЭТП ГПБ",
+    "employees": 412,
+    "group": "конюшенная малая | 1-3",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-004166",
+        "intersection_m2": 1130.1695918265548,
+        "source_coverage": 0.513978509947697,
+        "target_coverage": 0.9999999538798587,
+        "iou": 0.5139784977639589
+      },
+      {
+        "target_id": "bldg-004304",
+        "intersection_m2": 1068.6550025004462,
+        "source_coverage": 0.48600290594053314,
+        "target_coverage": 1.0,
+        "iou": 0.48600290594053314
+      },
+      {
+        "target_id": "bldg-004307",
+        "intersection_m2": 0.03950002433340316,
+        "source_coverage": 1.796382047137583e-05,
+        "target_coverage": 1.0000001596977348,
+        "iou": 1.7963820471427368e-05
+      },
+      {
+        "target_id": "bldg-004305",
+        "intersection_m2": 0.0011677686965883005,
+        "source_coverage": 5.310778302449071e-07,
+        "target_coverage": 0.9999994981028649,
+        "iou": 5.310778302447656e-07
+      },
+      {
+        "target_id": "bldg-004306",
+        "intersection_m2": 1.4890432636915918e-15,
+        "source_coverage": 6.7718707303294265e-19,
+        "target_coverage": 0.9443069306930693,
+        "iou": 6.7718707303294265e-19
+      }
+    ]
+  },
+  {
+    "source_index_1based": 3817,
+    "osm_id": 104795620,
+    "osm_type": "way",
+    "name": "ООО \"ИНЖЕНЕРИЯ-СПБ\"",
+    "employees": 2,
+    "group": "итальянская | 33",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004176"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3831,
+    "osm_id": 105365019,
+    "osm_type": "way",
+    "name": "ООО \"ИНСТРУМЕНТ\"",
+    "employees": 3,
+    "group": "реки фонтанки | 43",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000245"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3965,
+    "osm_id": 114569382,
+    "osm_type": "way",
+    "name": "ООО \"СК АМАДЕУС\" | ООО \"РЕКОНСТРОЙ\"",
+    "employees": 3,
+    "group": "суворовский | 1",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005671"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3969,
+    "osm_id": 114569399,
+    "osm_type": "way",
+    "name": "ООО \"ОРИОН\"",
+    "employees": 45,
+    "group": "4 советская | 40",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005675"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 3974,
+    "osm_id": 114569421,
+    "osm_type": "way",
+    "name": "АО \"ТЕХНОЛОГИСТИКА\" | ООО \"СК \"ЭНЕРГОСТРОЙ\"",
+    "employees": 38,
+    "group": "3 советская | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005678"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4022,
+    "osm_id": 116518658,
+    "osm_type": "way",
+    "name": "ООО \"АЗИМУТ С\" | ООО \"БЖПСК\"",
+    "employees": 5,
+    "group": "декабристов | 62-64",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001074",
+        "intersection_m2": 1195.3562992963316,
+        "source_coverage": 0.9999999999822167,
+        "target_coverage": 0.9999999999742045,
+        "iou": 0.9999999999564212
+      },
+      {
+        "target_id": "bldg-000916",
+        "intersection_m2": 2.223903049344486e-09,
+        "source_coverage": 1.86045202640759e-12,
+        "target_coverage": 8.888605154468498e-12,
+        "iou": 1.5384440880093536e-12
+      }
+    ]
+  },
+  {
+    "source_index_1based": 4062,
+    "osm_id": 123011966,
+    "osm_type": "way",
+    "name": "ООО \"СК ДВИНА\" | ООО \"РРС-БАЛТИКА\" | ООО \"ТИТАН\"",
+    "employees": 12,
+    "group": "лермонтовский | 24",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001088",
+        "intersection_m2": 409.8877032703244,
+        "source_coverage": 0.9999999999749817,
+        "target_coverage": 0.9999999999823991,
+        "iou": 0.9999999999573808
+      }
+    ]
+  },
+  {
+    "source_index_1based": 4094,
+    "osm_id": 124247356,
+    "osm_type": "way",
+    "name": "ООО \"СТОР\"",
+    "employees": 2,
+    "group": "лиговский | 116-118",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003501"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4173,
+    "osm_id": 129306296,
+    "osm_type": "way",
+    "name": "ООО \"ТД \"СЛАДКИЙ СОЮЗ\"",
+    "employees": 37,
+    "group": "некрасова | 11",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005085"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4201,
+    "osm_id": 130769110,
+    "osm_type": "way",
+    "name": "ООО \"ВЕСТА ИНЖИНИРИНГ\"",
+    "employees": 1,
+    "group": "канала крюкова | 25",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001135",
+        "intersection_m2": 1043.0159281086871,
+        "source_coverage": 0.9999999999849452,
+        "target_coverage": 1.0000000000093732,
+        "iou": 0.9999999999943181
+      }
+    ]
+  },
+  {
+    "source_index_1based": 4242,
+    "osm_id": 134408909,
+    "osm_type": "way",
+    "name": "ООО \"ЛАУРИ\"",
+    "employees": 5,
+    "group": "декабристов | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004833"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4268,
+    "osm_id": 135316499,
+    "osm_type": "way",
+    "name": "ООО \"АНТАН-СЕРВИС\" | ООО \"МЕЛИОР\" | ООО \"НПО \"САН\"",
+    "employees": 43,
+    "group": "бакунина | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005691"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4297,
+    "osm_id": 143685547,
+    "osm_type": "way",
+    "name": "ООО \"БЛАРЗ\"",
+    "employees": 1,
+    "group": "гривцова | 22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001691"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4314,
+    "osm_id": 147400352,
+    "osm_type": "way",
+    "name": "ООО \"ИВАНЯН И ПАРТНЕРЫ\"",
+    "employees": 1,
+    "group": "конногвардейский | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-004839"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4315,
+    "osm_id": 148087033,
+    "osm_type": "way",
+    "name": "ООО \"КР\"",
+    "employees": 137,
+    "group": "синопская | 22",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005692"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4486,
+    "osm_id": 232268634,
+    "osm_type": "way",
+    "name": "ООО \"МАСТЕРСКАЯ ВАСИЛЬЕВА\" | АО \"РАД\" | ООО \"СЗТК\"",
+    "employees": 314,
+    "group": "гривцова | 5",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001729"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4522,
+    "osm_id": 242615614,
+    "osm_type": "way",
+    "name": "ООО \"РУСМИКС\" | ООО \"СПЕЦСТРОЙТЕХНОЛОГИЯ\"",
+    "employees": 25,
+    "group": "садовая | 51",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-001730"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4566,
+    "osm_id": 245953204,
+    "osm_type": "way",
+    "name": "ООО \"АУСПИ РУС\" | ООО \"СЗ \"НТВО\" | ООО \"СЗ \"ГЛОРАКС-ЯР ПРИВОЛЖСКИЙ\" | ООО \"ТРАНСпереулокФЕКТ СИ-АЙ-ЭС\"",
+    "employees": 42,
+    "group": "невский | 55",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-002682"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4701,
+    "osm_id": 327381988,
+    "osm_type": "way",
+    "name": "ООО \"АКАДЕМИЯ\"",
+    "employees": 3,
+    "group": "исполкомская | 7-9",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005800"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4703,
+    "osm_id": 327389088,
+    "osm_type": "way",
+    "name": "ООО \"РЕСУРС\"",
+    "employees": 1,
+    "group": "канала обводного | 21",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003566"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4706,
+    "osm_id": 327612562,
+    "osm_type": "way",
+    "name": "ООО \"ВАЙЗИНТЕХ\" | ООО \"ТРАНС-АМЕГА\" | ООО \"БС-ТРЕЙД\" | ООО \"МАСТЕР-СЕРВИС\" | ООО \"КОНТАКТ ОВИПОР \"",
+    "employees": 26,
+    "group": "днепропетровская | 31",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003569"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4761,
+    "osm_id": 420392075,
+    "osm_type": "way",
+    "name": "ООО \"МПК\"",
+    "employees": 1,
+    "group": "грибоедова канала | 18-20",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000309"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4815,
+    "osm_id": 484696512,
+    "osm_type": "way",
+    "name": "ООО \"БОЛЬШОЙ ПРОСПЕКТ\"",
+    "employees": 1,
+    "group": "ивашенцова профессора | 2",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003600"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4859,
+    "osm_id": 528557412,
+    "osm_type": "way",
+    "name": "ООО \"АРСЕНАЛ\"",
+    "employees": 1,
+    "group": "декабристов | 36",
+    "accounting_contour": 1,
+    "exact_target_ids": [],
+    "top_spatial_matches": [
+      {
+        "target_id": "bldg-001248",
+        "intersection_m2": 1225.682676505154,
+        "source_coverage": 0.9999999999893584,
+        "target_coverage": 0.9999999999862088,
+        "iou": 0.9999999999755671
+      }
+    ]
+  },
+  {
+    "source_index_1based": 4874,
+    "osm_id": 541831543,
+    "osm_type": "way",
+    "name": "ООО \"КОМплощадьЕКС\" | ООО \"ЮНИКОМБАЛТ\" | ООО\"СТРОЙ-АВТО\" | ООО \"ЛТД\" | ООО \"ПРЕСС\"",
+    "employees": 39,
+    "group": "лиговский | 52",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003620"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4875,
+    "osm_id": 542609825,
+    "osm_type": "way",
+    "name": "ООО \"ЭКСТРЕМУМ\"",
+    "employees": 3,
+    "group": "полтавский | 3",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003621"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4885,
+    "osm_id": 565187220,
+    "osm_type": "way",
+    "name": "ООО \"КИТ\"",
+    "employees": 8,
+    "group": "апраксин | 10-12",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000326"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4911,
+    "osm_id": 588251417,
+    "osm_type": "way",
+    "name": "ООО \"ТЕХЭНЕРГО\"",
+    "employees": 16,
+    "group": "белинского | 7",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-005157"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 4964,
+    "osm_id": 632572959,
+    "osm_type": "way",
+    "name": "ООО \"БАРТ\"",
+    "employees": 24,
+    "group": "мойки реки | 48-50-52",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-000344"
+    ],
+    "top_spatial_matches": []
+  },
+  {
+    "source_index_1based": 5298,
+    "osm_id": 1125454292,
+    "osm_type": "way",
+    "name": "ООО \"ЭКСПРЕСС-ПОЧТА\" | ООО \"ЧАЗ \"БАЛТ-РЕСУРС\" | ООО \"площадьЭКС\" | ООО \"МОЛА ТРЕЙДИНГ\" | ООО \"НОРД ВЕСТ\" | ООО \"СТРОЙРОСТ\" | ООО \"КЕРАШЕР ЛОГИСТИК\" | ООО \"ТЭК \"АСД\" | ООО \"АМО-ГРУПП\" | ООО \"КОРВЕТ НЕВА\" | ООО \"ЛАБРИС\"",
+    "employees": 86,
+    "group": "лиговский | 50",
+    "accounting_contour": 1,
+    "exact_target_ids": [
+      "bldg-003769"
+    ],
+    "top_spatial_matches": []
+  }
+]

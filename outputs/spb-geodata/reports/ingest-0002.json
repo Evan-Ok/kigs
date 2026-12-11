@@ -1,0 +1,333 @@
+{
+  "ingest": "0002",
+  "date": "2026-12-01",
+  "original_name": "our_zones_population (2).geojson",
+  "original_bytes": 226152,
+  "original_sha256": "6550a2e0082af84437c89fdb9c3cc8b8e5a2c7b986781aac6e8370d32f276e28",
+  "archive_path": "originals/ingest-0002/our_zones_population (2).geojson",
+  "clean_path": "layers/station-buffers__spb-center__v1.0.0.geojson",
+  "clean_sha256": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+  "feature_count": 7,
+  "geometry_types": {
+    "MultiPolygon": 7
+  },
+  "polygon_count": 8,
+  "declared_crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "bbox": [
+    30.2648567,
+    59.9139864,
+    30.3981384,
+    59.947866
+  ],
+  "attribute_schema": {
+    "area_km2": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "keep"
+    },
+    "area_population": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "buildings_count": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "class_overlap_m2": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 6,
+      "action": "archive_only"
+    },
+    "color": {
+      "types": {
+        "str": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 3,
+      "action": "keep"
+    },
+    "entrances": {
+      "types": {
+        "int": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 2,
+      "action": "keep"
+    },
+    "grid_m": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 1,
+      "action": "archive_only"
+    },
+    "living_area_m2": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "living_nonliving_ratio": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "living_share_pct": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "name": {
+      "types": {
+        "str": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "keep"
+    },
+    "nonliving_area_m2": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "nonliving_share_pct": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "archive_only"
+    },
+    "pop_missing_count": {
+      "types": {
+        "float": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 1,
+      "action": "archive_only"
+    },
+    "station_id": {
+      "types": {
+        "int": 7
+      },
+      "missing": 0,
+      "null": 0,
+      "unique_values": 7,
+      "action": "keep"
+    }
+  },
+  "kept_fields": [
+    "station_id",
+    "name",
+    "color",
+    "entrances",
+    "area_km2"
+  ],
+  "removed_fields": [
+    "area_population",
+    "buildings_count",
+    "class_overlap_m2",
+    "grid_m",
+    "living_area_m2",
+    "living_nonliving_ratio",
+    "living_share_pct",
+    "nonliving_area_m2",
+    "nonliving_share_pct",
+    "pop_missing_count"
+  ],
+  "stations": [
+    {
+      "station_id": 1,
+      "name": "Площадь Александра Невского-1",
+      "color": "green",
+      "entrances": 1,
+      "area_km2": 2.913026518775257
+    },
+    {
+      "station_id": 2,
+      "name": "Спасская",
+      "color": "orange",
+      "entrances": 1,
+      "area_km2": 1.6681484540529998
+    },
+    {
+      "station_id": 3,
+      "name": "Маяковская",
+      "color": "green",
+      "entrances": 1,
+      "area_km2": 2.006613307122566
+    },
+    {
+      "station_id": 4,
+      "name": "Лиговский проспект",
+      "color": "orange",
+      "entrances": 1,
+      "area_km2": 1.5794849421401385
+    },
+    {
+      "station_id": 5,
+      "name": "Гостиный двор",
+      "color": "green",
+      "entrances": 2,
+      "area_km2": 3.078642008544335
+    },
+    {
+      "station_id": 6,
+      "name": "Достоевская",
+      "color": "orange",
+      "entrances": 1,
+      "area_km2": 0.9931645170615148
+    },
+    {
+      "station_id": 7,
+      "name": "Театральная",
+      "color": "almost_orange",
+      "entrances": 1,
+      "area_km2": 3.207065907116317
+    }
+  ],
+  "ring_checks": [
+    {
+      "station_id": 1,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 589,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 2,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 831,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 2,
+      "polygon": 1,
+      "ring": 0,
+      "positions": 5,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 3,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 912,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 4,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 600,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 5,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 875,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 6,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 864,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 7,
+      "polygon": 0,
+      "ring": 0,
+      "positions": 450,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    },
+    {
+      "station_id": 7,
+      "polygon": 0,
+      "ring": 1,
+      "positions": 5,
+      "closed": true,
+      "minimum_positions": true,
+      "finite_2d": true,
+      "adjacent_duplicate_count": 0
+    }
+  ],
+  "geometry_unchanged": true,
+  "retained_values_unchanged": true,
+  "limitations": [
+    "No full topology validation, inter-zone overlap/coverage analysis, buffer radius verification or independent CRS verification performed.",
+    "area_km2 retained as supplied, not recalculated.",
+    "Archived population values are obsolete and must not be used; population recalculation is pending."
+  ]
+}

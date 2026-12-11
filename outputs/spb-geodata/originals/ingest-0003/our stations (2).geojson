@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "our stations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32635" } },
+"features": [
+{"type":"Feature","properties":{"fid":13,"NAME":"Площадь Александра Невского-1","NAME_EN":null,"NAME_RU":"Площадь Александра Невского-1","RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":null,"OSM_TYPE":"node","OSM_ID":315074823,"color":"green"},"geometry":{"type":"Point","coordinates":[689196.718691175337881,6647808.609752572141588]}},
+{"type":"Feature","properties":{"fid":171,"NAME":"Спасская","NAME_EN":null,"NAME_RU":"Спасская","RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":"6","OSM_TYPE":"node","OSM_ID":2526495862,"color":"orange"},"geometry":{"type":"Point","coordinates":[685508.819567595957778,6647909.70985774230212]}},
+{"type":"Feature","properties":{"fid":183,"NAME":"Маяковская","NAME_EN":null,"NAME_RU":"Маяковская","RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":null,"OSM_TYPE":"node","OSM_ID":4060185664,"color":"green"},"geometry":{"type":"Point","coordinates":[687455.050151820061728,6648543.298318952322006]}},
+{"type":"Feature","properties":{"fid":192,"NAME":"Лиговский проспект","NAME_EN":null,"NAME_RU":null,"RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":null,"OSM_TYPE":"node","OSM_ID":4976198540,"color":"orange"},"geometry":{"type":"Point","coordinates":[687520.041468330193311,6647344.817294282838702]}},
+{"type":"Feature","properties":{"fid":201,"NAME":"Гостиный двор","NAME_EN":"Gostiny dvor","NAME_RU":"Гостиный двор","RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":null,"OSM_TYPE":"node","OSM_ID":5465360125,"color":"green"},"geometry":{"type":"Point","coordinates":[685876.441924327751622,6648904.282819723710418]}},
+{"type":"Feature","properties":{"fid":207,"NAME":null,"NAME_EN":"Gostiny dvor","NAME_RU":"Гостиный двор","RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":null,"OSM_TYPE":"node","OSM_ID":5628361760,"color":"green"},"geometry":{"type":"Point","coordinates":[686263.893287633196451,6648761.438113081268966]}},
+{"type":"Feature","properties":{"fid":248,"NAME":"Достоевская","NAME_EN":null,"NAME_RU":"Достоевская","RAILWAY":"subway_entrance","NETWORK":"Петербургский метрополитен","OPERATOR":"ГУП «Петербургский метрополитен»","REF":null,"OSM_TYPE":"node","OSM_ID":7473625772,"color":"orange"},"geometry":{"type":"Point","coordinates":[687002.045661248615943,6648149.563482544384897]}},
+{"type":"Feature","properties":{"fid":null,"NAME":"Театральная","NAME_EN":null,"NAME_RU":null,"RAILWAY":null,"NETWORK":null,"OPERATOR":null,"REF":null,"OSM_TYPE":null,"OSM_ID":null,"color":"almost_orange"},"geometry":{"type":"Point","coordinates":[683769.161363041843288,6647630.280864173546433]}}
+]
+}

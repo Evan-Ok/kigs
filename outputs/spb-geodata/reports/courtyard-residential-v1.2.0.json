@@ -1,0 +1,20 @@
+{
+  "version": "1.2.0",
+  "date": "2026-12-02",
+  "field": "is_liiving",
+  "counts": {
+    "true": 196,
+    "false": 97
+  },
+  "features": 293,
+  "method": "Per original block: union of building footprints clipped to block, weighted by footprint area (not floors). Strict majority (>50%) known living yields true; strict majority nonliving yields false; otherwise null. Overlap between living/nonliving footprints excluded from both known classes. All disconnected courtyard parts of one block receive same classification.",
+  "sources": {
+    "layers\\courtyard-areas__spb-center__v1.1.0.geojson": "1fb5efa7ae18cbe212fd17b48e46cd00e0a54d2a58745051d451b39b1b5a9051",
+    "current\\building-blocks__spb-center__v1.0.0__clean.geojson": "deaaff9d4eccd8d5082b65f8fd042ef865ed008835581efea161e45f425f3294",
+    "current\\buildings-enriched__spb-center__v3.1.0__clean.geojson": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a"
+  },
+  "output_sha256": "bc8cab39e74bbb7775559a12706c081f164e4ce4798a927bd2b609cb38a8d9f6",
+  "checks": "All 293 source geometries, ordering, previous properties and CRS exactly unchanged; other files unchanged; added value boolean/null; current/layers identical.",
+  "locked_obsolete_current_files": [],
+  "lock_status_checked_date": "2026-12-02"
+}

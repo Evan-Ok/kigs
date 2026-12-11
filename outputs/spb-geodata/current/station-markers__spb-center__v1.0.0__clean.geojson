@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "name": "station-markers__spb-center__v1.0.0",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32635"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-315074823",
+        "name": "Площадь Александра Невского-1",
+        "color": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          689196.7186911753,
+          6647808.609752572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-2526495862",
+        "name": "Спасская",
+        "color": "orange"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          685508.819567596,
+          6647909.709857742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-4060185664",
+        "name": "Маяковская",
+        "color": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          687455.0501518201,
+          6648543.298318952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-4976198540",
+        "name": "Лиговский проспект",
+        "color": "orange"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          687520.0414683302,
+          6647344.817294283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-5465360125",
+        "name": "Гостиный двор",
+        "color": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          685876.4419243278,
+          6648904.282819724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-5628361760",
+        "name": "Гостиный двор",
+        "color": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          686263.8932876332,
+          6648761.438113081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "osm-node-7473625772",
+        "name": "Достоевская",
+        "color": "orange"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          687002.0456612486,
+          6648149.563482544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker_id": "local-marker-0001",
+        "name": "Театральная",
+        "color": "almost_orange"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          683769.1613630418,
+          6647630.280864174
+        ]
+      }
+    }
+  ]
+}

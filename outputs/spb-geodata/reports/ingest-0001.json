@@ -1,0 +1,164 @@
+{
+  "source": "inputs\\boundary (2).geojson",
+  "bytes": 5281,
+  "sha256": "c66bd753a44583d101c59971a9a569cf2612bf745c2a6498b81a0a9ffdcd2f39",
+  "collection_name": "boundary",
+  "declared_crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": 1,
+  "geometry_types": {
+    "MultiPolygon": 1
+  },
+  "polygon_count": 1,
+  "rings": [
+    {
+      "feature": 0,
+      "polygon": 0,
+      "ring": 0,
+      "coordinate_count_including_closure": 189,
+      "unique_positions": 185,
+      "closed": true,
+      "finite_2d": true,
+      "consecutive_duplicates_at_zero_based_indices": [
+        2,
+        187
+      ],
+      "orientation_lonlat": "counterclockwise",
+      "segment_issues": [
+        {
+          "type": "nonadjacent_touch",
+          "segment_indices_zero_based": [
+            0,
+            185
+          ],
+          "segments": [
+            [
+              [
+                30.3395686,
+                59.9198314
+              ],
+              [
+                30.339629242958498,
+                59.919776939369754
+              ]
+            ],
+            [
+              [
+                30.3353519,
+                59.9233031
+              ],
+              [
+                30.339629242958498,
+                59.919776939369754
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "collinear_overlap",
+          "segment_indices_zero_based": [
+            0,
+            187
+          ],
+          "segments": [
+            [
+              [
+                30.3395686,
+                59.9198314
+              ],
+              [
+                30.339629242958498,
+                59.919776939369754
+              ]
+            ],
+            [
+              [
+                30.339629242958498,
+                59.919776939369754
+              ],
+              [
+                30.3395686,
+                59.9198314
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "nonadjacent_touch",
+          "segment_indices_zero_based": [
+            2,
+            185
+          ],
+          "segments": [
+            [
+              [
+                30.339629242958498,
+                59.919776939369754
+              ],
+              [
+                30.3427945,
+                59.9171382
+              ]
+            ],
+            [
+              [
+                30.3353519,
+                59.9233031
+              ],
+              [
+                30.339629242958498,
+                59.919776939369754
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "nonadjacent_touch",
+          "segment_indices_zero_based": [
+            2,
+            187
+          ],
+          "segments": [
+            [
+              [
+                30.339629242958498,
+                59.919776939369754
+              ],
+              [
+                30.3427945,
+                59.9171382
+              ]
+            ],
+            [
+              [
+                30.339629242958498,
+                59.919776939369754
+              ],
+              [
+                30.3395686,
+                59.9198314
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "bbox": [
+    30.2648567,
+    59.9139864,
+    30.3981384,
+    59.947866
+  ],
+  "properties": [
+    {}
+  ],
+  "feature_ids": [
+    null
+  ],
+  "method": "Python standard library; pairwise 2D segment intersection checks in longitude/latitude with floating point tolerances. Not a complete OGC topology validation; no geodesic area computed."
+}

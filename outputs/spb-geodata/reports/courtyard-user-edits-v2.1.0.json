@@ -1,0 +1,915 @@
+{
+  "added_ids": [],
+  "removed_ids": [
+    "yard-000051-0009",
+    "yard-000242-0009",
+    "yard-000010-0009"
+  ],
+  "changes": [
+    {
+      "id": "yard-000141-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000123-0016",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000010-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000247-0012",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000219-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000044-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000138-0030",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000250-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000209-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000216-0018",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000105-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000258-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000145-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000275-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000171-0022",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000300-0013",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000009-0013",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000089-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000178-0007",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000196-0012",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000057-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000050-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000057-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000101-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000101-0011",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000157-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000232-0022",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000219-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000060-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000083-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000219-0015",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000151-0016",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000012-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000267-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000047-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000075-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000089-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000257-0015",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000228-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000243-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000135-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000243-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000141-0007",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000243-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000072-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000151-0017",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000211-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000177-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000080-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000109-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000009-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000006-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000168-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000257-0014",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000242-0020",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000096-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000141-0013",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000216-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000159-0017",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000056-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000302-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000169-0022",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000073-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000178-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000138-0028",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000247-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000248-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000231-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000168-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000282-0013",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000141-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000165-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000220-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000149-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000178-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000225-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000244-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000216-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000152-0016",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000141-0015",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000069-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000258-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000051-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000012-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000073-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000124-0006",
+      "geometry": false,
+      "fields": {
+        "is_liiving": {
+          "old": true,
+          "new": false
+        }
+      }
+    },
+    {
+      "id": "yard-000270-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000235-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000282-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000124-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000105-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000259-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000259-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000257-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000052-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000046-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000190-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000001-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000114-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000010-0019",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000242-0026",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000169-0018",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000275-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000206-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000249-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000157-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000247-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000271-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000045-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000009-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000169-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000054-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000267-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000096-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000248-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000157-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000140-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000225-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000201-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000141-0011",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000041-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000173-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000198-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000195-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000244-0017",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000186-0017",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000200-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000230-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000101-0017",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000216-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000208-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000050-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000134-0009",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000214-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000259-0014",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000186-0027",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000186-0011",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000242-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000225-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000154-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000037-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000138-0019",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000298-0012",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000012-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000294-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000250-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000246-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000234-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000257-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000115-0011",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000059-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000002-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000228-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000247-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000102-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000255-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000282-0014",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000216-0015",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000245-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000271-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000246-0010",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000012-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000138-0007",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000198-0012",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000092-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000152-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000216-0017",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000052-0002",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000271-0007",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000023-0013",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000287-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000085-0006",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000011-0005",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000072-0003",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000258-0008",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000152-0021",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000272-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000232-0001",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000054-0004",
+      "geometry": true,
+      "fields": {}
+    },
+    {
+      "id": "yard-000022-0006",
+      "geometry": true,
+      "fields": {}
+    }
+  ]
+}

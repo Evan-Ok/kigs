@@ -1,0 +1,30 @@
+{
+  "version": "2.1.0",
+  "date": "2026-12-02",
+  "source_sha256": {
+    "originals\\ingest-0009\\courtyard-areas__spb-center__v2.0.0__clean.geojson": "d07756e5bbf9744619263cf7d5fe0dd620d14a0e52b76ec5f1e55590c1179f8c",
+    "current\\buildings-enriched__spb-center__v3.1.0__clean.geojson": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a"
+  },
+  "baseline_saved_v2.0.0_sha256": "fcfd7aa5bcf0d8850a6a93318f453db761a19db1e7dfd4d2048c61a9dbbec87c",
+  "output_sha256": "ee204dc8064542f5d81d61536c2a24d245b7c41537706a3c8b8fad163a1bfffd",
+  "features": 2560,
+  "counts": {
+    "true": 1931,
+    "false": 40,
+    "null": 589
+  },
+  "source_invalid_courtyard_ids": [],
+  "method": "is_historical true when any intersecting/touching residential building has finite numeric construction_year_estimate <1925 (strict). False only with at least one adjacent residential building and all its known years >=1925, no missing years. Otherwise null. Geometry make_valid used only on temporary analysis copies; original user-edited courtyard coordinates and all existing fields retained exactly. is_liiving not recomputed.",
+  "user_edit_summary": {
+    "deleted_ids": [
+      "yard-000051-0009",
+      "yard-000242-0009",
+      "yard-000010-0009"
+    ],
+    "changed_features": 180,
+    "changed_coordinate_arrays": 179
+  },
+  "checks": "Readback, unique IDs, exact user geometry/previous properties/CRS/order preserved, protected file hashes unchanged, current/layers identical. area_m2 retained from user file; not automatically recalculated after geometry edits.",
+  "locked_obsolete_current_files": [],
+  "lock_status_checked_date": "2026-12-02"
+}

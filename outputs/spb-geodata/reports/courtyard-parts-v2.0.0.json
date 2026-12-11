@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-02",
+  "source_sha256": {
+    "layers\\courtyard-areas__spb-center__v1.2.0.geojson": "bc8cab39e74bbb7775559a12706c081f164e4ce4798a927bd2b609cb38a8d9f6",
+    "current\\buildings-enriched__spb-center__v3.1.0__clean.geojson": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a"
+  },
+  "output_sha256": "fcfd7aa5bcf0d8850a6a93318f453db761a19db1e7dfd4d2048c61a9dbbec87c",
+  "features": 2563,
+  "blocks": 293,
+  "counts": {
+    "true": 1991,
+    "false": 572
+  },
+  "living_buildings_considered": 3044,
+  "courtyard_building_links": 4676,
+  "fields": [
+    "courtyard_id",
+    "block_id",
+    "area_m2",
+    "is_liiving"
+  ],
+  "method": "Each original Polygon part becomes its own Feature; coordinates, holes and part order retained exactly. is_liiving=true iff intersects at least one source residential building (including boundary/point touch). No buffer, distance tolerance, majority criterion, or classification by whole block. make_valid only temporary residential building copies; saved sources unchanged.",
+  "id_rule": "yard-<6-digit block suffix>-<4-digit part ordinal in source v1.2.0>; preserve these IDs by geometric matching in future geometry updates, not by arbitrary reorder.",
+  "checks": "2563 unique IDs, all serialized polygons valid, exact source coordinate equality for every part, block link retained, unchanged protected file hashes, identical current/layers bytes.",
+  "locked_obsolete_current_files": [],
+  "lock_status_checked_date": "2026-12-02"
+}

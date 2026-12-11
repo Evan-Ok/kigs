@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-02",
+  "source_sha256": {
+    "current\\building-blocks__spb-center__v1.0.0__clean.geojson": "deaaff9d4eccd8d5082b65f8fd042ef865ed008835581efea161e45f425f3294",
+    "current\\buildings-enriched__spb-center__v3.1.0__clean.geojson": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a"
+  },
+  "output_sha256": "308309ce0b209ee4bcf08cacb87aee27d3af8bf66d58d191995123b35412ef4e",
+  "source_blocks": 302,
+  "source_buildings": 6297,
+  "output_features": 301,
+  "parts": 5499,
+  "empty_blocks": [
+    "block-000170"
+  ],
+  "source_invalid_blocks_repaired_in_memory": [
+    "block-000102",
+    "block-000153",
+    "block-000171",
+    "block-000182"
+  ],
+  "source_invalid_buildings_repaired_in_memory": [
+    "bldg-001388",
+    "bldg-001863",
+    "bldg-002901",
+    "bldg-004301",
+    "bldg-004303",
+    "bldg-004304",
+    "bldg-004312",
+    "bldg-004313",
+    "bldg-004314",
+    "bldg-004315",
+    "bldg-004974"
+  ],
+  "nonpolygon_building_sources_after_repair": [
+    "bldg-002901",
+    "bldg-004301",
+    "bldg-004303",
+    "bldg-004312",
+    "bldg-004313",
+    "bldg-004314",
+    "bldg-004315",
+    "bldg-004974"
+  ],
+  "block_area_m2": 8702873.458944885,
+  "removed_building_area_m2": 5241236.500312512,
+  "courtyard_area_m2": 3461640.6027124226,
+  "max_balance_error_m2": 1.3457882170660014,
+  "max_remaining_building_overlap_m2": 0.00010634895765193267,
+  "max_outside_block_m2": 3.892091146693493e-05,
+  "fields": [
+    "block_id",
+    "area_m2"
+  ],
+  "metric_crs": "EPSG:32636",
+  "output_crs": "OGC:CRS84",
+  "method": "Per block: polygonal(make_valid(block)) minus union of polygonal(make_valid(all intersecting building contours)); temporary repairs only, all building categories included; no buffers, simplification, fragment filtering, access or courtyard classification. Disconnected parts retained in one MultiPolygon per block.",
+  "checks": "Valid serialized geometries; source-plane area balance; remaining building overlap and outside-block area each below 0.001 m2 per block (numerical tolerance); unique IDs; unchanged source hashes; current/layers identical. Projected area balance has up to 1.346 m2 discrepancy per block due to split straight-edge reprojection; area_m2 approximate.",
+  "overlay_crs": "OGC:CRS84"
+}

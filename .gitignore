@@ -1,0 +1,7 @@
+.obsidian/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+Thumbs.db
+.DS_Store

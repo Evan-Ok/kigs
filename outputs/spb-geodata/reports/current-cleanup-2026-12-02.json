@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-02",
+  "active_files": [
+    {
+      "file": "analysis-boundary__spb-center__v1.0.0__clean.geojson",
+      "sha256": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228",
+      "features": 1,
+      "version_copy": "layers\\analysis-boundary__spb-center__v1.0.0.geojson"
+    },
+    {
+      "file": "building-blocks__spb-center__v1.0.0__clean.geojson",
+      "sha256": "deaaff9d4eccd8d5082b65f8fd042ef865ed008835581efea161e45f425f3294",
+      "features": 302,
+      "version_copy": "layers\\building-blocks__spb-center__v1.0.0.geojson"
+    },
+    {
+      "file": "buildings-enriched__spb-center__v3.1.0__clean.geojson",
+      "sha256": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a",
+      "features": 6297,
+      "version_copy": "layers\\buildings-enriched__spb-center__v3.1.0.geojson"
+    },
+    {
+      "file": "courtyard-areas__spb-center__v2.1.0__clean.geojson",
+      "sha256": "ee204dc8064542f5d81d61536c2a24d245b7c41537706a3c8b8fad163a1bfffd",
+      "features": 2560,
+      "version_copy": "layers\\courtyard-areas__spb-center__v2.1.0.geojson"
+    },
+    {
+      "file": "municipal-population__spb-center__v1.0.0__clean.geojson",
+      "sha256": "bfc3fa7e352ad64be88c174e8859ca54013f32b70d1c44c3574b3173bf82a5bf",
+      "features": 13,
+      "version_copy": "layers\\municipal-population__spb-center__v1.0.0.geojson"
+    },
+    {
+      "file": "pzz-zones__spb-center__v1.0.1__clean.geojson",
+      "sha256": "3dfabcc325823900a7e6718f835fb6a328324ec2aa390a50df347925f6673842",
+      "features": 744,
+      "version_copy": "layers\\pzz-zones__spb-center__v1.0.1.geojson"
+    },
+    {
+      "file": "station-buffers__spb-center__v1.0.0__clean.geojson",
+      "sha256": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+      "features": 7,
+      "version_copy": "layers\\station-buffers__spb-center__v1.0.0.geojson"
+    },
+    {
+      "file": "station-markers__spb-center__v1.0.0__clean.geojson",
+      "sha256": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+      "features": 8,
+      "version_copy": "layers\\station-markers__spb-center__v1.0.0.geojson"
+    }
+  ],
+  "removed_obsolete_current_copies": [
+    {
+      "file": "courtyard-areas__spb-center__v1.2.0__clean.geojson",
+      "sha256": "bc8cab39e74bbb7775559a12706c081f164e4ce4798a927bd2b609cb38a8d9f6",
+      "preserved": "layers\\courtyard-areas__spb-center__v1.2.0.geojson",
+      "note": "Removed after hash check during initial pass before PZZ working-copy preservation"
+    }
+  ],
+  "pending_locked_files": [],
+  "archives_and_layers_preserved": true,
+  "preserved_changed_pzz": "reports/pzz-working-copy-preserved-v1.0.1.json"
+}

@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-01",
+  "version": "3.1.0",
+  "source_building_version": "3.0.4",
+  "building_sha256": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a",
+  "municipal_layer_sha256": "bfc3fa7e352ad64be88c174e8859ca54013f32b70d1c44c3574b3173bf82a5bf",
+  "population_input_sha256": "e874736114ea88abcee289530238703bdebd5cd3addaa7e2804529d1d1396c60",
+  "population_input_bytes": 73685,
+  "input_declared_crs": "EPSG:32436 (WGS 72BE / UTM 36N), respected during transformation",
+  "population_source_checks": [
+    {
+      "mo_id": "mo-368288",
+      "name": "округ Невская застава",
+      "original_population": 28441,
+      "population": 28441,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1121516",
+      "name": "Сенной округ",
+      "original_population": 20342,
+      "population": 20342,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1121517",
+      "name": "округ Коломна",
+      "original_population": 33541,
+      "population": 33543,
+      "reference_date": "2025-01-01",
+      "matches_official": false,
+      "correction": 2,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1123297",
+      "name": "Екатерингофский округ",
+      "original_population": 21698,
+      "population": 21698,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1123298",
+      "name": "округ Измайловское",
+      "original_population": 32761,
+      "population": 32761,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1123299",
+      "name": "округ Семёновский",
+      "original_population": 22109,
+      "population": 22109,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1123300",
+      "name": "Адмиралтейский округ",
+      "original_population": 23971,
+      "population": 23971,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1198054",
+      "name": "округ Смольнинское",
+      "original_population": 73545,
+      "population": 73545,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1198055",
+      "name": "Дворцовый округ",
+      "original_population": 7288,
+      "population": 7288,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1198056",
+      "name": "округ Лиговка-Ямская",
+      "original_population": 19523,
+      "population": 19523,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1198057",
+      "name": "Владимирский округ",
+      "original_population": 49761,
+      "population": 49761,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1198058",
+      "name": "Литейный округ",
+      "original_population": 39786,
+      "population": 39786,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    },
+    {
+      "mo_id": "mo-1198059",
+      "name": "округ № 78",
+      "original_population": 8959,
+      "population": 8959,
+      "reference_date": "2025-01-01",
+      "matches_official": true,
+      "correction": 0,
+      "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf"
+    }
+  ],
+  "model": {
+    "version": "3.1.0",
+    "population_reference_date": "2025-01-01",
+    "source_url": "https://78.rosstat.gov.ru/storage/mediabank/%D0%A1%D0%9F%D0%B1%20%D1%87%D0%B8%D1%81%D0%BB%20%D0%BD%D0%B0%2001.01.2025%20%D0%BF%D0%BE%20%D0%9C%D0%9E%20.pdf",
+    "field": "population_estimate",
+    "weight": "footprint intersection area in EPSG:32636 times positive integer floors; residential buildings only",
+    "partial_MO_adjustment": "study population budget = official MO population times area(study boundary intersect MO) / area(MO), rounded half up; assumes uniform population density over MO footprint when estimating outside/inside share",
+    "allocation": "within each MO study budget allocated in proportion to floor-area weights of provided residential buildings, using largest remainders for exact integer totals",
+    "livingQuarters_used": false,
+    "livingQuarters_exclusion_reason": "incomplete, partly area-allocated already, and unreliable positive flags in some nonresidential records; mixing it as a multiplier would distort relative weights",
+    "no_full_MO_building_inventory_available": true,
+    "nonresidential_value": null,
+    "geometry_unchanged": true
+  },
+  "counts": {
+    "total_buildings": 6297,
+    "residential_buildings": 3044,
+    "estimated_residential_buildings": 3044,
+    "residential_buildings_with_zero_estimate": 85,
+    "municipalities": 13,
+    "municipalities_with_residential_buildings": 9,
+    "cross_boundary_buildings": 0,
+    "geometry_repairs_in_memory": 8,
+    "nearest_boundary_fallbacks": 3,
+    "population_estimate_total": 184130,
+    "official_population_total_all_13_MOs": 381727
+  },
+  "municipal_balances": [
+    {
+      "mo_id": "mo-368288",
+      "osm_relation_id": 368288,
+      "name": "округ Невская застава",
+      "original_population": 28441,
+      "population": 28441,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 9140532.62240708,
+      "study_intersection_m2": 0.0,
+      "study_area_share": 0.0,
+      "study_population_budget": 0,
+      "residential_buildings_count": 0,
+      "residential_floor_area_weight_m2": 0.0,
+      "allocated_population": 0,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 28441,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1121516",
+      "osm_relation_id": 1121516,
+      "name": "Сенной округ",
+      "original_population": 20342,
+      "population": 20342,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 1100936.313948737,
+      "study_intersection_m2": 1055493.5955330816,
+      "study_area_share": 0.9587235720723339,
+      "study_population_budget": 19502,
+      "residential_buildings_count": 240,
+      "residential_floor_area_weight_m2": 1560727.3737350735,
+      "allocated_population": 19502,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 840,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1121517",
+      "osm_relation_id": 1121517,
+      "name": "округ Коломна",
+      "original_population": 33541,
+      "population": 33543,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 2486990.7104276777,
+      "study_intersection_m2": 2126945.227639278,
+      "study_area_share": 0.8552284569143066,
+      "study_population_budget": 28687,
+      "residential_buildings_count": 538,
+      "residential_floor_area_weight_m2": 1563130.8864644915,
+      "allocated_population": 28687,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 4856,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1123297",
+      "osm_relation_id": 1123297,
+      "name": "Екатерингофский округ",
+      "original_population": 21698,
+      "population": 21698,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 3280858.943657488,
+      "study_intersection_m2": 0.0,
+      "study_area_share": 0.0,
+      "study_population_budget": 0,
+      "residential_buildings_count": 0,
+      "residential_floor_area_weight_m2": 0.0,
+      "allocated_population": 0,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 21698,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1123298",
+      "osm_relation_id": 1123298,
+      "name": "округ Измайловское",
+      "original_population": 32761,
+      "population": 32761,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 3176611.407317907,
+      "study_intersection_m2": 0.0,
+      "study_area_share": 0.0,
+      "study_population_budget": 0,
+      "residential_buildings_count": 0,
+      "residential_floor_area_weight_m2": 0.0,
+      "allocated_population": 0,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 32761,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1123299",
+      "osm_relation_id": 1123299,
+      "name": "округ Семёновский",
+      "original_population": 22109,
+      "population": 22109,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 1645538.664359241,
+      "study_intersection_m2": 12.515897388137468,
+      "study_area_share": 7.605957647316086e-06,
+      "study_population_budget": 0,
+      "residential_buildings_count": 0,
+      "residential_floor_area_weight_m2": 0.0,
+      "allocated_population": 0,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 22109,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1123300",
+      "osm_relation_id": 1123300,
+      "name": "Адмиралтейский округ",
+      "original_population": 23971,
+      "population": 23971,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 2101179.067014249,
+      "study_intersection_m2": 1808193.996303202,
+      "study_area_share": 0.8605615888190932,
+      "study_population_budget": 20629,
+      "residential_buildings_count": 331,
+      "residential_floor_area_weight_m2": 1346694.07034303,
+      "allocated_population": 20629,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 3342,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1198054",
+      "osm_relation_id": 1198054,
+      "name": "округ Смольнинское",
+      "original_population": 73545,
+      "population": 73545,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 6869386.607813457,
+      "study_intersection_m2": 2098579.6872788174,
+      "study_area_share": 0.30549739111958363,
+      "study_population_budget": 22468,
+      "residential_buildings_count": 528,
+      "residential_floor_area_weight_m2": 2021330.4818000656,
+      "allocated_population": 22468,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 51077,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1198055",
+      "osm_relation_id": 1198055,
+      "name": "Дворцовый округ",
+      "original_population": 7288,
+      "population": 7288,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 2187078.85657463,
+      "study_intersection_m2": 1749144.2985192288,
+      "study_area_share": 0.7997627946798006,
+      "study_population_budget": 5829,
+      "residential_buildings_count": 195,
+      "residential_floor_area_weight_m2": 990537.4870668842,
+      "allocated_population": 5829,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 1459,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1198056",
+      "osm_relation_id": 1198056,
+      "name": "округ Лиговка-Ямская",
+      "original_population": 19523,
+      "population": 19523,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 3094974.134364447,
+      "study_intersection_m2": 2871596.839874998,
+      "study_area_share": 0.9278257960190289,
+      "study_population_budget": 18114,
+      "residential_buildings_count": 263,
+      "residential_floor_area_weight_m2": 1436482.9829836607,
+      "allocated_population": 18114,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 1409,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1198057",
+      "osm_relation_id": 1198057,
+      "name": "Владимирский округ",
+      "original_population": 49761,
+      "population": 49761,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 1931726.3184089619,
+      "study_intersection_m2": 1907073.8072763511,
+      "study_area_share": 0.9872380932548895,
+      "study_population_budget": 49126,
+      "residential_buildings_count": 655,
+      "residential_floor_area_weight_m2": 2930036.5324242106,
+      "allocated_population": 49126,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 635,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1198058",
+      "osm_relation_id": 1198058,
+      "name": "Литейный округ",
+      "original_population": 39786,
+      "population": 39786,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 2444342.341007907,
+      "study_intersection_m2": 667068.2598512297,
+      "study_area_share": 0.2729029598923402,
+      "study_population_budget": 10858,
+      "residential_buildings_count": 165,
+      "residential_floor_area_weight_m2": 824056.6909583622,
+      "allocated_population": 10858,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 28928,
+      "population_balance_passed": true
+    },
+    {
+      "mo_id": "mo-1198059",
+      "osm_relation_id": 1198059,
+      "name": "округ № 78",
+      "original_population": 8959,
+      "population": 8959,
+      "reference_date": "2025-01-01",
+      "mo_area_m2": 1167457.7629535634,
+      "study_intersection_m2": 1162037.426639064,
+      "study_area_share": 0.995357145683124,
+      "study_population_budget": 8917,
+      "residential_buildings_count": 129,
+      "residential_floor_area_weight_m2": 670514.5859801444,
+      "allocated_population": 8917,
+      "unallocated_inside_study": 0,
+      "outside_study_population_budget": 42,
+      "population_balance_passed": true
+    }
+  ],
+  "municipal_overlaps_over_1m2": [],
+  "geometry_calculation_repairs": [
+    {
+      "building_id": "bldg-001388",
+      "reason": "Too few points in geometry component[349797.419055862 6646588.2371694]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004301",
+      "reason": "Too few points in geometry component[350774.715245268 6647387.40869026]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004303",
+      "reason": "Too few points in geometry component[350542.931168657 6647493.42265638]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004304",
+      "reason": "Ring Self-intersection[350550.225649489 6647515.26925593]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004312",
+      "reason": "Too few points in geometry component[350484.816478055 6648122.67210031]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004313",
+      "reason": "Self-intersection[350484.877345522 6648122.57575256]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004314",
+      "reason": "Too few points in geometry component[350495.958070256 6648130.12584446]",
+      "action": "repair in memory for area calculation only"
+    },
+    {
+      "building_id": "bldg-004315",
+      "reason": "Too few points in geometry component[350480.709015359 6648094.97733577]",
+      "action": "repair in memory for area calculation only"
+    }
+  ],
+  "boundary_fallbacks": [
+    {
+      "building_id": "bldg-004306",
+      "distance_m": 0.0,
+      "mo_id": "mo-1198055"
+    },
+    {
+      "building_id": "bldg-004310",
+      "distance_m": 0.0,
+      "mo_id": "mo-1198055"
+    },
+    {
+      "building_id": "bldg-004311",
+      "distance_m": 0.0,
+      "mo_id": "mo-1198055"
+    }
+  ],
+  "protected_hashes": {
+    "outputs\\spb-geodata\\layers\\buildings__spb-center__v1.0.0.geojson": "01ac5203c2a919881f0bd36387ef8f60ccb67af558249351c53bb17a29062f90",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v2.0.0.geojson": "9a162d5ba3f4d173214add3de2b502934d6789a464f5b41dd0c47667eb18ef85",
+    "outputs\\spb-geodata\\current\\buildings-enriched__spb-center.geojson": "40d4b466a6408ef816afee27d92417b5f23eb6f7dccc41d33336adacc7f40a6c",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v1.0.0.geojson": "247099fdf6a754d80838148ceed60203f5e76093b3e78d998ceecaca26a2855a",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v3.0.2.geojson": "64e4097d8e2bb04dc24bf994b2a70e12f0517794071d13d10f85e3ab13366686",
+    "outputs\\spb-geodata\\current\\station-markers__spb-center.geojson": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v3.0.4.geojson": "40d4b466a6408ef816afee27d92417b5f23eb6f7dccc41d33336adacc7f40a6c",
+    "outputs\\spb-geodata\\current\\buildings__spb-center.geojson": "01ac5203c2a919881f0bd36387ef8f60ccb67af558249351c53bb17a29062f90",
+    "outputs\\spb-geodata\\layers\\station-buffers__spb-center__v1.0.0.geojson": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v3.0.3.geojson": "36f2023d38db2dd77859e5860751f23d3fd4a511e8cd6d068837546915ae1897",
+    "inputs\\население.geojson": "e874736114ea88abcee289530238703bdebd5cd3addaa7e2804529d1d1396c60",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v3.0.0.geojson": "a31c3ab9937fc7bc400636c57022a8620729ebf028ab5d4ef6339dfd80e2e5ef",
+    "outputs\\spb-geodata\\layers\\station-markers__spb-center__v1.0.0.geojson": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+    "outputs\\spb-geodata\\current\\analysis-boundary__spb-center.geojson": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228",
+    "outputs\\spb-geodata\\layers\\buildings-enriched__spb-center__v3.0.1.geojson": "ab9f83f77fb9d76372599ba77ed2ec88c04e9f5f49c1babfd08d1f4fd57a7b12",
+    "outputs\\spb-geodata\\current\\station-buffers__spb-center.geojson": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+    "outputs\\spb-geodata\\layers\\analysis-boundary__spb-center__v1.0.0.geojson": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228"
+  },
+  "checks": {
+    "all_input_geometries_unchanged": true,
+    "all_previous_building_attributes_unchanged": true,
+    "old_versions_and_sources_unchanged": true,
+    "population_nonnegative_integer_for_every_residential_feature": true,
+    "all_municipal_population_balances_passed": true,
+    "integer_allocations_exact_for_each_MO_study_budget_with_houses": true
+  },
+  "limitations": [
+    "Inside/outside partial-MO population split uses MO land/geometry area, not full residential floor-area inventory; water and nonresidential land can bias that share.",
+    "Allocation assumes equal residential intensity per footprint area times floors within each MO study budget; commercial floors/voids/occupancy are not measured.",
+    "Some floors are estimates from neighbors; is_living includes unverified source-supported classifications.",
+    "livingQuarters not used; no claim of actual occupants per building.",
+    "Zero integer estimate possible for very small residential-labelled polygons. No population inferred for nonresidential features."
+  ],
+  "zero_area_buildings": [
+    {
+      "building_id": "bldg-004301",
+      "mo_id": "mo-1198055",
+      "population_estimate": 0,
+      "reason": "No positive polygon area; zero model weight, not a confirmed absence of residents"
+    },
+    {
+      "building_id": "bldg-004303",
+      "mo_id": "mo-1198055",
+      "population_estimate": 0,
+      "reason": "No positive polygon area; zero model weight, not a confirmed absence of residents"
+    },
+    {
+      "building_id": "bldg-004312",
+      "mo_id": "mo-1198055",
+      "population_estimate": 0,
+      "reason": "No positive polygon area; zero model weight, not a confirmed absence of residents"
+    },
+    {
+      "building_id": "bldg-004313",
+      "mo_id": "mo-1198055",
+      "population_estimate": 0,
+      "reason": "No positive polygon area; zero model weight, not a confirmed absence of residents"
+    },
+    {
+      "building_id": "bldg-004314",
+      "mo_id": "mo-1198055",
+      "population_estimate": 0,
+      "reason": "No positive polygon area; zero model weight, not a confirmed absence of residents"
+    },
+    {
+      "building_id": "bldg-004315",
+      "mo_id": "mo-1198055",
+      "population_estimate": 0,
+      "reason": "No positive polygon area; zero model weight, not a confirmed absence of residents"
+    }
+  ],
+  "independent_verification": {
+    "passed": true,
+    "exact_geometries_and_original_attributes_checked": 6297,
+    "building_population_sums_recomputed_from_saved_weights": true,
+    "integer_rounding_error_less_than_one_person_each_MO_link": true,
+    "every_MO_population_balance_recomputed": true,
+    "old_versions_and_sources_hashes_unchanged": true,
+    "MO_coordinate_roundtrip_maximum_error_m": 4.274809074667399e-05,
+    "GDAL_building_features": 6297,
+    "GDAL_building_fields": 16,
+    "GDAL_MO_features": 13
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-01",
+  "version": "3.0.1",
+  "source_version": "3.0.0",
+  "sha256": "ab9f83f77fb9d76372599ba77ed2ec88c04e9f5f49c1babfd08d1f4fd57a7b12",
+  "file_bytes": 6179926,
+  "feature_count": 6297,
+  "field_count": 15,
+  "imputed_count": 187,
+  "imputed_residential_count": 44,
+  "rounded_count": 2,
+  "rounded_changes": [
+    {
+      "building_id": "bldg-001380",
+      "is_living": false,
+      "before": 4.81,
+      "after": 5,
+      "action": "rounded_half_up",
+      "method": "nearest_integer",
+      "selection": null,
+      "neighbors_count": null,
+      "nearest_distance_m": null,
+      "furthest_distance_m": null,
+      "neighbor_levels_min": null,
+      "neighbor_levels_max": null,
+      "neighbor_ids": null,
+      "neighbor_levels": null,
+      "neighbor_distances_m": null
+    },
+    {
+      "building_id": "bldg-001532",
+      "is_living": true,
+      "before": 4.343,
+      "after": 4,
+      "action": "rounded_half_up",
+      "method": "nearest_integer",
+      "selection": null,
+      "neighbors_count": null,
+      "nearest_distance_m": null,
+      "furthest_distance_m": null,
+      "neighbor_levels_min": null,
+      "neighbor_levels_max": null,
+      "neighbor_ids": null,
+      "neighbor_levels": null,
+      "neighbor_distances_m": null
+    }
+  ],
+  "floor_range_after": [
+    1,
+    12
+  ],
+  "all_floors_positive_integers": true,
+  "exact_geometries_and_other_values_unchanged": true,
+  "source_versions_unchanged": true,
+  "new_donor_estimates_not_reused": true,
+  "chosen_methods_by_residency": {
+    "False": "weighted_median",
+    "True": "weighted_median"
+  },
+  "validation": {
+    "False": {
+      "weighted_median": {
+        "n": 100,
+        "mean_absolute_error_floors": 0.83,
+        "median_absolute_error_floors": 0.0,
+        "within_one_floor_fraction": 0.77
+      },
+      "median": {
+        "n": 100,
+        "mean_absolute_error_floors": 0.83,
+        "median_absolute_error_floors": 0.0,
+        "within_one_floor_fraction": 0.78
+      },
+      "nearest": {
+        "n": 100,
+        "mean_absolute_error_floors": 0.85,
+        "median_absolute_error_floors": 0.0,
+        "within_one_floor_fraction": 0.78
+      }
+    },
+    "True": {
+      "weighted_median": {
+        "n": 100,
+        "mean_absolute_error_floors": 0.77,
+        "median_absolute_error_floors": 1.0,
+        "within_one_floor_fraction": 0.86
+      },
+      "median": {
+        "n": 100,
+        "mean_absolute_error_floors": 0.79,
+        "median_absolute_error_floors": 1.0,
+        "within_one_floor_fraction": 0.86
+      },
+      "nearest": {
+        "n": 100,
+        "mean_absolute_error_floors": 1.07,
+        "median_absolute_error_floors": 1.0,
+        "within_one_floor_fraction": 0.73
+      }
+    }
+  },
+  "imputation_selection_counts": {
+    "same_residency_and_similar_area": 158,
+    "same_residency_area_and_type": 29
+  },
+  "imputation_nearest_distance_m": {
+    "median": 94.93150464697779,
+    "max": 585.8214164255099
+  },
+  "imputation_furthest_distance_m": {
+    "median": 261.5384548139467,
+    "max": 1014.3434404959054
+  },
+  "method": "Seven nearest available same-residency buildings, prefer similar footprint area (0.25-4x) and exact informative building type when >=3 within 600m; expand radius for sparse neighbors. Positive source levels fixed before filling. Weighted median weights 1/(distance+20m)^2; candidate methods compared by 100 masked known records per residential class. Choose minimum mean absolute error per class. Not external ground truth. Fractional source values rounded half up. Missing and zero values imputed.",
+  "limitations": [
+    "Neighbor-based levels are estimates, not verified storey counts. Validation uses existing source levels, whose correctness is not independently established.",
+    "No new data columns added: imputed features marked needs_review, full per-feature provenance is in separate CSV.",
+    "needs_review has other meanings too: use the audit CSV for the exact imputed subset."
+  ]
+}

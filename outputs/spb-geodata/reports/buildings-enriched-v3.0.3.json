@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "building_id": "bldg-003882",
+  "source": "classification review prompted by user; original is_living=false and official museum use verified",
+  "source_url": "https://rusmuseum.ru/museums/mikhailovsky-castle/",
+  "before": {
+    "is_living": true
+  },
+  "after": {
+    "is_living": false
+  },
+  "version": "3.0.3",
+  "reason": "Mikhailovsky Castle is a museum. Ages isApartmentBuilding=1 is not reliable for this feature; preserve original non-residential class.",
+  "sha256": "36f2023d38db2dd77859e5860751f23d3fd4a511e8cd6d068837546915ae1897",
+  "feature_count": 6297,
+  "residential_count_after": 3066,
+  "only_target_is_living_changed": true,
+  "geometries_unchanged": true,
+  "previous_version_unchanged": true,
+  "remaining_unverified_ages_residential_promotions": 302,
+  "livingQuarters_not_changed_but_source_flagged_as_suspect": true
+}

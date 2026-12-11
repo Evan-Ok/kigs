@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-01",
+  "version": "3.0.4",
+  "sha256": "40d4b466a6408ef816afee27d92417b5f23eb6f7dccc41d33336adacc7f40a6c",
+  "scope": "quick review of obvious errors only; no full registry verification",
+  "changed_count": 22,
+  "remaining_promotions_unchanged": 280,
+  "residential_count": 3044,
+  "geometries_and_all_other_fields_unchanged": true,
+  "changes": [
+    {
+      "building_id": "bldg-000763",
+      "name": "Большая Хоральная синагога",
+      "before": true,
+      "after": false,
+      "reason": "Большая Хоральная синагога, основной контур; религиозное назначение, исходный нежилой признак согласован с источником общины.",
+      "evidence_urls": "https://jeps.ru/jepscontacts/34"
+    },
+    {
+      "building_id": "bldg-001045",
+      "name": "Церковь святого Исидора Юрьевского при Православном эстонском братстве",
+      "before": true,
+      "after": false,
+      "reason": "Храм святого Исидора, адрес и действующее религиозное назначение подтверждены приходом.",
+      "evidence_urls": "https://isidore.ru/"
+    },
+    {
+      "building_id": "bldg-001253",
+      "name": "Большая Хоральная синагога",
+      "before": true,
+      "after": false,
+      "reason": "Контур в комплексе Большой Хоральной синагоги; восстановлен исходный нежилой признак, положительный флаг Ages не подтверждает наличие жилья.",
+      "evidence_urls": "https://jeps.ru/jepscontacts/34"
+    },
+    {
+      "building_id": "bldg-001645",
+      "name": "Торгово-развлекательный комплекс ПИК",
+      "before": true,
+      "after": false,
+      "reason": "ТРК ПИК: исходный тип retail, самостоятельный торговый контур; текущее торговое использование подтверждено карточкой комплекса. Официальный сайт недоступен для чтения.",
+      "evidence_urls": "https://spb.cian.ru/torgovyy-centr-pik-sankt-peterburg-11782/"
+    },
+    {
+      "building_id": "bldg-001816",
+      "name": "Дома М. В. Вяземской,доходные дома (два здания)",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-001817",
+      "name": "Дома М. В. Вяземской,доходные дома (два здания)",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-001820",
+      "name": "Доходный дом",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-001916",
+      "name": "Здание Благородного пансиона - 1-я классическая гимназия . Церковь Преображения Господня -Школа № 321 Центрального района",
+      "before": true,
+      "after": false,
+      "reason": "Школа №321: официальный раздел описывает здание целиком (7541,5 м², оперативное управление), а не только адрес одного арендатора.",
+      "evidence_urls": "https://school321.acentr.gov.spb.ru/docs/o_inf/mto/mto.htm"
+    },
+    {
+      "building_id": "bldg-003891",
+      "name": "Гостиница \"Европейская\"",
+      "before": true,
+      "after": false,
+      "reason": "Гранд Отель Европа: крупный гостиничный контур, исходный нежилой признак; официальный договор гостиницы подтверждает назначение и адрес.",
+      "evidence_urls": "https://grandhoteleurope.com/upload/iblock/e00/10q1va5xqfuojtntuwmprsvep957zthz.pdf"
+    },
+    {
+      "building_id": "bldg-003956",
+      "name": "Римско-католический собор Св. Екатерины",
+      "before": true,
+      "after": false,
+      "reason": "Основной контур базилики Святой Екатерины, исходный тип church; религиозное назначение подтверждено приходом. Соседние жилые корпуса по тому же адресу не приравнены к храму.",
+      "evidence_urls": "https://bazilika-catherine.ru/"
+    },
+    {
+      "building_id": "bldg-003981",
+      "name": "Благородное собрание - Дом радио",
+      "before": true,
+      "after": false,
+      "reason": "Дом Радио: исходный apartments противоречит назначению культурного центра, подтверждённому государственным порталом культуры и проектом реконструкции здания.",
+      "evidence_urls": "https://www.culture.ru/institutes/48704/dom-radio ; https://tlp-ab.ru/main/61/?modal=1"
+    },
+    {
+      "building_id": "bldg-004295",
+      "name": "Жилой дом евангелической Шведской церкви св. Екатерины",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages. Отдельный навес 52 м² на территории МКД; сведения о жилом доме по тому же адресу не доказывают жильё под этим контуром.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-004687",
+      "name": "Особняк П. А. Зубова - Российский Институт истории искусств",
+      "before": true,
+      "after": false,
+      "reason": "Основной контур особняка Зубова, используемого Российским институтом истории искусств; исходный нежилой признак восстановлен.",
+      "evidence_urls": "https://artcenter.ru/ ; https://bibliography.artcenter.ru/contacts/"
+    },
+    {
+      "building_id": "bldg-004774",
+      "name": "Англиканская церковь Иисуса Христа (по Английской наб.)",
+      "before": true,
+      "after": false,
+      "reason": "Контур бывшей англиканской церкви/концертного зала, Галерная 57Б; текущая культурная функция подтверждена организатором мероприятий. Соседний контур 57В не классифицирован автоматически.",
+      "evidence_urls": "https://www.palacefest.ru/event/ljubov-i-muzyka-2/"
+    },
+    {
+      "building_id": "bldg-004846",
+      "name": "Особняк П. А. Зубова - Российский Институт истории искусств",
+      "before": true,
+      "after": false,
+      "reason": "Второй контур комплекса особняка Зубова/РИИИ; источник и адрес согласуются с учреждением, оснований для повышения в жилые нет.",
+      "evidence_urls": "https://artcenter.ru/ ; https://bibliography.artcenter.ru/contacts/"
+    },
+    {
+      "building_id": "bldg-004951",
+      "name": "Доходный дом А. К. Рейнберг (по Б. Подьяческой ул.)",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-004952",
+      "name": "Доходный дом А. К. Рейнберг (по Б. Подьяческой ул.)",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-004953",
+      "name": "Доходный дом А. К. Рейнберг (по Б. Подьяческой ул.)",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-004954",
+      "name": "Доходный дом А. К. Рейнберг (по Б. Подьяческой ул.)",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-004958",
+      "name": "Дом А. Ф. Паулуччи - Дом Д. Риц-а-Порто - Новый Английский клуб",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-004959",
+      "name": "Дом А. Ф. Паулуччи - Дом Д. Риц-а-Порто - Новый Английский клуб",
+      "before": true,
+      "after": false,
+      "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+      "evidence_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+    },
+    {
+      "building_id": "bldg-005531",
+      "name": "Школа - Гимназия N166 (начальная школа)",
+      "before": true,
+      "after": false,
+      "reason": "Начальная школа гимназии №166, 8-я Советская, 3А; действующее образовательное использование подтверждено сайтом гимназии, общежитие/интернат отсутствует.",
+      "evidence_urls": "https://www.xn--166-8cdozfc7ak5r.xn--p1ai/index.php/svedenya-ob-oo/osnovnye-svedeniya ; https://xn--166-8cdozfc7ak5r.xn--p1ai/index.php/cakeisalie"
+    }
+  ],
+  "note": "No uncertain classifications changed to null. Mixed-use homes not excluded merely for containing a school/museum/cinema. Further extensive checking stopped at user request."
+}

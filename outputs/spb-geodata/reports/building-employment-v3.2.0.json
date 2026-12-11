@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "version": "3.2.0",
+  "ingest": "0011",
+  "source_sha256": "fecd8776dd68587b01343a575d8e5f2890d798d020d1c1776002db4f27a229a4",
+  "previous_sha256": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a",
+  "output_sha256": "336691e2017e323300cdfd7ca887a0217d665fcb935b285640ab509c4bd1c32d",
+  "source_features": 5786,
+  "source_populated_rows": 400,
+  "output_features": 6297,
+  "output_fields": 18,
+  "employee_count_populated_buildings": 406,
+  "institutions_populated_buildings": 406,
+  "source_and_output_employee_total": 15506,
+  "donor_methods": {
+    "exact_geometry": 358,
+    "spatial_split_area_estimate": 6,
+    "spatial_single_target": 36
+  },
+  "zero_allocations": 2,
+  "method": "Geometry only; normalized exact shape first. Otherwise intersections >=1 m2 and >=1% of donor area retained; >=90% total donor coverage required; single match >=95% donor coverage. Employees split by retained intersection area with largest-remainder integers; donor totals conserved. Multiple source contributions to one target summed. Institution source strings copied to all corresponding pieces; names thus may repeat across split buildings and are not counts of distinct institutions. No address matching. No employees for missing source records inferred.",
+  "checks": "6297 original geometries, ordering, CRS and all 16 previous fields retained exactly. Other files unchanged. All 400 populated source records represented. Every donor integer balance and global balance match. Current/layers identical and parse correctly.",
+  "limits": "Source names are organizations/companies, not necessarily public institutions. Date, accuracy, whether counts describe an establishment vs an entire legal entity, coverage and current operation not externally verified. Empty records mean no supplied information, not zero employees. Existing geographic/residential/year/population attributes unchanged.",
+  "pending_locked_files": []
+}

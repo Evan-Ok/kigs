@@ -1,0 +1,37 @@
+# Актуальный рабочий набор
+
+Обновлено 2026-12-06. В `current/` — по одной актуальной версии каждого из восьми слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+
+| Слой | Рабочий файл | Версия в layers | Ограничения |
+|---|---|---|---|
+| courtyard-areas-spb-center | [courtyard-areas__spb-center__v2.1.0__clean.geojson](current/courtyard-areas__spb-center__v2.1.0__clean.geojson) | [2.1.0](layers/courtyard-areas__spb-center__v2.1.0.geojson) | 2 560 дворов; правки пользователя сохранены, добавлен is_historical по жилым зданиям до 1925 (строго). См. COURTYARD_AREAS.md |
+| building-blocks-spb-center | [building-blocks__spb-center__v1.0.0__clean.geojson](current/building-blocks__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/building-blocks__spb-center__v1.0.0.geojson) | 302 квартала по линии застройки, block_id; CRS84; 4 невалидных контура, см. BUILDING_BLOCKS.md |
+| pzz-zones-spb-center | [pzz-zones__spb-center__v1.0.1__clean.geojson](current/pzz-zones__spb-center__v1.0.1__clean.geojson) | [1.0.1](layers/pzz-zones__spb-center__v1.0.1.geojson) | Сохранена изменённая рабочая копия; 744 зоны, zone_id и zone, CRS84; 38 невалидных геометрий, покрытие 78,75%, наложения; см. PZZ.md |
+| municipal-population-spb-center | [municipal-population__spb-center__v1.0.0__clean.geojson](current/municipal-population__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/municipal-population__spb-center__v1.0.0.geojson) | 13 МО, население сверено с Петростатом на 2025-01-01; Коломна исправлена до 33 543; 5 полей, CRS84 |
+| buildings-enriched-spb-center | [buildings-enriched__spb-center__v3.2.0__clean.geojson](current/buildings-enriched__spb-center__v3.2.0__clean.geojson) | [3.2.0](layers/buildings-enriched__spb-center__v3.2.0.geojson) | 18 полей, добавлены employee_count и institutions; 400 записей источника, составные связи оценочные. Геометрии и прежние атрибуты сохранены. BUILDING_EMPLOYMENT.md |
+| station-markers-spb-center | [station-markers__spb-center__v1.0.0__clean.geojson](current/station-markers__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/station-markers__spb-center__v1.0.0.geojson) | Только визуализация, не геоаналитика. CRS EPSG:32635 сохранена; перед показом в веб-карте требуется корректное преобразование координат. Все 8 точек, включая два входа Гостиного двора, сохранены |
+| analysis-boundary-spb-center | [analysis-boundary__spb-center__v1.0.0__clean.geojson](current/analysis-boundary__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/analysis-boundary__spb-center__v1.0.0.geojson) | Повторы и возвратный отрезок исправлены, попарная проверка отрезков пройдена; полная проверка OGC/GEOS не выполнялась |
+| station-buffers-spb-center | [station-buffers__spb-center__v1.0.0__clean.geojson](current/station-buffers__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/station-buffers__spb-center__v1.0.0.geojson) | Население отсутствует и требует пересчёта (POP-001); полная топология не проверена; площадь оставлена из источника |
+
+## Контрольные суммы
+
+Проверено точное совпадение каждой рабочей копии с указанной версией в layers и повторное чтение всех GeoJSON.
+
+| Файл | Объектов | SHA-256 |
+|---|---:|---|
+| analysis-boundary__spb-center__v1.0.0__clean.geojson | 1 | `e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228` |
+| building-blocks__spb-center__v1.0.0__clean.geojson | 302 | `deaaff9d4eccd8d5082b65f8fd042ef865ed008835581efea161e45f425f3294` |
+| buildings-enriched__spb-center__v3.2.0__clean.geojson | 6297 | `336691e2017e323300cdfd7ca887a0217d665fcb935b285640ab509c4bd1c32d` |
+| courtyard-areas__spb-center__v2.1.0__clean.geojson | 2560 | `ee204dc8064542f5d81d61536c2a24d245b7c41537706a3c8b8fad163a1bfffd` |
+| municipal-population__spb-center__v1.0.0__clean.geojson | 13 | `bfc3fa7e352ad64be88c174e8859ca54013f32b70d1c44c3574b3173bf82a5bf` |
+| pzz-zones__spb-center__v1.0.1__clean.geojson | 744 | `3dfabcc325823900a7e6718f835fb6a328324ec2aa390a50df347925f6673842` |
+| station-buffers__spb-center__v1.0.0__clean.geojson | 7 | `70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9` |
+| station-markers__spb-center__v1.0.0__clean.geojson | 8 | `27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db` |
+
+Для зданий использовать только buildings-enriched; базовый buildings сохранён в layers. Ages хранится как исходник и использован при обогащении зданий, отдельным рабочим слоем не включён.
+
+Актуальные дворы — 2.1.0: ручные изменения пользователя из 2.0.0 сохранены в originals/ingest-0009. Их нельзя заменять автоматическим пересчётом прежних классификаций. Метод и ограничения — COURTYARD_AREAS.md.
+
+Наличие файла в current не означает завершённости всех проверок. Ограничения остаются в таблице и документации соответствующих слоёв; задачи — TODO.md. История прежних версий и их контрольные суммы — CATALOG.md, CHANGELOG.md, reports/.
+
+Сотрудники и организации добавлены в buildings-enriched 3.2.0; исходный файл ingest-0011, метод и ограничения BUILDING_EMPLOYMENT.md.

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "building_id": "bldg-006051",
+  "source": "explicit user correction",
+  "before": {
+    "construction_year_estimate": 1883.0,
+    "construction_period": "1876-1900"
+  },
+  "after": {
+    "construction_year_estimate": 1933,
+    "construction_period": "1926-1950"
+  },
+  "version": "3.0.2",
+  "sha256": "64e4097d8e2bb04dc24bf994b2a70e12f0517794071d13d10f85e3ab13366686",
+  "feature_count": 6297,
+  "only_target_year_and_period_changed": true,
+  "geometries_unchanged": true,
+  "source_version_unchanged": true
+}

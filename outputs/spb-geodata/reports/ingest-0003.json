@@ -1,0 +1,207 @@
+{
+  "ingest": "0003",
+  "date": "2026-12-01",
+  "purpose": "visualization only; do not use for spatial analysis or buffer generation",
+  "original_name": "our stations (2).geojson",
+  "original_bytes": 3672,
+  "original_sha256": "036d5717c84b1a0ed609d12bf6f34fb6d091bc1ebdab1ea842e9095542f93418",
+  "archive_path": "originals/ingest-0003/our stations (2).geojson",
+  "version_path": "layers/station-markers__spb-center__v1.0.0.geojson",
+  "current_path": "current/station-markers__spb-center.geojson",
+  "clean_sha256": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+  "feature_count": 8,
+  "geometry_types": {
+    "Point": 8
+  },
+  "declared_crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32635"
+    }
+  },
+  "geometry_and_crs_unchanged": true,
+  "bbox": [
+    683769.1613630418,
+    6647344.817294283,
+    689196.7186911753,
+    6648904.282819724
+  ],
+  "original_schema": {
+    "NAME": {
+      "types": {
+        "str": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    },
+    "NAME_EN": {
+      "types": {
+        "NoneType": 6,
+        "str": 2
+      },
+      "missing": 0,
+      "null": 6
+    },
+    "NAME_RU": {
+      "types": {
+        "str": 6,
+        "NoneType": 2
+      },
+      "missing": 0,
+      "null": 2
+    },
+    "NETWORK": {
+      "types": {
+        "str": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    },
+    "OPERATOR": {
+      "types": {
+        "str": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    },
+    "OSM_ID": {
+      "types": {
+        "int": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    },
+    "OSM_TYPE": {
+      "types": {
+        "str": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    },
+    "RAILWAY": {
+      "types": {
+        "str": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    },
+    "REF": {
+      "types": {
+        "NoneType": 7,
+        "str": 1
+      },
+      "missing": 0,
+      "null": 7
+    },
+    "color": {
+      "types": {
+        "str": 8
+      },
+      "missing": 0,
+      "null": 0
+    },
+    "fid": {
+      "types": {
+        "int": 7,
+        "NoneType": 1
+      },
+      "missing": 0,
+      "null": 1
+    }
+  },
+  "clean_fields": [
+    "marker_id",
+    "name",
+    "color"
+  ],
+  "mapping": [
+    {
+      "source_feature_index_zero_based": 0,
+      "source_fid": 13,
+      "source_osm_type": "node",
+      "source_osm_id": 315074823,
+      "marker_id": "osm-node-315074823",
+      "name": "Площадь Александра Невского-1",
+      "label_source": "NAME"
+    },
+    {
+      "source_feature_index_zero_based": 1,
+      "source_fid": 171,
+      "source_osm_type": "node",
+      "source_osm_id": 2526495862,
+      "marker_id": "osm-node-2526495862",
+      "name": "Спасская",
+      "label_source": "NAME"
+    },
+    {
+      "source_feature_index_zero_based": 2,
+      "source_fid": 183,
+      "source_osm_type": "node",
+      "source_osm_id": 4060185664,
+      "marker_id": "osm-node-4060185664",
+      "name": "Маяковская",
+      "label_source": "NAME"
+    },
+    {
+      "source_feature_index_zero_based": 3,
+      "source_fid": 192,
+      "source_osm_type": "node",
+      "source_osm_id": 4976198540,
+      "marker_id": "osm-node-4976198540",
+      "name": "Лиговский проспект",
+      "label_source": "NAME"
+    },
+    {
+      "source_feature_index_zero_based": 4,
+      "source_fid": 201,
+      "source_osm_type": "node",
+      "source_osm_id": 5465360125,
+      "marker_id": "osm-node-5465360125",
+      "name": "Гостиный двор",
+      "label_source": "NAME"
+    },
+    {
+      "source_feature_index_zero_based": 5,
+      "source_fid": 207,
+      "source_osm_type": "node",
+      "source_osm_id": 5628361760,
+      "marker_id": "osm-node-5628361760",
+      "name": "Гостиный двор",
+      "label_source": "NAME_RU"
+    },
+    {
+      "source_feature_index_zero_based": 6,
+      "source_fid": 248,
+      "source_osm_type": "node",
+      "source_osm_id": 7473625772,
+      "marker_id": "osm-node-7473625772",
+      "name": "Достоевская",
+      "label_source": "NAME"
+    },
+    {
+      "source_feature_index_zero_based": 7,
+      "source_fid": null,
+      "source_osm_type": null,
+      "source_osm_id": null,
+      "marker_id": "local-marker-0001",
+      "name": "Театральная",
+      "label_source": "NAME"
+    }
+  ],
+  "repeated_labels": {
+    "Гостиный двор": 2
+  },
+  "duplicate_coordinates": 0,
+  "notes": [
+    "User described Nevsky duplicate; received file instead has two Gostiny dvor points and one Ploshchad Alexandra Nevskogo-1. All points retained.",
+    "Native projected CRS retained. Do not treat coordinates as longitude/latitude or load into a web map without appropriate transformation.",
+    "No independent verification of station locations or CRS.",
+    "Reuse marker_id and source mapping on updates, particularly local-marker-0001; do not assign local IDs anew by row order."
+  ]
+}

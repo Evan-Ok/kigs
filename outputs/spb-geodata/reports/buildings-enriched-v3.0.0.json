@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "version": "3.0.0",
+  "source_version": "2.0.0",
+  "sha256": "a31c3ab9937fc7bc400636c57022a8620729ebf028ab5d4ef6339dfd80e2e5ef",
+  "file_bytes": 6180767,
+  "feature_count": 6297,
+  "fields_before": 18,
+  "fields_after": 15,
+  "removed_fields": [
+    "age_years_estimate",
+    "construction_year_text",
+    "year_coverage"
+  ],
+  "temporal_fields_retained": [
+    "construction_year_estimate",
+    "construction_period"
+  ],
+  "known_years": 4592,
+  "known_periods": 4592,
+  "geometries_and_all_retained_values_unchanged": true,
+  "previous_versions_unchanged": true
+}

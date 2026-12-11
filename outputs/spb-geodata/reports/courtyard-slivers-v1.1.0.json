@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-02",
+  "source_sha256": "308309ce0b209ee4bcf08cacb87aee27d3af8bf66d58d191995123b35412ef4e",
+  "output_sha256": "1fb5efa7ae18cbe212fd17b48e46cd00e0a54d2a58745051d451b39b1b5a9051",
+  "erosion_and_dilation_radius_m": 0.5,
+  "approx_removed_strip_width_m": 1.0,
+  "min_retained_part_area_m2": 10,
+  "method": "Disk morphological opening in EPSG:32636 (buffer -0.5 m, +0.5 m, quad_segs=8), polygon parts under 10 m2 removed; inverse-projected, made valid and clipped to source geometry; min 10 m2 reapplied after clipping. No accessibility classification. Corners slightly rounded; narrow passages can be cut.",
+  "before_features": 301,
+  "after_features": 293,
+  "before_parts": 5499,
+  "after_parts": 2563,
+  "before_area_m2": 3461640.6027124226,
+  "after_area_m2": 3454919.589475022,
+  "net_area_reduction_m2": 6721.013237400446,
+  "net_area_reduction_percent": 0.1941568755616655,
+  "newly_empty_block_ids": [
+    "block-000122",
+    "block-000129",
+    "block-000130",
+    "block-000132",
+    "block-000184",
+    "block-000226",
+    "block-000236",
+    "block-000288"
+  ],
+  "max_outside_original_m2": 3.541285371097113e-07,
+  "originals_and_saved_versions_and_other_current_hashes_unchanged": true,
+  "checks": "Serialized geometries valid, IDs unique, current/layers hash match; per-block result contained in source to <0.001 m2; previous versions and source files unchanged.",
+  "removed_geometry_file": "reports/courtyard-slivers-removed-v1.1.0.geojson"
+}

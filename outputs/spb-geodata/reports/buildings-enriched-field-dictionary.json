@@ -1,0 +1,885 @@
+[
+  {
+    "field": "building_id",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "source_id",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 2484,
+      "NoneType": 3813
+    },
+    "non_null": 2484,
+    "null": 3813
+  },
+  {
+    "field": "abandoned",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 6287,
+      "str": 10
+    },
+    "non_null": 10,
+    "null": 6287
+  },
+  {
+    "field": "addr2:housenumber",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 6293,
+      "str": 4
+    },
+    "non_null": 4,
+    "null": 6293
+  },
+  {
+    "field": "addr2:street",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 6285,
+      "str": 12
+    },
+    "non_null": 12,
+    "null": 6285
+  },
+  {
+    "field": "addr:housenumber",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 1275,
+      "NoneType": 5022
+    },
+    "non_null": 1275,
+    "null": 5022
+  },
+  {
+    "field": "addr:postcode",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 1249,
+      "NoneType": 5048
+    },
+    "non_null": 1249,
+    "null": 5048
+  },
+  {
+    "field": "addr:street",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 1277,
+      "NoneType": 5020
+    },
+    "non_null": 1277,
+    "null": 5020
+  },
+  {
+    "field": "addr:street2",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 6286,
+      "str": 11
+    },
+    "non_null": 11,
+    "null": 6286
+  },
+  {
+    "field": "building",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 1931,
+      "NoneType": 4366
+    },
+    "non_null": 1931,
+    "null": 4366
+  },
+  {
+    "field": "is_living",
+    "description": "Original residential classification corrected only by positive apartment evidence",
+    "json_types": {
+      "bool": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "building:levels",
+    "description": "Positive original OSM floors retained; missing floors filled from positive area-weighted Ages values",
+    "json_types": {
+      "int": 5851,
+      "float": 260,
+      "NoneType": 186
+    },
+    "non_null": 6111,
+    "null": 186
+  },
+  {
+    "field": "record_origin",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "ages_record_count",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "int": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "ages_fids",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 5655,
+      "NoneType": 642
+    },
+    "non_null": 5655,
+    "null": 642
+  },
+  {
+    "field": "ages_coverage",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 6289,
+      "int": 8
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "match_confidence",
+    "description": "Geometric association confidence, not truth of source dates",
+    "json_types": {
+      "str": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "match_method",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 5655,
+      "NoneType": 642
+    },
+    "non_null": 5655,
+    "null": 642
+  },
+  {
+    "field": "match_iou",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 4097,
+      "NoneType": 2200
+    },
+    "non_null": 4097,
+    "null": 2200
+  },
+  {
+    "field": "apartment_evidence_coverage",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 6289,
+      "int": 8
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "isApartmentBuilding",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 3728,
+      "int": 2569
+    },
+    "non_null": 2569,
+    "null": 3728
+  },
+  {
+    "field": "is_living_conflict",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "bool": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "is_living_source",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "levels_ages_weighted",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 3501,
+      "NoneType": 2796
+    },
+    "non_null": 3501,
+    "null": 2796
+  },
+  {
+    "field": "levels_ages_min",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 3501,
+      "NoneType": 2796
+    },
+    "non_null": 3501,
+    "null": 2796
+  },
+  {
+    "field": "levels_ages_max",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 3501,
+      "NoneType": 2796
+    },
+    "non_null": 3501,
+    "null": 2796
+  },
+  {
+    "field": "levels_ages_coverage",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 6289,
+      "int": 8
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "levels_conflict",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "bool": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "levels_source",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 6111,
+      "NoneType": 186
+    },
+    "non_null": 6111,
+    "null": 186
+  },
+  {
+    "field": "construction_year_estimate",
+    "description": "Intersection-area-weighted source numerical year; estimate, not a confirmed construction date",
+    "json_types": {
+      "float": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "construction_year_min",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "int": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "construction_year_max",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "int": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "construction_year_text",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "year_coverage",
+    "description": "Fraction of original OSM polygon with a known numerical source year",
+    "json_types": {
+      "float": 6289,
+      "int": 8
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "construction_year_method",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "age_reference_year",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "int": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "age_years_estimate",
+    "description": "2026 minus unrounded weighted source year, rounded to 2 decimals",
+    "json_types": {
+      "float": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "livingQuarters",
+    "description": "Reported residential premises allocated without source double count; not inhabitants",
+    "json_types": {
+      "NoneType": 4046,
+      "float": 2251
+    },
+    "non_null": 2251,
+    "null": 4046
+  },
+  {
+    "field": "livingQuarters_method",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 4046,
+      "str": 2251
+    },
+    "non_null": 2251,
+    "null": 4046
+  },
+  {
+    "field": "livingQuarters_coverage",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "float": 6289,
+      "int": 8
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "name",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 4721,
+      "NoneType": 1576
+    },
+    "non_null": 4721,
+    "null": 1576
+  },
+  {
+    "field": "full_address",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 5468,
+      "NoneType": 829
+    },
+    "non_null": 5468,
+    "null": 829
+  },
+  {
+    "field": "architect",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 2925,
+      "NoneType": 3372
+    },
+    "non_null": 2925,
+    "null": 3372
+  },
+  {
+    "field": "architectural_style",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 2334,
+      "NoneType": 3963
+    },
+    "non_null": 2334,
+    "null": 3963
+  },
+  {
+    "field": "history_source_urls",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 3633,
+      "NoneType": 2664
+    },
+    "non_null": 3633,
+    "null": 2664
+  },
+  {
+    "field": "osm__id",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 2484,
+      "NoneType": 3813
+    },
+    "non_null": 2484,
+    "null": 3813
+  },
+  {
+    "field": "osm__@id",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 391,
+      "NoneType": 5906
+    },
+    "non_null": 391,
+    "null": 5906
+  },
+  {
+    "field": "osm__abandoned",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6287,
+      "str": 10
+    },
+    "non_null": 10,
+    "null": 6287
+  },
+  {
+    "field": "osm__abandoned:building",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6297
+    },
+    "non_null": 0,
+    "null": 6297
+  },
+  {
+    "field": "osm__access",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6297
+    },
+    "non_null": 0,
+    "null": 6297
+  },
+  {
+    "field": "osm__addr2:housenumber",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6293,
+      "str": 4
+    },
+    "non_null": 4,
+    "null": 6293
+  },
+  {
+    "field": "osm__addr2:street",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6285,
+      "str": 12
+    },
+    "non_null": 12,
+    "null": 6285
+  },
+  {
+    "field": "osm__addr:city",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 307,
+      "NoneType": 5990
+    },
+    "non_null": 307,
+    "null": 5990
+  },
+  {
+    "field": "osm__addr:country",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 262,
+      "NoneType": 6035
+    },
+    "non_null": 262,
+    "null": 6035
+  },
+  {
+    "field": "osm__addr:housenumber",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 1275,
+      "NoneType": 5022
+    },
+    "non_null": 1275,
+    "null": 5022
+  },
+  {
+    "field": "osm__addr:housenumber2",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6297
+    },
+    "non_null": 0,
+    "null": 6297
+  },
+  {
+    "field": "osm__addr:postcode",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 1249,
+      "NoneType": 5048
+    },
+    "non_null": 1249,
+    "null": 5048
+  },
+  {
+    "field": "osm__addr:street",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 1277,
+      "NoneType": 5020
+    },
+    "non_null": 1277,
+    "null": 5020
+  },
+  {
+    "field": "osm__addr:street2",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "NoneType": 6286,
+      "str": 11
+    },
+    "non_null": 11,
+    "null": 6286
+  },
+  {
+    "field": "osm__building",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 1931,
+      "NoneType": 4366
+    },
+    "non_null": 1931,
+    "null": 4366
+  },
+  {
+    "field": "osm__type",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "str": 535,
+      "NoneType": 5762
+    },
+    "non_null": 535,
+    "null": 5762
+  },
+  {
+    "field": "osm__is_living",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "bool": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "osm__building:levels",
+    "description": "Original OSM attribute, unchanged",
+    "json_types": {
+      "int": 5851,
+      "NoneType": 446
+    },
+    "non_null": 5851,
+    "null": 446
+  },
+  {
+    "field": "ages_records_json",
+    "description": "Full typed original Ages attributes and contribution weights as a JSON string",
+    "json_types": {
+      "str": 5655,
+      "NoneType": 642
+    },
+    "non_null": 5655,
+    "null": 642
+  },
+  {
+    "field": "ages__fid",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5655,
+      "NoneType": 642
+    },
+    "non_null": 5655,
+    "null": 642
+  },
+  {
+    "field": "ages__r_year_int",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "ages__r_name",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 4722,
+      "NoneType": 1575
+    },
+    "non_null": 4722,
+    "null": 1575
+  },
+  {
+    "field": "ages__r_adress",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5469,
+      "NoneType": 828
+    },
+    "non_null": 5469,
+    "null": 828
+  },
+  {
+    "field": "ages__r_style",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 2350,
+      "NoneType": 3947
+    },
+    "non_null": 2350,
+    "null": 3947
+  },
+  {
+    "field": "ages__r_url",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 6294,
+      "str": 3
+    },
+    "non_null": 3,
+    "null": 6294
+  },
+  {
+    "field": "ages__isApartmentBuilding",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 3725,
+      "str": 2572
+    },
+    "non_null": 2572,
+    "null": 3725
+  },
+  {
+    "field": "ages__livingQuarters",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 4046,
+      "str": 2251
+    },
+    "non_null": 2251,
+    "null": 4046
+  },
+  {
+    "field": "ages__r_floors",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5647,
+      "NoneType": 650
+    },
+    "non_null": 5647,
+    "null": 650
+  },
+  {
+    "field": "ages__city",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5647,
+      "NoneType": 650
+    },
+    "non_null": 5647,
+    "null": 650
+  },
+  {
+    "field": "ages__r_architect",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 2937,
+      "NoneType": 3360
+    },
+    "non_null": 2937,
+    "null": 3360
+  },
+  {
+    "field": "ages__r_photo_url",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 4028,
+      "NoneType": 2269
+    },
+    "non_null": 4028,
+    "null": 2269
+  },
+  {
+    "field": "ages__r_years_str",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 4592,
+      "NoneType": 1705
+    },
+    "non_null": 4592,
+    "null": 1705
+  },
+  {
+    "field": "ages__r_mkrf",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 6297
+    },
+    "non_null": 0,
+    "null": 6297
+  },
+  {
+    "field": "ages__r_wikipedia",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 6295,
+      "str": 2
+    },
+    "non_null": 2,
+    "null": 6295
+  },
+  {
+    "field": "ages__r_wikidata",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 6297
+    },
+    "non_null": 0,
+    "null": 6297
+  },
+  {
+    "field": "ages__r_cw_url",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 3632,
+      "NoneType": 2665
+    },
+    "non_null": 3632,
+    "null": 2665
+  },
+  {
+    "field": "ages__r_copyrights",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "NoneType": 6297
+    },
+    "non_null": 0,
+    "null": 6297
+  },
+  {
+    "field": "ages__city_russian",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5647,
+      "NoneType": 650
+    },
+    "non_null": 5647,
+    "null": 650
+  },
+  {
+    "field": "ages__city_english",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5647,
+      "NoneType": 650
+    },
+    "non_null": 5647,
+    "null": 650
+  },
+  {
+    "field": "ages__area_python",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5647,
+      "NoneType": 650
+    },
+    "non_null": 5647,
+    "null": 650
+  },
+  {
+    "field": "ages__area_qgis",
+    "description": "Searchable string view of original Ages field; multiple values separated by |; use typed ages_records_json for original numbers",
+    "json_types": {
+      "str": 5647,
+      "NoneType": 650
+    },
+    "non_null": 5647,
+    "null": 650
+  },
+  {
+    "field": "geometry_valid",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "bool": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "geometry_issue",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "NoneType": 6286,
+      "str": 11
+    },
+    "non_null": 11,
+    "null": 6286
+  },
+  {
+    "field": "needs_review",
+    "description": "A review reason exists; see review_reasons",
+    "json_types": {
+      "bool": 6297
+    },
+    "non_null": 6297,
+    "null": 0
+  },
+  {
+    "field": "review_reasons",
+    "description": "See BUILDINGS_ENRICHED.md",
+    "json_types": {
+      "str": 4337,
+      "NoneType": 1960
+    },
+    "non_null": 4337,
+    "null": 1960
+  }
+]

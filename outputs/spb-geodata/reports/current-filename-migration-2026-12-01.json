@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "reason": "user requested explicit version and clean marker in current filenames",
+  "data_content_unchanged": true,
+  "all_current_files_match_saved_versions": true,
+  "pending_locked_old_names": [],
+  "mapping": [
+    {
+      "old_name": "analysis-boundary__spb-center.geojson",
+      "new_name": "analysis-boundary__spb-center__v1.0.0__clean.geojson",
+      "version": "1.0.0",
+      "sha256": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228",
+      "saved_version": "layers/analysis-boundary__spb-center__v1.0.0.geojson"
+    },
+    {
+      "old_name": "buildings__spb-center.geojson",
+      "new_name": "buildings__spb-center__v1.0.0__clean.geojson",
+      "version": "1.0.0",
+      "sha256": "01ac5203c2a919881f0bd36387ef8f60ccb67af558249351c53bb17a29062f90",
+      "saved_version": "layers/buildings__spb-center__v1.0.0.geojson"
+    },
+    {
+      "old_name": "buildings-enriched__spb-center.geojson",
+      "new_name": "buildings-enriched__spb-center__v3.1.0__clean.geojson",
+      "version": "3.1.0",
+      "sha256": "fd0910e72a2df734522057a9a9edac2e43d96e1236fecda38c5c304975e20c3a",
+      "saved_version": "layers/buildings-enriched__spb-center__v3.1.0.geojson"
+    },
+    {
+      "old_name": "municipal-population__spb-center.geojson",
+      "new_name": "municipal-population__spb-center__v1.0.0__clean.geojson",
+      "version": "1.0.0",
+      "sha256": "bfc3fa7e352ad64be88c174e8859ca54013f32b70d1c44c3574b3173bf82a5bf",
+      "saved_version": "layers/municipal-population__spb-center__v1.0.0.geojson"
+    },
+    {
+      "old_name": "station-buffers__spb-center.geojson",
+      "new_name": "station-buffers__spb-center__v1.0.0__clean.geojson",
+      "version": "1.0.0",
+      "sha256": "70aae5ccaa9d2371c2f82470965165e1a84410349710246e442cedf28e43b4a9",
+      "saved_version": "layers/station-buffers__spb-center__v1.0.0.geojson"
+    },
+    {
+      "old_name": "station-markers__spb-center.geojson",
+      "new_name": "station-markers__spb-center__v1.0.0__clean.geojson",
+      "version": "1.0.0",
+      "sha256": "27566a126fe6ca1adc7b9c7ac82145f4683a8122c2f2e274ded0f8a2de41b6db",
+      "saved_version": "layers/station-markers__spb-center__v1.0.0.geojson"
+    }
+  ],
+  "last_cleanup_date": "2026-12-02",
+  "removed_old_names_on_last_cleanup": [
+    "analysis-boundary__spb-center.geojson",
+    "station-buffers__spb-center.geojson",
+    "station-markers__spb-center.geojson"
+  ],
+  "excluded_from_current_by_user": [
+    {
+      "name": "buildings__spb-center__v1.0.0__clean.geojson",
+      "date": "2026-12-02",
+      "reason": "superseded by buildings-enriched",
+      "preserved_version": "layers/buildings__spb-center__v1.0.0.geojson"
+    }
+  ]
+}

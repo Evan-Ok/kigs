@@ -1,0 +1,121 @@
+{
+  "features": 6297,
+  "bbox": [
+    30.2648999,
+    59.9143081,
+    30.3973253,
+    59.9475907
+  ],
+  "position_count": 101114,
+  "ring_count": 7400,
+  "open_rings": 0,
+  "adjacent_duplicates": 22,
+  "invalid_coordinate_features": [],
+  "exact_geometry_duplicate_excess": 0,
+  "features_with_positions_outside_boundary": 4,
+  "outside_details": [
+    {
+      "feature_index_zero_based": 4268,
+      "outside_positions": 5,
+      "source_id": "way/1177904550"
+    },
+    {
+      "feature_index_zero_based": 4853,
+      "outside_positions": 13,
+      "source_id": "way/209086599"
+    },
+    {
+      "feature_index_zero_based": 4925,
+      "outside_positions": 3,
+      "source_id": "way/835763753"
+    },
+    {
+      "feature_index_zero_based": 4942,
+      "outside_positions": 18,
+      "source_id": "way/1157131302"
+    }
+  ],
+  "clip_check_method": "Vertex inclusion against current boundary with numerical tolerance. Not full polygon containment/overlay; vertices on boundary count inside. No geometry modification.",
+  "building": {
+    "university": 19,
+    "public": 9,
+    "apartments": 339,
+    "office": 75,
+    "commercial": 56,
+    "yes": 1099,
+    "government": 10,
+    "residential": 21,
+    "hotel": 18,
+    "retail": 19,
+    "cathedral": 4,
+    "school": 15,
+    "service": 122,
+    "industrial": 2,
+    "dormitory": 5,
+    "kindergarten": 3,
+    "kiosk": 7,
+    "garage": 27,
+    "None": 4366,
+    "hospital": 2,
+    "construction": 1,
+    "transportation": 2,
+    "civic": 1,
+    "chapel": 1,
+    "house": 2,
+    "church": 4,
+    "garages": 9,
+    "shed": 1,
+    "roof": 29,
+    "guardhouse": 5,
+    "castle": 1,
+    "museum": 3,
+    "bridge": 6,
+    "sports_centre": 2,
+    "gazebo": 1,
+    "pavilion": 1,
+    "college": 1,
+    "mansion": 3,
+    "warehouse": 5,
+    "toilets": 1
+  },
+  "building:levels": {
+    "3": 663,
+    "4": 1407,
+    "5": 1033,
+    "6": 245,
+    "2": 445,
+    "8": 29,
+    "1": 1922,
+    "7": 73,
+    "None": 446,
+    "9": 14,
+    "0": 1,
+    "10": 10,
+    "11": 7,
+    "12": 2
+  },
+  "is_living": {
+    "False": 3533,
+    "True": 2764
+  },
+  "abandoned": {
+    "None": 6287,
+    "yes": 10
+  },
+  "id_stats": {
+    "id": {
+      "non_null": 2484,
+      "unique_non_null": 2454,
+      "repeated_values": 15,
+      "duplicate_excess": 30
+    },
+    "@id": {
+      "non_null": 391,
+      "unique_non_null": 391,
+      "repeated_values": 0,
+      "duplicate_excess": 0
+    }
+  },
+  "both_source_ids": 391,
+  "different_source_ids_when_both": 0
+}

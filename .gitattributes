@@ -1,0 +1,5 @@
+# Preserve original bytes and SHA-256 on every device.
+* -text
+# Geometry and binary data require an explicit resolution of parallel edits.
+*.geojson -merge
+*.gpkg -merge

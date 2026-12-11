@@ -1,0 +1,338 @@
+[
+  {
+    "date": "2026-12-01",
+    "building_id": "bldg-006051",
+    "source": "explicit user correction",
+    "before": {
+      "construction_year_estimate": 1883.0,
+      "construction_period": "1876-1900"
+    },
+    "after": {
+      "construction_year_estimate": 1933,
+      "construction_period": "1926-1950"
+    },
+    "version": "3.0.2"
+  },
+  {
+    "date": "2026-12-01",
+    "building_id": "bldg-003882",
+    "source": "classification review prompted by user; original is_living=false and official museum use verified",
+    "source_url": "https://rusmuseum.ru/museums/mikhailovsky-castle/",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "version": "3.0.3",
+    "reason": "Mikhailovsky Castle is a museum. Ages isApartmentBuilding=1 is not reliable for this feature; preserve original non-residential class."
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-000763",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Большая Хоральная синагога, основной контур; религиозное назначение, исходный нежилой признак согласован с источником общины.",
+    "source_urls": "https://jeps.ru/jepscontacts/34"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001045",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Храм святого Исидора, адрес и действующее религиозное назначение подтверждены приходом.",
+    "source_urls": "https://isidore.ru/"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001253",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Контур в комплексе Большой Хоральной синагоги; восстановлен исходный нежилой признак, положительный флаг Ages не подтверждает наличие жилья.",
+    "source_urls": "https://jeps.ru/jepscontacts/34"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001645",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "ТРК ПИК: исходный тип retail, самостоятельный торговый контур; текущее торговое использование подтверждено карточкой комплекса. Официальный сайт недоступен для чтения.",
+    "source_urls": "https://spb.cian.ru/torgovyy-centr-pik-sankt-peterburg-11782/"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001816",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001817",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001820",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-001916",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Школа №321: официальный раздел описывает здание целиком (7541,5 м², оперативное управление), а не только адрес одного арендатора.",
+    "source_urls": "https://school321.acentr.gov.spb.ru/docs/o_inf/mto/mto.htm"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-003891",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Гранд Отель Европа: крупный гостиничный контур, исходный нежилой признак; официальный договор гостиницы подтверждает назначение и адрес.",
+    "source_urls": "https://grandhoteleurope.com/upload/iblock/e00/10q1va5xqfuojtntuwmprsvep957zthz.pdf"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-003956",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Основной контур базилики Святой Екатерины, исходный тип church; религиозное назначение подтверждено приходом. Соседние жилые корпуса по тому же адресу не приравнены к храму.",
+    "source_urls": "https://bazilika-catherine.ru/"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-003981",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Дом Радио: исходный apartments противоречит назначению культурного центра, подтверждённому государственным порталом культуры и проектом реконструкции здания.",
+    "source_urls": "https://www.culture.ru/institutes/48704/dom-radio ; https://tlp-ab.ru/main/61/?modal=1"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004295",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages. Отдельный навес 52 м² на территории МКД; сведения о жилом доме по тому же адресу не доказывают жильё под этим контуром.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004687",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Основной контур особняка Зубова, используемого Российским институтом истории искусств; исходный нежилой признак восстановлен.",
+    "source_urls": "https://artcenter.ru/ ; https://bibliography.artcenter.ru/contacts/"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004774",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Контур бывшей англиканской церкви/концертного зала, Галерная 57Б; текущая культурная функция подтверждена организатором мероприятий. Соседний контур 57В не классифицирован автоматически.",
+    "source_urls": "https://www.palacefest.ru/event/ljubov-i-muzyka-2/"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004846",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Второй контур комплекса особняка Зубова/РИИИ; источник и адрес согласуются с учреждением, оснований для повышения в жилые нет.",
+    "source_urls": "https://artcenter.ru/ ; https://bibliography.artcenter.ru/contacts/"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004951",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004952",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004953",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004954",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004958",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-004959",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Исходный OSM building=roof означает навес/открытую кровлю, а не жилой корпус. Жилой признак и помещения ошибочно перенесены с окружающего здания Ages.",
+    "source_urls": "https://wiki.openstreetmap.org/wiki/Tag:building%3Droof"
+  },
+  {
+    "date": "2026-12-01",
+    "version": "3.0.4",
+    "building_id": "bldg-005531",
+    "source": "quick obvious nonresidential review authorized by user",
+    "before": {
+      "is_living": true
+    },
+    "after": {
+      "is_living": false
+    },
+    "reason": "Начальная школа гимназии №166, 8-я Советская, 3А; действующее образовательное использование подтверждено сайтом гимназии, общежитие/интернат отсутствует.",
+    "source_urls": "https://www.xn--166-8cdozfc7ak5r.xn--p1ai/index.php/svedenya-ob-oo/osnovnye-svedeniya ; https://xn--166-8cdozfc7ak5r.xn--p1ai/index.php/cakeisalie"
+  }
+]
