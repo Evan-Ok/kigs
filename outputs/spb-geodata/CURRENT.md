@@ -1,9 +1,11 @@
 # Актуальный рабочий набор
 
-Обновлено 2026-12-11. В `current/` — по одной актуальной версии каждого из четырнадцати слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+Обновлено 2026-12-11. В `current/` — по одной актуальной версии каждого из шестнадцати слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
+| poi-nextgis | [poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson](current/poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson) | [1.0.0](layers/poi-nextgis__spb-center-plus-1km__v1.0.0.geojson) | Точки внутри территории + 1 км; атрибуты источника сохранены; POI_NEXTGIS.md |
+| analysis-buffer-1km | [analysis-buffer-1km__spb-center__v1.0.0__clean.geojson](current/analysis-buffer-1km__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/analysis-buffer-1km__spb-center__v1.0.0.geojson) | Положительный метрический буфер 1000 м; не пешая доступность; POI_NEXTGIS.md |
 | basemap-buildings | [basemap-buildings__spb__v1.0.0__clean.geojson](current/подложки/basemap-buildings__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-buildings__spb__v1.0.0.geojson) | Подложка; 46630 объектов; только BUILDING; рядом QML, BASEMAP.md |
 | basemap-green-zones | [basemap-green-zones__spb__v1.0.0__clean.geojson](current/подложки/basemap-green-zones__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-green-zones__spb__v1.0.0.geojson) | Подложка; 4831 объектов; без атрибутов; рядом QML, BASEMAP.md |
 | basemap-highway | [basemap-highway__spb__v1.0.0__clean.geojson](current/подложки/basemap-highway__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-highway__spb__v1.0.0.geojson) | Подложка; 13062 объектов; без атрибутов; рядом QML, BASEMAP.md |
@@ -25,6 +27,8 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
+| poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson | 24981 | `467b67af39e964420bad41cf3800ff3a246067fe14dc5b1ae03d368f39368bbc` |
+| analysis-buffer-1km__spb-center__v1.0.0__clean.geojson | 1 | `74764b167a75614c5df3cd4768f5e8ec8ed10abcf5bd8c47931ae095dc8d3452` |
 | basemap-buildings__spb__v1.0.0__clean.geojson | 46630 | `6532dc7a865e571206de236fc17890778786ccf6127e89839c170439d175e028` |
 | basemap-green-zones__spb__v1.0.0__clean.geojson | 4831 | `d37df6250363feaae9c7cb65669ed1357a074a1aefd98d93802988ca80dd9afa` |
 | basemap-highway__spb__v1.0.0__clean.geojson | 13062 | `e2d924dc0effffae7a729b98336b504bda66f68ff2b066d3a7bd6a91d1fff16c` |

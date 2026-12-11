@@ -1,0 +1,149 @@
+{
+  "ingest": "0014",
+  "source": "poi-point.gpkg",
+  "source_sha256": "7b3f73080e87d953ff3931383e47c63e73fcf8383aab17a885a44fa70aa8670c",
+  "source_count": 141188,
+  "selected_count": 24981,
+  "inside_original_boundary": 15808,
+  "in_outer_1km_band": 9173,
+  "excluded_count": 116207,
+  "null_or_empty_geometry_count": 0,
+  "max_selected_distance_m": 999.843502646741,
+  "boundary_sha256": "e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228",
+  "boundary_valid_in_metric_crs": true,
+  "temporary_make_valid": false,
+  "buffer_m": 1000,
+  "metric_crs": "EPSG:32636",
+  "output_crs": "CRS84",
+  "buffer_quad_segs": 256,
+  "buffer_arc_max_sagitta_m": 0.00470619042380882,
+  "predicate": "buffer.covers(point), boundary included",
+  "source_fields": [
+    "NAME",
+    "NAME_EN",
+    "NAME_RU",
+    "MAN_MADE",
+    "LEISURE",
+    "AMENITY",
+    "OFFICE",
+    "SHOP",
+    "TOURISM",
+    "SPORT",
+    "OSM_TYPE",
+    "OSM_ID"
+  ],
+  "selected_field_profile": {
+    "NAME": {
+      "null_count": 10703,
+      "types": {
+        "NoneType": 10703,
+        "str": 14278
+      }
+    },
+    "NAME_EN": {
+      "null_count": 23551,
+      "types": {
+        "NoneType": 23551,
+        "str": 1430
+      }
+    },
+    "NAME_RU": {
+      "null_count": 23581,
+      "types": {
+        "NoneType": 23581,
+        "str": 1400
+      }
+    },
+    "MAN_MADE": {
+      "null_count": 23716,
+      "types": {
+        "NoneType": 23716,
+        "str": 1265
+      }
+    },
+    "LEISURE": {
+      "null_count": 24595,
+      "types": {
+        "NoneType": 24595,
+        "str": 386
+      }
+    },
+    "AMENITY": {
+      "null_count": 11499,
+      "types": {
+        "str": 13482,
+        "NoneType": 11499
+      }
+    },
+    "OFFICE": {
+      "null_count": 22962,
+      "types": {
+        "NoneType": 22962,
+        "str": 2019
+      }
+    },
+    "SHOP": {
+      "null_count": 18579,
+      "types": {
+        "NoneType": 18579,
+        "str": 6402
+      }
+    },
+    "TOURISM": {
+      "null_count": 23369,
+      "types": {
+        "NoneType": 23369,
+        "str": 1612
+      }
+    },
+    "SPORT": {
+      "null_count": 24898,
+      "types": {
+        "NoneType": 24898,
+        "str": 83
+      }
+    },
+    "OSM_TYPE": {
+      "null_count": 0,
+      "types": {
+        "str": 24981
+      }
+    },
+    "OSM_ID": {
+      "null_count": 0,
+      "types": {
+        "int": 24981
+      }
+    }
+  },
+  "removed_fields": [],
+  "added_fields": [
+    "poi_id"
+  ],
+  "source_fid_map": "poi-nextgis-source-map-v1.0.0.csv",
+  "outputs": [
+    {
+      "current": "poi-nextgis__spb-center-plus-1km__v1.0.0__clean.geojson",
+      "layer": "poi-nextgis__spb-center-plus-1km__v1.0.0.geojson",
+      "count": 24981,
+      "sha256": "467b67af39e964420bad41cf3800ff3a246067fe14dc5b1ae03d368f39368bbc"
+    },
+    {
+      "current": "analysis-buffer-1km__spb-center__v1.0.0__clean.geojson",
+      "layer": "analysis-buffer-1km__spb-center__v1.0.0.geojson",
+      "count": 1,
+      "sha256": "74764b167a75614c5df3cd4768f5e8ec8ed10abcf5bd8c47931ae095dc8d3452"
+    }
+  ],
+  "checks": {
+    "all_selected_source_coordinates_and_attributes_preserved": true,
+    "unique_poi_id": true,
+    "max_distance_within_1000m": true,
+    "json_reread_and_hash_equality": true
+  },
+  "limitations": [
+    "Source date and completeness not independently verified",
+    "Euclidean projected buffer, not walking distance",
+    "Arc approximation below 0.005 m; projection scale distortion not independently quantified"
+  ]
+}
