@@ -241,3 +241,5 @@
 ## 2026-12-11 — часы работы, ingest-0015
 
 Принят opening_hours.geojson: 13873 точек; отдельный слой 1.0.0 в current/layers. Семь рабочих полей, исходные координаты и значения сохранены. Связь с POI и зданиями не выполнялась. Метод будущей оценки окружения и ограничения: OPENING_HOURS.md.
+
+2026-12-11: opening-hours 1.1.0 — добавлены open_weekend, open_late_evening, open_night, open_24h_any_day и hours_parse_status. Простые расписания разобраны; сложные/пустые дают null. 1.0.0 сохранена в layers. Подробности OPENING_HOURS.md и reports/opening-hours-v1.1.0.json.

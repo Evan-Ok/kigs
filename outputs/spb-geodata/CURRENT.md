@@ -4,7 +4,7 @@
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
-| opening-hours | [opening-hours__spb__v1.0.0__clean.geojson](current/opening-hours__spb__v1.0.0__clean.geojson) | [1.0.0](layers/opening-hours__spb__v1.0.0.geojson) | Отдельный слой часов работы; без привязки к POI/домам; OPENING_HOURS.md |
+| opening-hours | [opening-hours__spb__v1.1.0__clean.geojson](current/opening-hours__spb__v1.1.0__clean.geojson) | [1.1.0](layers/opening-hours__spb__v1.1.0.geojson) | Четыре булевых признака режима работы; без привязки к POI/домам; OPENING_HOURS.md |
 | poi-nextgis | [poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson](current/poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson) | [1.1.0](layers/poi-nextgis__spb-center-plus-1km__v1.1.0.geojson) | 15830 тематических POI для анализа конфликтности; группы и основания отбора; территория + 1 км; POI_NEXTGIS.md |
 | analysis-buffer-1km | [analysis-buffer-1km__spb-center__v1.0.0__clean.geojson](current/analysis-buffer-1km__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/analysis-buffer-1km__spb-center__v1.0.0.geojson) | Положительный метрический буфер 1000 м; не пешая доступность; POI_NEXTGIS.md |
 | basemap-buildings | [basemap-buildings__spb__v1.0.0__clean.geojson](current/подложки/basemap-buildings__spb__v1.0.0__clean.geojson) | [1.0.0](layers/basemap-buildings__spb__v1.0.0.geojson) | Подложка; 46630 объектов; только BUILDING; рядом QML, BASEMAP.md |
@@ -28,7 +28,7 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
-| opening-hours__spb__v1.0.0__clean.geojson | 13873 | `0c9811dd8a7009d46b2e39706556fd5debca6141f352bb406d6cc5859bb2f122` |
+| opening-hours__spb__v1.1.0__clean.geojson | 13873 | `3f080a9ae4ef33a55e94f519a3b87fc4bce0bf4fe1b705a6c091cce388cc8730` |
 | poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson | 15830 | `aabf6c6e1ed72152f674957f5fc23805c058653ed0638cbb034d1c3b2c6ebcea` |
 | analysis-buffer-1km__spb-center__v1.0.0__clean.geojson | 1 | `74764b167a75614c5df3cd4768f5e8ec8ed10abcf5bd8c47931ae095dc8d3452` |
 | basemap-buildings__spb__v1.0.0__clean.geojson | 46630 | `6532dc7a865e571206de236fc17890778786ccf6127e89839c170439d175e028` |
@@ -56,3 +56,4 @@
 
 Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Остальные аналитические слои остаются непосредственно в current/.
 
+Временное исключение 2026-12-11: старый current/opening-hours__spb__v1.0.0__clean.geojson удерживается приложением (WinError 32). Актуальна 1.1.0; после освобождения удалить только старую рабочую копию, сверив хеш с layers/1.0.0.
