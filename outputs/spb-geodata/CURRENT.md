@@ -1,9 +1,10 @@
 # Актуальный рабочий набор
 
-Обновлено 2026-12-06. В `current/` — по одной актуальной версии каждого из восьми слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+Обновлено 2026-12-11. В `current/` — по одной актуальной версии каждого из девяти слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
+| streets-without-embankments-spb-center | [streets-without-embankments__spb-center__v1.0.0__clean.geojson](current/streets-without-embankments__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/streets-without-embankments__spb-center__v1.0.0.geojson) | 1654 сегмента; 17 без геометрии, дубль линии, короткие части; ширины оценочные, STR-001. STREETS.md |
 | courtyard-areas-spb-center | [courtyard-areas__spb-center__v2.1.0__clean.geojson](current/courtyard-areas__spb-center__v2.1.0__clean.geojson) | [2.1.0](layers/courtyard-areas__spb-center__v2.1.0.geojson) | 2 560 дворов; правки пользователя сохранены, добавлен is_historical по жилым зданиям до 1925 (строго). См. COURTYARD_AREAS.md |
 | building-blocks-spb-center | [building-blocks__spb-center__v1.0.0__clean.geojson](current/building-blocks__spb-center__v1.0.0__clean.geojson) | [1.0.0](layers/building-blocks__spb-center__v1.0.0.geojson) | 302 квартала по линии застройки, block_id; CRS84; 4 невалидных контура, см. BUILDING_BLOCKS.md |
 | pzz-zones-spb-center | [pzz-zones__spb-center__v1.0.1__clean.geojson](current/pzz-zones__spb-center__v1.0.1__clean.geojson) | [1.0.1](layers/pzz-zones__spb-center__v1.0.1.geojson) | Сохранена изменённая рабочая копия; 744 зоны, zone_id и zone, CRS84; 38 невалидных геометрий, покрытие 78,75%, наложения; см. PZZ.md |
@@ -19,6 +20,7 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
+| streets-without-embankments__spb-center__v1.0.0__clean.geojson | 1654 | `cbf3c5abfb92b4dc22a7707c36a0d3c9a6773c0eac183aacbcc5629262e35628` |
 | analysis-boundary__spb-center__v1.0.0__clean.geojson | 1 | `e3c90fdf0607288fdc3cc08a13ccbf81be58eb5b3c1e66cda6a7d4ef85264228` |
 | building-blocks__spb-center__v1.0.0__clean.geojson | 302 | `deaaff9d4eccd8d5082b65f8fd042ef865ed008835581efea161e45f425f3294` |
 | buildings-enriched__spb-center__v3.2.0__clean.geojson | 6297 | `336691e2017e323300cdfd7ca887a0217d665fcb935b285640ab509c4bd1c32d` |
