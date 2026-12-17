@@ -1,5 +1,9 @@
 # История данных
 
+## 2026-12-17 — ручные правки ingest-0017 и residential-continuous 1.2.1
+
+[Снимок пользователя из current](originals/ingest-0017/residential-continuous__spb-center__v1.2.0__clean.geojson) сохранён без изменений, SHA-256 `8ec3586fb30e65e19b625397a2aafb186972da7366454a8d65a6893d9aa40e0f`. Девять изменённых геометрий и пять удалений относительно 1.2.0. В [рабочей копии](current/residential-continuous__spb-center__v1.2.1__clean.geojson) 222 объекта, 100,267 км. Сохранены координаты, идентификаторы и схема. По геометрии уточнено семь длин geom_len_m. Проверено совпадение с [версией 1.2.1](layers/residential-continuous__spb-center__v1.2.1.geojson), SHA-256 `afca43a738ad7d0d2c3f3a9375ea33bfc1bfd18d06f3c87ae29e315202474936`. [Методика](RESIDENTIAL_STREETS.md).
+
 ## 2026-12-17 — ручные правки ingest-0016 и residential-continuous 1.2.0
 
 Сохранён [точный снимок рабочей версии с правками пользователя](originals/ingest-0016/residential-continuous__spb-center__v1.1.0__clean.geojson), SHA-256 `f316e94c629720f0620c6a3aaa7f1623eb918391e3c545ff86ae11571904c4a3`. Вход через current, 279 записей, прежняя схема из восьми полей. 28 изменений геометрии свыше 1 см и одна пустая геометрия cont-0027. Все 278 непустых линий учтены. Пустая запись осталась в архиве. Слой frontage без изменений.
