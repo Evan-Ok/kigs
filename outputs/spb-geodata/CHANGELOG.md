@@ -1,5 +1,11 @@
 # История данных
 
+## 2026-12-17 — ручные правки ingest-0016 и residential-continuous 1.2.0
+
+Сохранён [точный снимок рабочей версии с правками пользователя](originals/ingest-0016/residential-continuous__spb-center__v1.1.0__clean.geojson), SHA-256 `f316e94c629720f0620c6a3aaa7f1623eb918391e3c545ff86ae11571904c4a3`. Вход через current, 279 записей, прежняя схема из восьми полей. 28 изменений геометрии свыше 1 см и одна пустая геометрия cont-0027. Все 278 непустых линий учтены. Пустая запись осталась в архиве. Слой frontage без изменений.
+
+Восстановлены 38 связей вдоль улиц и набережных и 67 отрезков на примыканиях по всей территории. [Рабочий слой](current/residential-continuous__spb-center__v1.2.0__clean.geojson) и [версия 1.2.0](layers/residential-continuous__spb-center__v1.2.0.geojson) идентичны, SHA-256 `6a36d43a5e73829aee4b8877a4a4cca97f56196ae422e255496286ae3bbd0019`. 227 объектов, 100,512 км. [Методика и ограничения](RESIDENTIAL_STREETS.md). Версия 1.1.0 сохранена в layers.
+
 ## 2026-12-17 — residential-continuous 1.1.0
 
 Восстановлены 28 связей (+3,043 км). Улицы и набережные объединены в 279 объектов, 90,392 км. Сохранены [версия 1.0.0](layers/residential-continuous__spb-center__v1.0.0.geojson) и неизменный frontage. [Методика и отчёты](RESIDENTIAL_STREETS.md). SHA-256 current и layers совпадают, `e5d3f3940be74f11f80034b89d704dc3252195c96d34f227ddfedc8d4bb33c43`.

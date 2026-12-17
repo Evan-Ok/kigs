@@ -9,7 +9,7 @@
 | ID слоя | Назначение | Актуальная версия | Проверенная копия | Статус |
 |---|---|---|---|---|
 | residential-frontage-spb-center | Улицы у жилых домов | 1.0.0 | [GeoJSON](current/residential-frontage__spb-center__v1.0.0__clean.geojson) | 443 объектов. Отбор по is_living, 40 м, допускаются короткие разрывы. [Методика](RESIDENTIAL_STREETS.md) |
-| residential-continuous-spb-center | Непрерывные оси жилых улиц | 1.1.0 | [GeoJSON](current/residential-continuous__spb-center__v1.1.0__clean.geojson) | 279 объектов. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) |
+| residential-continuous-spb-center | Непрерывные оси жилых улиц | 1.2.0 | [GeoJSON](current/residential-continuous__spb-center__v1.2.0__clean.geojson) | 227 объектов. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) |
 | municipal-population-spb-center | Административные единицы и население на 2025-01-01 | 1.0.0 | [GeoJSON](current/municipal-population__spb-center__v1.0.0__clean.geojson) | 13 МО, проверено по Петростату; исправлена Коломна. Метод домовых оценок — POPULATION_METHOD.md |
 | buildings-enriched-spb-center | Объединённые атрибуты OSM и Ages на исходных контурах OSM | 3.1.0 | [GeoJSON](current/buildings-enriched__spb-center__v3.1.0__clean.geojson) | 16 полей, добавлен population_estimate для 3 044 жилых объектов. Оценка по площади × этажности, частичные МО учтены с площадной поправкой; см. POPULATION_METHOD.md. Геометрии и прежние атрибуты не изменены |
 | buildings-spb-center | Прежний базовый слой зданий, заменён buildings-enriched | 1.0.0, архив | [Сохранённая версия](layers/buildings__spb-center__v1.0.0.geojson) | Исключён из current 2026-12-02 по указанию пользователя; исходник и версия сохранены |
@@ -354,3 +354,9 @@ JSON читается. Найдены две соседние повторяющ
 Принят opening_hours.geojson: 13873 точек; отдельный слой 1.0.0 в current/layers. Семь рабочих полей, исходные координаты и значения сохранены. Связь с POI и зданиями не выполнялась. Метод будущей оценки окружения и ограничения: OPENING_HOURS.md.
 
 2026-12-11: opening-hours 1.1.0 — добавлены open_weekend, open_late_evening, open_night, open_24h_any_day и hours_parse_status. Простые расписания разобраны; сложные/пустые дают null. 1.0.0 сохранена в layers. Подробности OPENING_HOURS.md и reports/opening-hours-v1.1.0.json.
+
+## 2026-12-17 — ручные правки ingest-0016 и residential-continuous 1.2.0
+
+Сохранён [точный снимок рабочей версии с правками пользователя](originals/ingest-0016/residential-continuous__spb-center__v1.1.0__clean.geojson), SHA-256 `f316e94c629720f0620c6a3aaa7f1623eb918391e3c545ff86ae11571904c4a3`. Вход через current, 279 записей, прежняя схема из восьми полей. 28 изменений геометрии свыше 1 см и одна пустая геометрия cont-0027. Все 278 непустых линий учтены. Пустая запись осталась в архиве. Слой frontage без изменений.
+
+Восстановлены 38 связей вдоль улиц и набережных и 67 отрезков на примыканиях по всей территории. [Рабочий слой](current/residential-continuous__spb-center__v1.2.0__clean.geojson) и [версия 1.2.0](layers/residential-continuous__spb-center__v1.2.0.geojson) идентичны, SHA-256 `6a36d43a5e73829aee4b8877a4a4cca97f56196ae422e255496286ae3bbd0019`. 227 объектов, 100,512 км. [Методика и ограничения](RESIDENTIAL_STREETS.md). Версия 1.1.0 сохранена в layers.
