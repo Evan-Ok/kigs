@@ -1,5 +1,11 @@
 # История данных
 
+## 2026-12-19 — морфология жилых исторических дворов 1.0.0
+
+[GeoJSON](current/анализ%20дворов/courtyard-morphology__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-morphology__spb-center__v1.0.0__clean.qml) · [Методика и стиль](current/анализ%20дворов/README.md)
+
+В папке «анализ дворов» опубликована проба 04. Сохранены ID и геометрии 1 930 дворов с обоими признаками в courtyard-areas 2.1.0. Проходимость даёт до 60 баллов, пропорции до 40. Режим входа учтён только на сквозном маршруте. Шкала цветов совпадает со слоем улиц. Данные и стиль сохранены в layers.
+
 ## 2026-12-19 — уточнение ширины пяти уличных профилей
 
 [Continuous 1.4.4](current/residential-continuous__spb-center__v1.4.4__clean.geojson) · [Sections 1.5.1](current/residential-sections__spb-center__v1.5.1__clean.geojson) · [17 исправленных секций](reports/residential-width-update-v1.5.1.csv) · [Связи с фасадами](reports/residential-hw-links-v1.5.1.csv)
