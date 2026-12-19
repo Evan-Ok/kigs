@@ -8,6 +8,7 @@
 
 | ID слоя | Назначение | Актуальная версия | Проверенная копия | Статус |
 |---|---|---|---|---|
+| street-morphology-spb-center | Морфология жилых улиц и набережных. Полосы в масштабе, цвет по М | 1.0.0 | [GeoJSON](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.qml) | 233 полигона для 2 007 секций. У 5 групп ширина дополнена только для карты. [Методика и стиль](current/анализ%20улиц/README.md) |
 | residential-sections-spb-center | Расчётные участки жилых улиц | 1.5.0 | [GeoJSON](current/residential-sections__spb-center__v1.5.0__clean.geojson) | 2 007 участков, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) · [H/W](RESIDENTIAL_HW.md) у 1 984 секций · [Население и фронт](RESIDENTIAL_POPULATION.md) |
 | residential-frontage-spb-center | Улицы у жилых домов (архив) | 1.0.0 | [GeoJSON](layers/residential-frontage__spb-center__v1.0.0.geojson) | 443 объектов. Отбор по is_living, 40 м, допускаются короткие разрывы. [Методика](RESIDENTIAL_STREETS.md) |
 | residential-continuous-spb-center | Непрерывные оси жилых улиц | 1.4.3 | [GeoJSON](current/residential-continuous__spb-center__v1.4.3__clean.geojson) | 221 объект. choice и choice_800 заполнены у 220 из 221 осей. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) |

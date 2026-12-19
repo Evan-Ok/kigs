@@ -1,9 +1,10 @@
 # Актуальный рабочий набор
 
-Обновлено 2026-12-19. В `current/` — по одной актуальной версии каждого из девятнадцати слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+Обновлено 2026-12-19. В `current/` — по одной актуальной версии каждого из двадцати слоёв. Версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
+| street-morphology | [GeoJSON](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.qml) | [1.0.0](layers/street-morphology__spb-center__v1.0.0.geojson) · [QML](layers/street-morphology__spb-center__v1.0.0.qml) | 233 группы ширины, 166 названий. Цвет по среднему М улицы. 55 оценок ширины требуют проверки. [Описание](current/анализ%20улиц/README.md) |
 | residential-sections | [residential-sections__spb-center__v1.5.0__clean.geojson](current/residential-sections__spb-center__v1.5.0__clean.geojson) | [1.5.0](layers/residential-sections__spb-center__v1.5.0.geojson) | 2 007 участков, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) · [H/W](RESIDENTIAL_HW.md) у 1 984 секций · [Население и фронт](RESIDENTIAL_POPULATION.md) |
 | residential-continuous | [residential-continuous__spb-center__v1.4.3__clean.geojson](current/residential-continuous__spb-center__v1.4.3__clean.geojson) | [1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) | choice и choice_800 заполнены у 220 из 221 осей. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) |
 | opening-hours | [opening-hours__spb__v1.1.0__clean.geojson](current/opening-hours__spb__v1.1.0__clean.geojson) | [1.1.0](layers/opening-hours__spb__v1.1.0.geojson) | Четыре булевых признака режима работы; без привязки к POI/домам; OPENING_HOURS.md |
@@ -30,6 +31,8 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
+| анализ улиц/street-morphology__spb-center__v1.0.0__clean.geojson | 233 | `3e4d492405828649c2836ccdff877e7aad776ca5fff704b7b20d01ba17cbeb47` |
+| анализ улиц/street-morphology__spb-center__v1.0.0__clean.qml | Стиль | `9b4e4773a7b43128e489dac19f4b096e595e0336dc2d752190869a853087ab34` |
 | residential-sections__spb-center__v1.5.0__clean.geojson | 2007 | `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c` |
 | residential-continuous__spb-center__v1.4.3__clean.geojson | 221 | `715a95718f2d1cd1f7e8019344989d9589d1344796c67e3672de087d25ed666f` |
 | opening-hours__spb__v1.1.0__clean.geojson | 13873 | `3f080a9ae4ef33a55e94f519a3b87fc4bce0bf4fe1b705a6c091cce388cc8730` |
@@ -58,6 +61,6 @@
 
 Сотрудники и организации добавлены в buildings-enriched 3.2.0; исходный файл ingest-0011, метод и ограничения BUILDING_EMPLOYMENT.md.
 
-Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Остальные аналитические слои остаются непосредственно в current/.
+Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Морфология улиц с одноимённым стилем QGIS и описанием находится в [анализ улиц](current/анализ%20улиц/README.md). Остальные слои находятся непосредственно в current/.
 
 [Пробная оценка конфликтности](CONFLICT_TRIAL.md) опубликована в `reports/` и не дублирует рабочий слой. В `current` остаётся Sections 1.5.0. Промежуточные расчёты [1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) и [1.4.0](layers/residential-sections__spb-center__v1.4.0.geojson) доступны в архиве версий. [Передача проекта](../../PROJECT_HANDOFF.md).
