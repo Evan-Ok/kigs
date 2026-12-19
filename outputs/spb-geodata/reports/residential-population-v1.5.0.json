@@ -1,0 +1,41 @@
+{
+  "sha256": "b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c",
+  "sections": 2007,
+  "model_length_m": 100057.7783,
+  "baseline_per_100m": 143.3875882,
+  "population": {
+    "building_total": 184130.0,
+    "selected": 143470.435159,
+    "other_streets": 23218.230944,
+    "short_contact": 820.333897,
+    "no_contact": 16621.0
+  },
+  "buildings_positive_selected": 2128,
+  "buildings_positive_mixed": 223,
+  "overstatement_if_all_selected": 9961.5648,
+  "short_threshold_sensitivity_m": {
+    "0": 144176.82,
+    "4": 143583.046,
+    "6": 143470.435,
+    "8": 143283.539
+  },
+  "known_m": 143581.2792,
+  "residential_m": 103690.2216,
+  "unknown_m": 1712.7138,
+  "residential_pct": 72.2171,
+  "partial_sections": 43,
+  "partial_windows": 50,
+  "missing": {
+    "front_known_m": 0,
+    "front_unknown_m": 0,
+    "res_front_m": 0,
+    "res_front_pct": 18,
+    "res_edge_pct": 61,
+    "win_unknown_m": 0,
+    "res_win_pct": 3,
+    "pop_est": 21,
+    "pop_100m": 21,
+    "pop_win_100m": 3,
+    "pop_index": 3
+  }
+}

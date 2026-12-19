@@ -1,6 +1,6 @@
 # Оценка населения зданий, версия 3.1.0
 
-Рабочие файлы: [здания](current/buildings-enriched__spb-center__v3.1.0__clean.geojson) и [население МО](current/municipal-population__spb-center__v1.0.0__clean.geojson).
+Расчёт выполнен для [зданий 3.1.0](layers/buildings-enriched__spb-center__v3.1.0.geojson) по [населению МО](current/municipal-population__spb-center__v1.0.0__clean.geojson). В [рабочем слое 3.2.0](current/buildings-enriched__spb-center__v3.2.0__clean.geojson) эти оценки сохранены. [Распределение по уличному фронту](RESIDENTIAL_POPULATION.md) описано отдельно.
 
 ## Источник и проверка чисел
 

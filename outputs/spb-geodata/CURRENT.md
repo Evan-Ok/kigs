@@ -1,10 +1,10 @@
 # Актуальный рабочий набор
 
-Обновлено 2026-12-17. В `current/` — по одной актуальной версии каждого из девятнадцати слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+Обновлено 2026-12-19. В `current/` — по одной актуальной версии каждого из девятнадцати слоёв; версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
-| residential-sections | [residential-sections__spb-center__v1.3.3__clean.geojson](current/residential-sections__spb-center__v1.3.3__clean.geojson) | [1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) | 2 007 участков, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) |
+| residential-sections | [residential-sections__spb-center__v1.5.0__clean.geojson](current/residential-sections__spb-center__v1.5.0__clean.geojson) | [1.5.0](layers/residential-sections__spb-center__v1.5.0.geojson) | 2 007 участков, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) · [H/W](RESIDENTIAL_HW.md) у 1 984 секций · [Население и фронт](RESIDENTIAL_POPULATION.md) |
 | residential-continuous | [residential-continuous__spb-center__v1.4.3__clean.geojson](current/residential-continuous__spb-center__v1.4.3__clean.geojson) | [1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) | choice и choice_800 заполнены у 220 из 221 осей. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) |
 | opening-hours | [opening-hours__spb__v1.1.0__clean.geojson](current/opening-hours__spb__v1.1.0__clean.geojson) | [1.1.0](layers/opening-hours__spb__v1.1.0.geojson) | Четыре булевых признака режима работы; без привязки к POI/домам; OPENING_HOURS.md |
 | poi-nextgis | [poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson](current/poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson) | [1.1.0](layers/poi-nextgis__spb-center-plus-1km__v1.1.0.geojson) | 15830 тематических POI для анализа конфликтности; группы и основания отбора; территория + 1 км; POI_NEXTGIS.md |
@@ -30,7 +30,7 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
-| residential-sections__spb-center__v1.3.3__clean.geojson | 2007 | `ea27ae0e7d8877a1db85f2057997e72362078935d597b7b0f5e7c9e248a261ee` |
+| residential-sections__spb-center__v1.5.0__clean.geojson | 2007 | `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c` |
 | residential-continuous__spb-center__v1.4.3__clean.geojson | 221 | `715a95718f2d1cd1f7e8019344989d9589d1344796c67e3672de087d25ed666f` |
 | opening-hours__spb__v1.1.0__clean.geojson | 13873 | `3f080a9ae4ef33a55e94f519a3b87fc4bce0bf4fe1b705a6c091cce388cc8730` |
 | poi-nextgis__spb-center-plus-1km__v1.1.0__clean.geojson | 15830 | `aabf6c6e1ed72152f674957f5fc23805c058653ed0638cbb034d1c3b2c6ebcea` |
@@ -60,10 +60,4 @@
 
 Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Остальные аналитические слои остаются непосредственно в current/.
 
-Временное исключение 2026-12-11: старый current/opening-hours__spb__v1.0.0__clean.geojson удерживается приложением (WinError 32). Актуальна 1.1.0; после освобождения удалить только старую рабочую копию, сверив хеш с layers/1.0.0.
-
-
-
-
-
-Приложение удерживает старые копии residential-continuous__spb-center__v1.3.0__clean.geojson, residential-sections__spb-center__v1.1.0__clean.geojson, residential-sections__spb-center__v1.3.0__clean.geojson. Убрать после освобождения и сверки с layers.
+[Пробная оценка конфликтности](CONFLICT_TRIAL.md) опубликована в `reports/` и не дублирует рабочий слой. В `current` остаётся Sections 1.5.0. Промежуточные расчёты [1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) и [1.4.0](layers/residential-sections__spb-center__v1.4.0.geojson) доступны в архиве версий. [Передача проекта](../../PROJECT_HANDOFF.md).

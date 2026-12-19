@@ -5,6 +5,7 @@ __pycache__/
 venv/
 Thumbs.db
 .DS_Store
+/[Ll]ocal_project/
 
 /мой проект - не пихай в гит/
 /outputs/spb-geodata/originals/ingest-0015/opening_hours.geojson

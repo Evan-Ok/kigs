@@ -1,6 +1,6 @@
 # Обогащённые здания: как пользоваться
 
-Рабочий файл: [current/buildings-enriched__spb-center__v3.1.0__clean.geojson](current/buildings-enriched__spb-center__v3.1.0__clean.geojson). Актуальная версия **3.1.0**, дата 2026-12-01. Геометрии OSM, оба источника и предыдущие версии не изменены.
+[Рабочий слой 3.2.0](current/buildings-enriched__spb-center__v3.2.0__clean.geojson) содержит 18 полей. К [версии 3.1.0 с населением](layers/buildings-enriched__spb-center__v3.1.0.geojson) добавлены [сотрудники и учреждения](BUILDING_EMPLOYMENT.md). Геометрии OSM, оба источника и предыдущие версии не изменены.
 
 ## Новое поле населения в актуальной 3.1.0
 

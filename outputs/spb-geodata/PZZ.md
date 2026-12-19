@@ -1,6 +1,6 @@
 # Зоны ПЗЗ — версия 1.0.0
 
-Принят 2026-12-02 как поступление 0007. Рабочий файл: [pzz-zones__spb-center__v1.0.0__clean.geojson](current/pzz-zones__spb-center__v1.0.0__clean.geojson). Неизменённый исходник: [PZZ.geojson](originals/ingest-0007/PZZ.geojson).
+Поступление 0007 от 02.12.2026. [Исходник](originals/ingest-0007/PZZ.geojson) · [описываемая версия 1.0.0](layers/pzz-zones__spb-center__v1.0.0.geojson) · [рабочая версия 1.0.1](current/pzz-zones__spb-center__v1.0.1__clean.geojson).
 
 744 объекта MultiPolygon, CRS84 (долгота, широта). Геометрии, порядок объектов и значения zone сохранены точно. Обрезка по территории исследования и исправление геометрии не выполнялись.
 
