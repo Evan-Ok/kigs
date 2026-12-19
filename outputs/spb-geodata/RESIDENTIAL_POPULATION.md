@@ -1,6 +1,6 @@
 # Население уличного фронта и доля жилой застройки · Sections 1.5.0
 
-[Слой](current/residential-sections__spb-center__v1.5.0__clean.geojson) · [Сводка](reports/residential-population-v1.5.0.json) · [Баланс по каждому дому](reports/residential-population-balance-v1.5.0.csv) · [Фасады и распределение](reports/residential-front-links-v1.5.0.csv) · [Расчёт](../../work/residential_population.py)
+[Слой](layers/residential-sections__spb-center__v1.5.0.geojson) · [Сводка](reports/residential-population-v1.5.0.json) · [Баланс по каждому дому](reports/residential-population-balance-v1.5.0.csv) · [Фасады и распределение](reports/residential-front-links-v1.5.0.csv) · [Расчёт](../../work/residential_population.py)
 
 ## Что измерено
 

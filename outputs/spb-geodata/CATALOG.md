@@ -9,9 +9,9 @@
 | ID слоя | Назначение | Актуальная версия | Проверенная копия | Статус |
 |---|---|---|---|---|
 | street-morphology-spb-center | Морфология жилых улиц и набережных. Полосы в масштабе, цвет по М | 1.0.0 | [GeoJSON](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.qml) | 233 полигона для 2 007 секций. У 5 групп ширина дополнена только для карты. [Методика и стиль](current/анализ%20улиц/README.md) |
-| residential-sections-spb-center | Расчётные участки жилых улиц | 1.5.0 | [GeoJSON](current/residential-sections__spb-center__v1.5.0__clean.geojson) | 2 007 участков, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) · [H/W](RESIDENTIAL_HW.md) у 1 984 секций · [Население и фронт](RESIDENTIAL_POPULATION.md) |
+| residential-sections-spb-center | Расчётные участки жилых улиц | 1.5.1 | [GeoJSON](current/residential-sections__spb-center__v1.5.1__clean.geojson) | 2 007 участков с шириной, 441 с отметкой `review`, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) · [H/W](RESIDENTIAL_HW.md) у 2 001 секции · [Население и фронт](RESIDENTIAL_POPULATION.md) |
 | residential-frontage-spb-center | Улицы у жилых домов (архив) | 1.0.0 | [GeoJSON](layers/residential-frontage__spb-center__v1.0.0.geojson) | 443 объектов. Отбор по is_living, 40 м, допускаются короткие разрывы. [Методика](RESIDENTIAL_STREETS.md) |
-| residential-continuous-spb-center | Непрерывные оси жилых улиц | 1.4.3 | [GeoJSON](current/residential-continuous__spb-center__v1.4.3__clean.geojson) | 221 объект. choice и choice_800 заполнены у 220 из 221 осей. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) |
+| residential-continuous-spb-center | Непрерывные оси жилых улиц | 1.4.4 | [GeoJSON](current/residential-continuous__spb-center__v1.4.4__clean.geojson) | 221 ось. Ширина есть у всех осей, 55 с отметкой `review`. choice и choice_800 заполнены у 220 из 221 осей. Соединения не подтверждают жилую застройку на всей длине. [Методика](RESIDENTIAL_STREETS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) |
 | municipal-population-spb-center | Административные единицы и население на 2025-01-01 | 1.0.0 | [GeoJSON](current/municipal-population__spb-center__v1.0.0__clean.geojson) | 13 МО, проверено по Петростату; исправлена Коломна. Метод домовых оценок — POPULATION_METHOD.md |
 | buildings-enriched-spb-center | Объединённые атрибуты на исходных контурах OSM | 3.2.0 | [GeoJSON](current/buildings-enriched__spb-center__v3.2.0__clean.geojson) | 6 297 контуров, 18 полей. [Оценка населения](POPULATION_METHOD.md) у 3 044 жилых объектов, [занятость и учреждения](BUILDING_EMPLOYMENT.md) у 406 контуров |
 | buildings-spb-center | Прежний базовый слой зданий, заменён buildings-enriched | 1.0.0, архив | [Сохранённая версия](layers/buildings__spb-center__v1.0.0.geojson) | Исключён из current 2026-12-02 по указанию пользователя; исходник и версия сохранены |
@@ -416,7 +416,7 @@ JSON читается. Найдены две соседние повторяющ
 
 ## 2026-12-17 — ширина на границе территории
 
-[Continuous 1.4.3](current/residential-continuous__spb-center__v1.4.3__clean.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
+[Continuous 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
 
 Для пропусков у границы применены 46 630 контуров basemap-buildings 1.0.0 без обрезки по проектной границе. Прежние группы, поиск по 80 м, модальная оценка и пороги сохранены. Расстояние до границы определено по ближайшему центру сечения. Изменены только street_width_m и width_status на трёх осях и 40 секциях. Некрасова 21 м, Бородинская 22 м и Моисеенко 21 м. На последних двух доля сечений около выбранной ширины 34,7 % и 17,9 %, статус review. У 5 осей (17 секций) недостаточно измерений, включая Синопскую, где ограничивающим фактором является расстояние до берега. Геометрии и отдельный слой buildings-enriched не менялись.
 
@@ -426,7 +426,7 @@ JSON читается. Найдены две соседние повторяющ
 
 ## 2026-12-17 — население и жилой фронт · Sections 1.5.0
 
-[Слой](current/residential-sections__spb-center__v1.5.0__clean.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
+[Слой](layers/residential-sections__spb-center__v1.5.0.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
 
 ## 2026-12-17 — пробная оценка конфликтности жилых улиц
 
@@ -435,3 +435,9 @@ JSON читается. Найдены две соседние повторяющ
 ## 2026-12-19 — комплект для продолжения работы
 
 [Секции 1.4.0](layers/residential-sections__spb-center__v1.4.0.geojson) и [1.5.0](layers/residential-sections__spb-center__v1.5.0.geojson), [проба 01](CONFLICT_TRIAL.md), таблицы связей и три скрипта переданы вместе с [описанием исследования](../../PROJECT_HANDOFF.md) и [материалами защиты](../../PRESENTATION.md). В `current` опубликованы 19 актуальных GeoJSON и пять QML подложек. Предыдущая версия [opening-hours 1.0.0](layers/opening-hours__spb__v1.0.0.geojson) остаётся в `layers`. Для расчёта используется 1.1.0.
+
+## 2026-12-19 — уточнение ширины пяти уличных профилей
+
+[Continuous 1.4.4](current/residential-continuous__spb-center__v1.4.4__clean.geojson) · [Sections 1.5.1](current/residential-sections__spb-center__v1.5.1__clean.geojson) · [17 исправленных секций](reports/residential-width-update-v1.5.1.csv) · [Связи с фасадами](reports/residential-hw-links-v1.5.1.csv)
+
+Пять оценок из слоя морфологии перенесены в оси и 17 секций с отметкой `review`. Ширина есть у всех 221 оси и 2 007 секций. Уточнены H/W в 17 секциях и две высоты на Синопской набережной. Схема, идентификаторы, геометрии, население и остальные показатели сохранены. [Предыдущие оси](layers/residential-continuous__spb-center__v1.4.3.geojson) и [секции](layers/residential-sections__spb-center__v1.5.0.geojson) остаются в архиве. [Методика ширин](RESIDENTIAL_WIDTHS.md).

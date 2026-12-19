@@ -1,10 +1,14 @@
-# Расчётные участки жилых улиц · 1.5.0
+# Расчётные участки жилых улиц · 1.5.1
 
-[Слой](current/residential-sections__spb-center__v1.5.0__clean.geojson) · [Актуальные привязки](reports/residential-links-v1.3.2.csv) · [Показатели](INDICATORS.md) · [Пробная оценка](CONFLICT_TRIAL.md) · [Этапы проверки](../../PROJECT_HANDOFF.md)
+[Слой](current/residential-sections__spb-center__v1.5.1__clean.geojson) · [Актуальные привязки](reports/residential-links-v1.3.2.csv) · [Показатели](INDICATORS.md) · [Пробная оценка](CONFLICT_TRIAL.md) · [Этапы проверки](../../PROJECT_HANDOFF.md)
+
+## 2026-12-19 — уточнение ширины пяти уличных профилей
+
+В Sections 1.5.1 оценочная ширина и H/W добавлены на 17 секциях. Для двух из них обновлена высота справа и средняя высота. Ключи и все 2 007 геометрий сохранены. [Continuous 1.4.4](current/residential-continuous__spb-center__v1.4.4__clean.geojson) · [Методика ширин](RESIDENTIAL_WIDTHS.md) · [17 исправленных секций](reports/residential-width-update-v1.5.1.csv).
 
 ## 2026-12-17 — население и жилой фронт · Sections 1.5.0
 
-[Слой](current/residential-sections__spb-center__v1.5.0__clean.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
+[Слой](layers/residential-sections__spb-center__v1.5.0.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
 
 ## 2026-12-17 — H/W жилых улиц · Sections 1.4.0
 
@@ -39,7 +43,7 @@ section_id — axis_id, номер части part и порядковый но�
 
 ## 2026-12-17 — ширина на границе территории
 
-[Continuous 1.4.3](current/residential-continuous__spb-center__v1.4.3__clean.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
+[Continuous 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
 
 Для пропусков у границы применены 46 630 контуров basemap-buildings 1.0.0 без обрезки по проектной границе. Прежние группы, поиск по 80 м, модальная оценка и пороги сохранены. Расстояние до границы определено по ближайшему центру сечения. Изменены только street_width_m и width_status на трёх осях и 40 секциях. Некрасова 21 м, Бородинская 22 м и Моисеенко 21 м. На последних двух доля сечений около выбранной ширины 34,7 % и 17,9 %, статус review. У 5 осей (17 секций) недостаточно измерений, включая Синопскую, где ограничивающим фактором является расстояние до берега. Геометрии и отдельный слой buildings-enriched не менялись.
 

@@ -1,8 +1,14 @@
-# Улицы с жилой застройкой · 17 декабря 2026
+# Улицы с жилой застройкой · 19 декабря 2026
+
+## 2026-12-19 — уточнение ширины пяти уличных профилей
+
+[Continuous 1.4.4](current/residential-continuous__spb-center__v1.4.4__clean.geojson) · [Sections 1.5.1](current/residential-sections__spb-center__v1.5.1__clean.geojson) · [Методика ширин](RESIDENTIAL_WIDTHS.md)
+
+У 221 оси указана ширина. Из них 166 имеют статус `estimated`, 55 — `review`. В пяти осях заполнены пропуски с отметкой `review`. Оси, геометрия, обе транзитности и прежние ненулевые ширины сохранены.
 
 ## 2026-12-17 — ширина на границе территории
 
-[Continuous 1.4.3](current/residential-continuous__spb-center__v1.4.3__clean.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
+[Continuous 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
 
 Для пропусков у границы применены 46 630 контуров basemap-buildings 1.0.0 без обрезки по проектной границе. Прежние группы, поиск по 80 м, модальная оценка и пороги сохранены. Расстояние до границы определено по ближайшему центру сечения. Изменены только street_width_m и width_status на трёх осях и 40 секциях. Некрасова 21 м, Бородинская 22 м и Моисеенко 21 м. На последних двух доля сечений около выбранной ширины 34,7 % и 17,9 %, статус review. У 5 осей (17 секций) недостаточно измерений, включая Синопскую, где ограничивающим фактором является расстояние до берега. Геометрии и отдельный слой buildings-enriched не менялись.
 
@@ -19,7 +25,7 @@
 | Слой | Предназначение | Объекты | Из них набережные | Длина |
 |---|---|---:|---:|---:|
 | [residential-frontage · архив](layers/residential-frontage__spb-center__v1.0.0.geojson) | Фрагменты рядом с жилыми зданиями | 443 | 124 | 79,334 км |
-| [residential-continuous](current/residential-continuous__spb-center__v1.4.3__clean.geojson) | Связные оси с восстановлением разрывов | 221 | 36 | 100,058 км |
+| [residential-continuous](layers/residential-continuous__spb-center__v1.4.3.geojson) | Связные оси с восстановлением разрывов | 221 | 36 | 100,058 км |
 
 ## Транзитность осей в версии 1.3.0
 
