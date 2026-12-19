@@ -33,7 +33,7 @@
 
 Из 141188 точек оставлено **24981**: внутри исходной территории 15808, во внешней полосе до 1 км 9173. Исключено 116207. Пустых/отсутствующих геометрий в источнике 0.
 
-Полная архивная выборка: [точки](layers/poi-nextgis__spb-center-plus-1km__v1.0.0.geojson) и [буфер 1 км](current/analysis-buffer-1km__spb-center__v1.0.0__clean.geojson). Предыдущие аналитические слои не изменялись.
+Полная архивная выборка: [точки](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/poi-nextgis__spb-center-plus-1km__v1.0.0.geojson) и [буфер 1 км](current/analysis-buffer-1km__spb-center__v1.0.0__clean.geojson). Предыдущие аналитические слои не изменялись.
 
 ## Метод
 

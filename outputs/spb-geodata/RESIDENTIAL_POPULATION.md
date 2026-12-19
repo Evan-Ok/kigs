@@ -1,6 +1,6 @@
 # Население уличного фронта и доля жилой застройки · Sections 1.5.0
 
-[Слой](layers/residential-sections__spb-center__v1.5.0.geojson) · [Сводка](reports/residential-population-v1.5.0.json) · [Баланс по каждому дому](reports/residential-population-balance-v1.5.0.csv) · [Фасады и распределение](reports/residential-front-links-v1.5.0.csv) · [Расчёт](../../work/residential_population.py)
+[Слой](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.5.0.geojson) · [Сводка](reports/residential-population-v1.5.0.json) · [Баланс по каждому дому](reports/residential-population-balance-v1.5.0.csv) · [Фасады и распределение](reports/residential-front-links-v1.5.0.csv) · [Расчёт](../../work/residential_population.py)
 
 ## Что измерено
 
@@ -26,7 +26,7 @@
 
 ## Какие данные использованы
 
-- [Секции 1.4.0](layers/residential-sections__spb-center__v1.4.0.geojson) и continuous 1.4.3. Все 2 007 геометрий и прежние атрибуты секций сохранены. Слой осей не менялся.
+- [Секции 1.4.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) и continuous 1.4.3. Все 2 007 геометрий и прежние атрибуты секций сохранены. Слой осей не менялся.
 - buildings-enriched 3.2.0, поля building_id, is_living и population_estimate. Статус жилого дома условен, в том числе для домов со смешанными функциями. Нулевые модельные значения у 85 малых или вырожденных контуров не подтверждают отсутствие жильцов. livingQuarters не используется.
 - [Домовая оценка](POPULATION_METHOD.md) основана на данных Петростата по МО на 01.01.2025 и весах по площади контура и этажности. Для частично вошедших МО доля населения оценена по доле площади территории из-за отсутствия полного фонда за границей. Это существенное допущение сохраняется в показателе. Числа отражают распределение модели, а не перепись или регистрацию по адресам.
 - Внешние контуры basemap-buildings служат препятствиями с неизвестным статусом. Используются контуры, у которых внутренняя точка вне границы центра и вне зданий enriched. Исключены roof, bridge и gazebo. Водные преграды берутся из basemap-water. Контуры на диске не исправлялись.

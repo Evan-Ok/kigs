@@ -9,3 +9,9 @@ Thumbs.db
 
 /мой проект - не пихай в гит/
 /outputs/spb-geodata/originals/ingest-0015/opening_hours.geojson
+
+# Local exports from Git history and snapshots with no verified remote copy
+/outputs/spb-geodata/archive-local/
+
+# Local originals. Checksums and metadata are tracked in reports/ingest-0030-0034.json
+/outputs/spb-geodata/originals/ingest-0034/

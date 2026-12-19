@@ -8,11 +8,11 @@
 
 ## 2026-12-17 — население и жилой фронт · Sections 1.5.0
 
-[Слой](layers/residential-sections__spb-center__v1.5.0.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
+[Слой](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.5.0.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
 
 ## 2026-12-17 — H/W жилых улиц · Sections 1.4.0
 
-[Расчётные участки](layers/residential-sections__spb-center__v1.4.0.geojson) · [Методика H/W](RESIDENTIAL_HW.md). В 2 007 секциях сохранены геометрии, ключи и прежние поля версии 1.3.3. Добавлены h_left_m, h_right_m, h_mean_m и hw_ratio. Этажность × 3,5 м по решению пользователя. Есть 1 410 двусторонних и 574 односторонние оценки. У 23 секций H/W отсутствует, при будущей оценке конфликтности для них множитель 1. SHA-256 `73688c514ef4c70d3d6e87eb04c4675465e79b3de6badd86f8ff906e07337061`.
+[Расчётные участки](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) · [Методика H/W](RESIDENTIAL_HW.md). В 2 007 секциях сохранены геометрии, ключи и прежние поля версии 1.3.3. Добавлены h_left_m, h_right_m, h_mean_m и hw_ratio. Этажность × 3,5 м по решению пользователя. Есть 1 410 двусторонних и 574 односторонние оценки. У 23 секций H/W отсутствует, при будущей оценке конфликтности для них множитель 1. SHA-256 `73688c514ef4c70d3d6e87eb04c4675465e79b3de6badd86f8ff906e07337061`.
 
 ## Как читать историю ниже
 
@@ -43,7 +43,7 @@ section_id — axis_id, номер части part и порядковый но�
 
 ## 2026-12-17 — ширина на границе территории
 
-[Continuous 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
+[Continuous 1.4.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
 
 Для пропусков у границы применены 46 630 контуров basemap-buildings 1.0.0 без обрезки по проектной границе. Прежние группы, поиск по 80 м, модальная оценка и пороги сохранены. Расстояние до границы определено по ближайшему центру сечения. Изменены только street_width_m и width_status на трёх осях и 40 секциях. Некрасова 21 м, Бородинская 22 м и Моисеенко 21 м. На последних двух доля сечений около выбранной ширины 34,7 % и 17,9 %, статус review. У 5 осей (17 секций) недостаточно измерений, включая Синопскую, где ограничивающим фактором является расстояние до берега. Геометрии и отдельный слой buildings-enriched не менялись.
 
@@ -51,13 +51,13 @@ section_id — axis_id, номер части part и порядковый но�
 
 По разметке пользователя исключена ось cont-0033 у Никольского сада (175,63 м, 4 секции, набережная канала Грибоедова). Промежуточные версии continuous 1.4.1 и sections 1.3.1 сохранены в layers. У Воронежской cont-0121 убран хвост вдоль Обводного канала, ось продолжена до пересечения с cont-0022. Длина уменьшена на 33,16 м. Исключена cont-0121-01-001, удлинена до нового стыка cont-0121-01-002. Прочие геометрии сохранены. Боровая примыкала корректно. В проекте проверки набережные рисуются поверх улиц.
 
-[Continuous 1.4.2](layers/residential-continuous__spb-center__v1.4.2.geojson) — 221 ось. [Sections 1.3.2](layers/residential-sections__spb-center__v1.3.2.geojson) — 2 007 секций. [Связи](reports/residential-links-v1.3.2.csv) пересчитаны для 100 057,778 м. Учтены 6 415 POI, 302 бара, паба и клуба, 19 577,5 ночного часа за неделю. Обновлены окна и индексы. Ширина Воронежской сохранена 28 м, исходные living_count и source_m не переоценивались. [Исключение оси](../../work/exclude_cont_0033.py) и [исправление стыка](../../work/obvodny_junction.py) применять после исторических расчётов.
+[Continuous 1.4.2](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.2.geojson) — 221 ось. [Sections 1.3.2](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.2.geojson) — 2 007 секций. [Связи](reports/residential-links-v1.3.2.csv) пересчитаны для 100 057,778 м. Учтены 6 415 POI, 302 бара, паба и клуба, 19 577,5 ночного часа за неделю. Обновлены окна и индексы. Ширина Воронежской сохранена 28 м, исходные living_count и source_m не переоценивались. [Исключение оси](../../work/exclude_cont_0033.py) и [исправление стыка](../../work/obvodny_junction.py) применять после исторических расчётов.
 
 ## Предыдущие расчёты
 
 ## Ночная работа · 1.1.0
 
-[Скрипт расчёта](../../work/residential_night.py) · [Привязки и минуты](reports/residential-night-links-v1.1.0.csv) · [Предыдущая версия](layers/residential-sections__spb-center__v1.0.0.geojson)
+[Скрипт расчёта](../../work/residential_night.py) · [Привязки и минуты](reports/residential-night-links-v1.1.0.csv) · [Предыдущая версия](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.0.0.geojson)
 
 Взяты записи opening-hours 1.1.0 внутри analysis-boundary 1.0.0 с хотя бы одним заполненным типом amenity, office, shop, leisure или tourism вне списка технических объектов ex в скрипте. Состав выборки совпадает с пробным расчётом. Привязка независима от NextGIS, по тем же правилам ближайшей оси и 30 м. Категории не взвешены. Уникальность по full_id. Исходные данные и прежние 15 полей участков сохранены.
 
@@ -71,7 +71,7 @@ section_id — axis_id, номер части part и порядковый но�
 
 ## Бары, пабы и ночные клубы · 1.2.0
 
-[Реестр](INDICATORS.md) · [Скрипт](../../work/residential_bars.py) · [Привязки](reports/residential-bars-links-v1.2.0.csv) · [Версия 1.1.0](layers/residential-sections__spb-center__v1.1.0.geojson)
+[Реестр](INDICATORS.md) · [Скрипт](../../work/residential_bars.py) · [Привязки](reports/residential-bars-links-v1.2.0.csv) · [Версия 1.1.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.1.0.geojson)
 
 Внутри границы центра учтены 311 bar, 97 pub и 37 nightclub по точному значению AMENITY из NextGIS 1.1.0. Существующие связи по poi_id и section_id дают 210 баров, 78 пабов и 14 ночных клубов у жилых улиц. Одна точка учитывается один раз независимо от расписания. Исключены кальянные, стрип-клубы и караоке. Возможны пропуски и дубли реальных заведений.
 

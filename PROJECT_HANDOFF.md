@@ -1,6 +1,8 @@
 # КИГС. Как продолжить исследование жилой среды центра Петербурга
 
-Состояние на 19 декабря 2026 года. Расчёты и материалы для защиты подготовлены 17 декабря. Это запись принятых решений, результатов и открытых вопросов. При дальнейших обновлениях имена файлов и контрольные суммы берём из [CURRENT.md](outputs/spb-geodata/CURRENT.md).
+Состояние на 20 декабря 2026 года. Имена файлов и контрольные суммы берём из [CURRENT.md](outputs/spb-geodata/CURRENT.md).
+
+Для улиц добавлены [сервисы](outputs/spb-geodata/current/анализ%20улиц/SERVICES.md) и [поправка на население 70/30](outputs/spb-geodata/current/анализ%20улиц/POPULATION.md). Для [пробы Т](outputs/spb-geodata/reports/transport-01/README.md) используем `T_no_park`. Парковки рассматриваем отдельно. Итоговый индекс по этим компонентам пока не утверждён. Предыдущие версии слоёв доступны через [архив](outputs/spb-geodata/ARCHIVE.md).
 
 **Вопрос исследования.** Где повседневная жизнь жителей исторического центра пересекается с транзитом, работой, учёбой, туризмом и вечерним досугом так, что это может создавать неудобства? Карта показывает, какие места стоит проверить первыми и какие причины проверить на месте. Подтверждение потребует наблюдений, обращений жителей или измерений.
 
@@ -20,7 +22,7 @@
 | Итог эксперимента | [Проба 01, GeoJSON](outputs/spb-geodata/reports/residential-conflict-trial-01.geojson) · [CSV](outputs/spb-geodata/reports/residential-conflict-trial-01.csv) · [сводка](outputs/spb-geodata/reports/residential-conflict-trial-01.json) | Поля `k_before`, `k_conflict`, `k_change`, `k_class`, причины пропусков `k_flags`. Отдельный отчёт вне `current` |
 | Рабочая аналитика | [Sections 1.5.1](outputs/spb-geodata/current/residential-sections__spb-center__v1.5.1__clean.geojson) | 2 007 участков общей длиной 100 057,778 м. Ключ `section_id`, связь с родительской осью по `axis_id`. Здесь хранятся ночные часы, бары, ширина, H/W, жители и жилой фронт |
 | Сеть целиком | [Continuous 1.4.4](outputs/spb-geodata/current/residential-continuous__spb-center__v1.4.4__clean.geojson) | 221 ось, в том числе 36 осей набережных. Укрупнённая ширина и две транзитности. Одно название может соответствовать нескольким осям |
-| Участки у жилья | [Frontage 1.0.0, архив](outputs/spb-geodata/layers/residential-frontage__spb-center__v1.0.0.geojson) | 443 фрагмента, 79,334 км. Для сравнения с непрерывной сетью. Длины двух вариантов не складывать |
+| Участки у жилья | [Frontage 1.0.0, архив](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-frontage__spb-center__v1.0.0.geojson) | 443 фрагмента, 79,334 км. Для сравнения с непрерывной сетью. Длины двух вариантов не складывать |
 | Дома | [Buildings enriched 3.2.0](outputs/spb-geodata/current/buildings-enriched__spb-center__v3.2.0__clean.geojson) | 6 297 исходных контуров OSM, 18 полей. Основной ключ `building_id` |
 | Дворы | [Courtyard areas 2.1.0](outputs/spb-geodata/current/courtyard-areas__spb-center__v2.1.0__clean.geojson) | 2 560 отдельных полигонов. Ключ `courtyard_id`, квартал `block_id` |
 | Рамка исследования и сравнение | [Территория](outputs/spb-geodata/current/analysis-boundary__spb-center__v1.0.0__clean.geojson) · [семь зон станций](outputs/spb-geodata/current/station-buffers__spb-center__v1.0.0__clean.geojson) · [подложки и стили](outputs/spb-geodata/BASEMAP.md) | Хранить границу исследования, зоны станций и буфер отбора заведений раздельно |
@@ -45,7 +47,7 @@
 
 1. [Исходные улицы без набережных](outputs/spb-geodata/STREETS.md) остаются отдельным источником с пропусками, дублями и короткими фрагментами. Для анализа используем [жилые оси](outputs/spb-geodata/RESIDENTIAL_STREETS.md). Добавлены набережные у жилой застройки, устранены изломы и мелкие ответвления. Площади и скверы, включая площадь Тургенева и Михайловский сквер, исключены из линейной модели.
 2. Сохранены два варианта. Frontage показывает участки непосредственно у жилья и оставлен в архиве. Первое видимое здание искали по нормали до 40 м, требовалось хотя бы 6 м подряд напротив жилого дома. Внутри цепочки объединяли разрывы до 24 м. Continuous восстанавливает уместные соединения по всей сети с проверкой направления и преград. Через воду, площади и здания пробелы автоматически не соединять. Схема служит для анализа улиц. Связность для маршрутизации отдельно не проверена.
-3. Конногвардейский бульвар — одна ось `cont-0293` по центру. В поперечном профиле видны оба проезда. Ручные доработки сохранены в истории, в том числе в [версии 1.2.1](outputs/spb-geodata/layers/residential-continuous__spb-center__v1.2.1.geojson). Повторная генерация с нуля может потерять эти решения.
+3. Конногвардейский бульвар — одна ось `cont-0293` по центру. В поперечном профиле видны оба проезда. Ручные доработки сохранены в истории, в том числе в [версии 1.2.1](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.2.1.geojson). Повторная генерация с нуля может потерять эти решения.
 4. У Никольского сада исключён фрагмент набережной канала Грибоедова `cont-0033` длиной 175,63 м и четыре секции. У Воронежской `cont-0121` убран заход вдоль Обводного канала до стыка с `cont-0022`, длина уменьшилась на 33,16 м. Боровая примыкала корректно. После этих правок пересчитаны [связи с точками](outputs/spb-geodata/reports/residential-links-v1.3.2.csv).
 5. [Секции](outputs/spb-geodata/RESIDENTIAL_SECTIONS.md) получены разбиением каждой части оси примерно по 50 м. Фактическая длина от 17,983 до 73,420 м. Для сравнения используем показатели на 100 м. Единая квадратная сетка могла бы объединить параллельные улицы и разные берега. Окно вдоль линии сохраняет привязку к улице.
 
@@ -130,7 +132,7 @@
 ## Как обновлять и проверять
 
 - Для QGIS установить проекту EPSG:32636 и проверять единицы расстояния. Большинство рабочих GeoJSON хранится в долготе и широте. Для карт и расчётов использовать метрическую проекцию, сохраняя исходные системы координат.
-- Исходники из `inputs/` при приёмке сохранять под прежним именем в новом `originals/ingest-NNNN/`. Очищать только принятый файл после совпадения SHA-256. Сохранённые версии в `layers/` неизменяемы. Ручные правки из `current/` сначала зафиксировать и сравнить по ID.
+- Исходники из `inputs/` при приёмке сохранять под прежним именем в новом `originals/ingest-NNNN/`. Очищать только принятый файл после совпадения SHA-256. В `layers/` оставлять только актуальные файлы после проверки архива по SHA-256. Ручные правки из `current/` сначала зафиксировать и сравнить по ID.
 - После принятия версии синхронно обновить рабочую копию, [CURRENT](outputs/spb-geodata/CURRENT.md), [CATALOG](outputs/spb-geodata/CATALOG.md), [CHANGELOG](outputs/spb-geodata/CHANGELOG.md) и методику. Сверить хеши, число объектов, геометрии, ключи и прежние поля. Загружать в Git только проверенные пути. Рабочие GIS-файлы при конфликте сохранять в обеих редакциях для сопоставления.
 - Новые задачи вести в [TODO](outputs/spb-geodata/TODO.md). Скрипты в `work/` относятся к разным поколениям данных. Полный каталог подряд не запускать.
 
@@ -138,7 +140,7 @@
 
 Для просмотра достаточно открыть опубликованные GeoJSON. Для повторной проверки из корня репозитория использовался Python из QGIS 3.44 с NumPy, Shapely и pyproj. В первых двух командах без `--write` результат рассчитывается в памяти. Третья сверяет существующие отчёты и записывает их только при отсутствии.
 
-Для старого этапа с расписаниями в Git доступны [очищенная версия 1.0.0](outputs/spb-geodata/layers/opening-hours__spb__v1.0.0.geojson) и [1.1.0 с признаками режима работы](outputs/spb-geodata/current/opening-hours__spb__v1.1.0__clean.geojson). Полный исходный экспорт `ingest-0015/opening_hours.geojson` исключён из Git. Для трёх расчётов ниже достаточно опубликованных данных.
+Для старого этапа с расписаниями в Git доступны [очищенная версия 1.0.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/opening-hours__spb__v1.0.0.geojson) и [1.1.0 с признаками режима работы](outputs/spb-geodata/current/opening-hours__spb__v1.1.0__clean.geojson). Полный исходный экспорт `ingest-0015/opening_hours.geojson` исключён из Git. Для трёх расчётов ниже достаточно опубликованных данных.
 
 ```sh
 python work/residential_hw.py
@@ -146,6 +148,6 @@ python work/residential_population.py
 python work/residential_conflict_trial.py
 ```
 
-[Секции 1.3.3](outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.3.geojson) → [1.4.0 с H/W](outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) → [1.5.0 с населением и фронтом](outputs/spb-geodata/layers/residential-sections__spb-center__v1.5.0.geojson) → [Проба 01](outputs/spb-geodata/reports/residential-conflict-trial-01.geojson). На каждом шаге сохранены те же 2 007 геометрий и `section_id`. Скрипты читают сохранённые версии предыдущих этапов. При разработке новой методики задавать новые версии и имена отчётов. Параметр `--write` у скрипта H/W может вернуть промежуточную копию 1.4.0 в `current`. Для проверки он не нужен.
+[Секции 1.3.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.3.geojson) → [1.4.0 с H/W](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) → [1.5.0 с населением и фронтом](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.5.0.geojson) → [Проба 01](outputs/spb-geodata/reports/residential-conflict-trial-01.geojson). На каждом шаге сохранены те же 2 007 геометрий и `section_id`. Скрипты читают сохранённые версии предыдущих этапов. При разработке новой методики задавать новые версии и имена отчётов. Параметр `--write` у скрипта H/W может вернуть промежуточную копию 1.4.0 в `current`. Для проверки он не нужен.
 
 Для проверки уточнённых ширин и H/W после версии 1.5.0 выполните `python work/residential_width_patch.py` в Python QGIS. Без параметров скрипт сверяет расчёт с сохранёнными версиями 1.4.4 и 1.5.1 и двумя отчётами. Слой М и «Пробу 01» он не меняет.

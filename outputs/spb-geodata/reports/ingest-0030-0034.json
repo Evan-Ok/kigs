@@ -1,0 +1,413 @@
+[
+  {
+    "ingest": "ingest-0030",
+    "file": "системы дворов.geojson",
+    "sha256": "9aeb0ce3e65778d30fd3213c875144ff65ba9bede170fab7bcb28d7a9c47ab99",
+    "bytes": 4133490,
+    "layers": [
+      {
+        "name": null,
+        "count": 1921,
+        "crs": "EPSG:32636",
+        "fields": [
+          "fid",
+          "system_id",
+          "commerce_count",
+          "court_count",
+          "area_m2",
+          "commerce_per_1000m2"
+        ],
+        "geometry": {
+          "MultiPolygon": 1921
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      }
+    ],
+    "storage": "git"
+  },
+  {
+    "ingest": "ingest-0031",
+    "file": "commercial_cleaned_pereproec.geojson",
+    "sha256": "447c3e83990fc87e0308c6550101490f3b119411b4da3c49c780b9a738f45fb5",
+    "bytes": 439262,
+    "layers": [
+      {
+        "name": null,
+        "count": 904,
+        "crs": "EPSG:32636",
+        "fields": [
+          "fid",
+          "id",
+          "@id",
+          "addr:housenumber",
+          "addr:street",
+          "amenity",
+          "check_date",
+          "contact:phone",
+          "contact:vk",
+          "contact:website",
+          "name",
+          "office",
+          "opening_hours",
+          "phone",
+          "shop",
+          "tourism",
+          "website"
+        ],
+        "geometry": {
+          "Point": 904
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      }
+    ],
+    "storage": "git"
+  },
+  {
+    "ingest": "ingest-0032",
+    "file": "courtyard_systems.gpkg",
+    "sha256": "1b6463ae491a8491b1d1ded853e61ac3258de148e523d87c28e8739159d52ee7",
+    "bytes": 9957376,
+    "layers": [
+      {
+        "name": "systems",
+        "count": 2036,
+        "crs": "EPSG:32636",
+        "fields": [
+          "system_id",
+          "court_count",
+          "commerce_count",
+          "inferred_count",
+          "area_m2"
+        ],
+        "geometry": {
+          "MultiPolygon": 2036
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "buildings",
+        "count": 6297,
+        "crs": "EPSG:32636",
+        "fields": [
+          "building_id",
+          "name",
+          "full_address",
+          "building",
+          "abandoned",
+          "is_living",
+          "building:levels",
+          "livingQuarters",
+          "livingQuarters_method",
+          "construction_year_estimate",
+          "construction_period",
+          "architectural_style",
+          "architect",
+          "match_confidence",
+          "needs_review",
+          "population_estimate",
+          "commerce_count",
+          "connected_systems",
+          "system_ids",
+          "courtyard_area_m2",
+          "commerce_per_1000m2"
+        ],
+        "geometry": {
+          "MultiPolygon": 6297
+        },
+        "missing": 0,
+        "empty": 8,
+        "invalid": 0
+      },
+      {
+        "name": "commerce",
+        "count": 916,
+        "crs": "EPSG:32636",
+        "fields": [
+          "source_fid",
+          "id",
+          "osm_id",
+          "house_number",
+          "street",
+          "amenity",
+          "check_date",
+          "contact:phone",
+          "contact:vk",
+          "contact:website",
+          "name",
+          "office",
+          "opening_hours",
+          "phone",
+          "shop",
+          "tourism",
+          "website",
+          "zone_id",
+          "previous_status",
+          "prior_court_id",
+          "evidence",
+          "source_url",
+          "api_url",
+          "operator_url",
+          "court_id",
+          "system_id",
+          "assignment_method",
+          "distance_to_court_m",
+          "next_system_gap_m"
+        ],
+        "geometry": {
+          "Point": 916
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "courts",
+        "count": 2861,
+        "crs": "EPSG:32636",
+        "fields": [
+          "zone_id",
+          "court_id",
+          "area_m2",
+          "system_id",
+          "system_commerce_count"
+        ],
+        "geometry": {
+          "Polygon": 2861
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "passages",
+        "count": 902,
+        "crs": "EPSG:32636",
+        "fields": [
+          "court_a",
+          "court_b",
+          "osm_way",
+          "source_url",
+          "access_status",
+          "way_name",
+          "access_tag",
+          "conditional_tag",
+          "barrier_node_ids",
+          "official_url",
+          "api_url",
+          "system_a",
+          "system_b",
+          "used_to_merge"
+        ],
+        "geometry": {
+          "LineString": 902
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      }
+    ],
+    "storage": "git"
+  },
+  {
+    "ingest": "ingest-0032",
+    "file": "courtyard_systems.qgz",
+    "sha256": "6ae02f4bfb3dc1e0c4f8cdb80247cf2e80dadcf1847aed46e990b53743e8425f",
+    "bytes": 27215,
+    "relative_sources": [
+      "./courtyard_systems.gpkg|layername=commerce",
+      "./courtyard_systems.gpkg|layername=systems",
+      "./courtyard_systems.gpkg|layername=buildings",
+      "./courtyard_systems.gpkg|layername=buildings",
+      "./courtyard_systems.gpkg|layername=passages",
+      "./courtyard_systems.gpkg|layername=courts",
+      "./courtyard_systems.gpkg|layername=building_system"
+    ],
+    "storage": "git"
+  },
+  {
+    "ingest": "ingest-0033",
+    "file": "courtyard_systems_living_pzz.gpkg",
+    "sha256": "4ae76c1b77d194ccc669d18625f976687bd95650e133f34b9467f8893af7c515",
+    "bytes": 8949760,
+    "layers": [
+      {
+        "name": "living_pzz",
+        "count": 166,
+        "crs": "EPSG:32636",
+        "fields": [
+          "pzz_zone"
+        ],
+        "geometry": {
+          "MultiPolygon": 166
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "systems",
+        "count": 1921,
+        "crs": "EPSG:32636",
+        "fields": [
+          "system_id",
+          "commerce_count",
+          "court_count",
+          "area_m2",
+          "commerce_per_1000m2"
+        ],
+        "geometry": {
+          "MultiPolygon": 1921
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "courts",
+        "count": 2646,
+        "crs": "EPSG:32636",
+        "fields": [
+          "court_id",
+          "source_court_id",
+          "source_zone_id",
+          "system_id",
+          "area_m2",
+          "system_commerce_count"
+        ],
+        "geometry": {
+          "Polygon": 2646
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "buildings",
+        "count": 5294,
+        "crs": "EPSG:32636",
+        "fields": [
+          "building_id",
+          "name",
+          "full_address",
+          "building",
+          "abandoned",
+          "is_living",
+          "building:levels",
+          "livingQuarters",
+          "livingQuarters_method",
+          "construction_year_estimate",
+          "construction_period",
+          "architectural_style",
+          "architect",
+          "match_confidence",
+          "needs_review",
+          "population_estimate",
+          "commerce_count",
+          "courtyard_area_m2",
+          "connected_systems",
+          "system_ids",
+          "commerce_per_1000m2"
+        ],
+        "geometry": {
+          "MultiPolygon": 5294
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "commerce",
+        "count": 904,
+        "crs": "EPSG:32636",
+        "fields": [
+          "source_fid",
+          "id",
+          "osm_id",
+          "house_number",
+          "street",
+          "amenity",
+          "check_date",
+          "contact:phone",
+          "contact:vk",
+          "contact:website",
+          "name",
+          "office",
+          "opening_hours",
+          "phone",
+          "shop",
+          "tourism",
+          "website",
+          "court_id",
+          "system_id",
+          "assignment_method",
+          "distance_to_court_m",
+          "next_system_gap_m",
+          "source_url"
+        ],
+        "geometry": {
+          "Point": 904
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      },
+      {
+        "name": "passages",
+        "count": 815,
+        "crs": "EPSG:32636",
+        "fields": [
+          "court_a",
+          "court_b",
+          "osm_way",
+          "access_status",
+          "source_url",
+          "api_url",
+          "official_url",
+          "used_to_merge",
+          "inside_mask",
+          "system_a",
+          "system_b"
+        ],
+        "geometry": {
+          "LineString": 815
+        },
+        "missing": 0,
+        "empty": 0,
+        "invalid": 0
+      }
+    ],
+    "storage": "git"
+  },
+  {
+    "ingest": "ingest-0033",
+    "file": "courtyard_systems_living_pzz.qgz",
+    "sha256": "5fc3856061f1b0dcf31aeec31cc71ee693d4c335510234b404c8aad52c473fcc",
+    "bytes": 26896,
+    "relative_sources": [
+      "./courtyard_systems_living_pzz.gpkg|layername=commerce",
+      "./courtyard_systems_living_pzz.gpkg|layername=systems",
+      "./courtyard_systems_living_pzz.gpkg|layername=buildings",
+      "./courtyard_systems_living_pzz.gpkg|layername=buildings",
+      "./courtyard_systems_living_pzz.gpkg|layername=passages",
+      "./courtyard_systems_living_pzz.gpkg|layername=courts",
+      "./courtyard_systems_living_pzz.gpkg|layername=building_system",
+      "./courtyard_systems_living_pzz.gpkg|layername=living_pzz"
+    ],
+    "storage": "git"
+  },
+  {
+    "ingest": "ingest-0034",
+    "file": "рыба презы.pdf",
+    "sha256": "9cd5feaaa632df2ca4f1656eeabbf378fe510087460e8003b700c7f7798c49e8",
+    "bytes": 8459753,
+    "pdf": "PDF signature, EOF",
+    "page_markers": 61,
+    "storage": "local"
+  }
+]

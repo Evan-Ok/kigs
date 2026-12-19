@@ -1,10 +1,23 @@
 # История данных
 
+## 2026-12-20 — население улиц, проба движения и хранение версий
+
+- Добавлены [поправка на население 70/30](current/анализ%20улиц/POPULATION.md), стиль и таблицы. В 3 из 2 007 участков вклады восстановлены по той же улице.
+- [Транспорт](reports/transport-01/README.md) сохранён в отчётах. Для карты применяется сценарий без парковок.
+- Поступления 0030–0033 включают шесть исходников по дворам. Поступление 0034 хранится локально. [Результаты проверки](reports/ingest-0030-0034.json).
+- Сверены с историей GitHub и убраны из layers [37 прежних файлов](ARCHIVE.md). Обновлены ссылки на них. В CURRENT.md внесены пять недостающих SHA-256 стилей подложки. В обеих актуальных папках 25 слоёв и 10 стилей.
+
 ## 2026-12-19 — сервисы жилых исторических дворов 1.0.0
 
 [GeoJSON](current/анализ%20дворов/courtyard-services__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-services__spb-center__v1.0.0__clean.qml) · [Методика и стиль](current/анализ%20дворов/SERVICES.md) · [Проверка вариантов](reports/courtyard-services-scenarios-v1.0.0.csv)
 
 Для 1 945 дворов сохранены контуры и идентификаторы морфологии 1.1.0. Веса сервисов совпадают с улицами, 40 % за прочие заведения, 30 % за бары, пабы и клубы, 30 % за ночную работу. Плотности рассчитаны на 100 м фасадов. Из 1 451 точки NextGIS 1 407 предположительно отнесены по фасаду. В 1 418 дворах нет привязанных точек, нулевой балл выделен отдельно. Графики оценены независимо. Формула и ограничения сохранены с рабочей версией. Копии слоя и стиля сохранены в layers.
+
+## 2026-12-19 — сервисы жилых улиц и набережных 1.0.0
+
+[GeoJSON](current/анализ%20улиц/street-services__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20улиц/street-services__spb-center__v1.0.0__clean.qml) · [Методика и стиль](current/анализ%20улиц/SERVICES.md) · [Расчёт по участкам](reports/street-services-sections-v1.0.0.csv)
+
+Для 166 улиц и набережных сохранены 233 полосы в геометрии слоя морфологии 1.0.0. Прочие заведения дают до 40 баллов, бары, пабы и клубы до 30, ночная работа до 30. На 137 участках без распознанных графиков за ночную работу принято 0 баллов с отметкой в night_fill. Исходные часы оставлены пустыми. Оценка учитывает полную длину всех 2 007 участков. Копии слоя и стиля сохранены в layers.
 
 ## 2026-12-19 — пересчёт морфологии дворов 1.1.0
 
@@ -14,15 +27,21 @@
 
 ## 2026-12-19 — морфология жилых исторических дворов 1.0.0
 
-[GeoJSON](layers/courtyard-morphology__spb-center__v1.0.0.geojson) · [QML](layers/courtyard-morphology__spb-center__v1.0.0.qml)
+[GeoJSON](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/courtyard-morphology__spb-center__v1.0.0.geojson) · [QML](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/courtyard-morphology__spb-center__v1.0.0.qml)
 
 В папке «анализ дворов» опубликована проба 04. Сохранены ID и геометрии 1 930 дворов с обоими признаками в courtyard-areas 2.1.0. Проходимость даёт до 60 баллов, пропорции до 40. Режим входа учтён только на сквозном маршруте. Шкала цветов совпадает со слоем улиц. Данные и стиль сохранены в layers.
+
+## 2026-12-19 — рамки для макетов QGIS
+
+[Рамки 1.0.0](current/map-frames__spb-center__v1.0.0__clean.geojson) · [Сохранённая версия](layers/map-frames__spb-center__v1.0.0.geojson)
+
+Поступления 0028 и 0029 сохранены под исходными именами и объединены в слой из двух полигонов с ключами `frame-08km` и `frame-12km`. Контуры сохранены точно. Для центрирования использованы вершины, поскольку исходные атрибуты центра не совпадают с ними. [Описание](CATALOG.md#map-frames-spb-center).
 
 ## 2026-12-19 — уточнение ширины пяти уличных профилей
 
 [Continuous 1.4.4](current/residential-continuous__spb-center__v1.4.4__clean.geojson) · [Sections 1.5.1](current/residential-sections__spb-center__v1.5.1__clean.geojson) · [17 исправленных секций](reports/residential-width-update-v1.5.1.csv) · [Связи с фасадами](reports/residential-hw-links-v1.5.1.csv)
 
-Пять оценок из слоя морфологии перенесены в оси и 17 секций с отметкой `review`. Ширина есть у всех 221 оси и 2 007 секций. Уточнены H/W в 17 секциях и две высоты на Синопской набережной. Схема, идентификаторы, геометрии, население и остальные показатели сохранены. [Предыдущие оси](layers/residential-continuous__spb-center__v1.4.3.geojson) и [секции](layers/residential-sections__spb-center__v1.5.0.geojson) остаются в архиве. [Методика ширин](RESIDENTIAL_WIDTHS.md).
+Пять оценок из слоя морфологии перенесены в оси и 17 секций с отметкой `review`. Ширина есть у всех 221 оси и 2 007 секций. Уточнены H/W в 17 секциях и две высоты на Синопской набережной. Схема, идентификаторы, геометрии, население и остальные показатели сохранены. [Предыдущие оси](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.3.geojson) и [секции](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.5.0.geojson) остаются в архиве. [Методика ширин](RESIDENTIAL_WIDTHS.md).
 
 ## 2026-12-19 — морфология улиц и набережных в масштабе
 
@@ -43,15 +62,15 @@
 
 ## 2026-12-17 — население и жилой фронт · Sections 1.5.0
 
-[Слой](layers/residential-sections__spb-center__v1.5.0.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
+[Слой](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.5.0.geojson) · [Методика и баланс](RESIDENTIAL_POPULATION.md). Добавлены плотность на 100 м оси, доля жилых фасадов и поля для проверки по секциям и окнам. Прежние свойства и геометрии 2 007 секций сохранены. Из 184 130 расчётных жителей 143 470,44 отнесены к рабочей сети с учётом прочих улиц. Доля жилого среди известных фасадов выбранных улиц 72,22 %. Частичные данные в 50 окнах, в 3 окнах нет оценки. Дворы исключены из уличной модели. SHA-256 `b4aa5500a5cb2d892529955d62b52659ad7aa178543ae0ca877311cd671b0a2c`.
 
 ## 2026-12-17 — H/W жилых улиц · Sections 1.4.0
 
-[Расчётные участки](layers/residential-sections__spb-center__v1.4.0.geojson) · [Методика H/W](RESIDENTIAL_HW.md). В 2 007 секциях сохранены геометрии, ключи и прежние поля версии 1.3.3. Добавлены h_left_m, h_right_m, h_mean_m и hw_ratio. Этажность × 3,5 м по решению пользователя. Есть 1 410 двусторонних и 574 односторонние оценки. У 23 секций H/W отсутствует, при будущей оценке конфликтности для них множитель 1. SHA-256 `73688c514ef4c70d3d6e87eb04c4675465e79b3de6badd86f8ff906e07337061`.
+[Расчётные участки](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) · [Методика H/W](RESIDENTIAL_HW.md). В 2 007 секциях сохранены геометрии, ключи и прежние поля версии 1.3.3. Добавлены h_left_m, h_right_m, h_mean_m и hw_ratio. Этажность × 3,5 м по решению пользователя. Есть 1 410 двусторонних и 574 односторонние оценки. У 23 секций H/W отсутствует, при будущей оценке конфликтности для них множитель 1. SHA-256 `73688c514ef4c70d3d6e87eb04c4675465e79b3de6badd86f8ff906e07337061`.
 
 ## 2026-12-17 — ширина на границе территории
 
-[Continuous 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
+[Continuous 1.4.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
 
 Для пропусков у границы применены 46 630 контуров basemap-buildings 1.0.0 без обрезки по проектной границе. Прежние группы, поиск по 80 м, модальная оценка и пороги сохранены. Расстояние до границы определено по ближайшему центру сечения. Изменены только street_width_m и width_status на трёх осях и 40 секциях. Некрасова 21 м, Бородинская 22 м и Моисеенко 21 м. На последних двух доля сечений около выбранной ширины 34,7 % и 17,9 %, статус review. У 5 осей (17 секций) недостаточно измерений, включая Синопскую, где ограничивающим фактором является расстояние до берега. Геометрии и отдельный слой buildings-enriched не менялись.
 
@@ -59,7 +78,7 @@
 
 По разметке пользователя исключена ось cont-0033 у Никольского сада (175,63 м, 4 секции, набережная канала Грибоедова). Промежуточные версии continuous 1.4.1 и sections 1.3.1 сохранены в layers. У Воронежской cont-0121 убран хвост вдоль Обводного канала, ось продолжена до пересечения с cont-0022. Длина уменьшена на 33,16 м. Исключена cont-0121-01-001, удлинена до нового стыка cont-0121-01-002. Прочие геометрии сохранены. Боровая примыкала корректно. В проекте проверки набережные рисуются поверх улиц.
 
-[Continuous 1.4.2](layers/residential-continuous__spb-center__v1.4.2.geojson) — 221 ось. [Sections 1.3.2](layers/residential-sections__spb-center__v1.3.2.geojson) — 2 007 секций. [Связи](reports/residential-links-v1.3.2.csv) пересчитаны для 100 057,778 м. Учтены 6 415 POI, 302 бара, паба и клуба, 19 577,5 ночного часа за неделю. Обновлены окна и индексы. Ширина Воронежской сохранена 28 м, исходные living_count и source_m не переоценивались. [Исключение оси](../../work/exclude_cont_0033.py) и [исправление стыка](../../work/obvodny_junction.py) применять после исторических расчётов.
+[Continuous 1.4.2](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.2.geojson) — 221 ось. [Sections 1.3.2](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.2.geojson) — 2 007 секций. [Связи](reports/residential-links-v1.3.2.csv) пересчитаны для 100 057,778 м. Учтены 6 415 POI, 302 бара, паба и клуба, 19 577,5 ночного часа за неделю. Обновлены окна и индексы. Ширина Воронежской сохранена 28 м, исходные living_count и source_m не переоценивались. [Исключение оси](../../work/exclude_cont_0033.py) и [исправление стыка](../../work/obvodny_junction.py) применять после исторических расчётов.
 
 ## 2026-12-17 — укрупнённая ширина жилых улиц и набережных
 
@@ -67,23 +86,23 @@
 
 ## 2026-12-17 — frontage перенесён в архив
 
-По решению пользователя рабочая копия убрана из current после сверки SHA-256 `9d94894b082d54c26ad27fa6d2a6016e35d6be931cd61ec2f94e77d8eae7e97b`. [Версия 1.0.0](layers/residential-frontage__spb-center__v1.0.0.geojson), все 443 объекта и исходные связи сохранены. Для работы используются continuous и sections.
+По решению пользователя рабочая копия убрана из current после сверки SHA-256 `9d94894b082d54c26ad27fa6d2a6016e35d6be931cd61ec2f94e77d8eae7e97b`. [Версия 1.0.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-frontage__spb-center__v1.0.0.geojson), все 443 объекта и исходные связи сохранены. Для работы используются continuous и sections.
 
 ## 2026-12-17 — бары, пабы и ночные клубы, участки 1.2.0
 
-[Слой](layers/residential-sections__spb-center__v1.2.0.geojson) · [Реестр показателей](INDICATORS.md). 302 точки у жилых улиц из 445 в центре. Все 2 012 геометрий и прежние атрибуты сохранены. SHA-256 `4d9a5fad11b518bb358315345afc4ec132d6c4526e020a4c89f9a0343737de96`.
+[Слой](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.2.0.geojson) · [Реестр показателей](INDICATORS.md). 302 точки у жилых улиц из 445 в центре. Все 2 012 геометрий и прежние атрибуты сохранены. SHA-256 `4d9a5fad11b518bb358315345afc4ec132d6c4526e020a4c89f9a0343737de96`.
 
 ## 2026-12-17 — ночные часы на жилых улицах 1.1.0
 
-[Расчётные участки](layers/residential-sections__spb-center__v1.1.0.geojson). Ночные часы за неделю на 100 м и индекс к средней по жилым улицам. 138 участков без расписаний. [Методика](RESIDENTIAL_SECTIONS.md) Сохранены все 2 012 геометрий и прежние атрибуты. По 3 838 известным расписаниям учтено 19 619,5 часа за неделю. SHA-256 `b5ca9db9f688946d760f3a07e213e59dda808ad8b995a72be2a8d2ec39f592b7`.
+[Расчётные участки](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.1.0.geojson). Ночные часы за неделю на 100 м и индекс к средней по жилым улицам. 138 участков без расписаний. [Методика](RESIDENTIAL_SECTIONS.md) Сохранены все 2 012 геометрий и прежние атрибуты. По 3 838 известным расписаниям учтено 19 619,5 часа за неделю. SHA-256 `b5ca9db9f688946d760f3a07e213e59dda808ad8b995a72be2a8d2ec39f592b7`.
 
 ## 2026-12-17 — расчётные участки жилых улиц 1.0.0
 
-[GeoJSON](layers/residential-sections__spb-center__v1.0.0.geojson). 2 012 участков 222 жилых осей. Индекс по фактической длине окна до 400 м. Полнота POI неизвестна. [Методика](RESIDENTIAL_SECTIONS.md) Из 9 875 точек центра к осям отнесено 6 416, в среднем 6,399 на 100 м. Расписание не использовано. SHA-256 `2238277c1a477f029e9739a695119a2ff21202fa4d9c1e9d62f42fa31421caff`.
+[GeoJSON](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.0.0.geojson). 2 012 участков 222 жилых осей. Индекс по фактической длине окна до 400 м. Полнота POI неизвестна. [Методика](RESIDENTIAL_SECTIONS.md) Из 9 875 точек центра к осям отнесено 6 416, в среднем 6,399 на 100 м. Расписание не использовано. SHA-256 `2238277c1a477f029e9739a695119a2ff21202fa4d9c1e9d62f42fa31421caff`.
 
 ## 2026-12-17 — транзитность жилых улиц
 
-Непрерывные оси жилых улиц 1.3.0 получили два числовых поля `choice` (вся сеть) и `choice_800` (800 м по сети). Оба заполнены у 221 из 222 осей. Геометрии, идентификаторы и прежние атрибуты версии 1.2.1 сохранены. SHA-256 `f8559f6a034db785c249c33af17a8419d74f0b3d7f98509e5d731b92700f5723`. [Рабочий слой](layers/residential-continuous__spb-center__v1.3.0.geojson).
+Непрерывные оси жилых улиц 1.3.0 получили два числовых поля `choice` (вся сеть) и `choice_800` (800 м по сети). Оба заполнены у 221 из 222 осей. Геометрии, идентификаторы и прежние атрибуты версии 1.2.1 сохранены. SHA-256 `f8559f6a034db785c249c33af17a8419d74f0b3d7f98509e5d731b92700f5723`. [Рабочий слой](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.3.0.geojson).
 
 ## 2026-12-17 — транспорт, ingest-0018–0027
 
@@ -93,17 +112,17 @@
 
 ## 2026-12-17 — ручные правки ingest-0017 и residential-continuous 1.2.1
 
-[Снимок пользователя из current](originals/ingest-0017/residential-continuous__spb-center__v1.2.0__clean.geojson) сохранён без изменений, SHA-256 `8ec3586fb30e65e19b625397a2aafb186972da7366454a8d65a6893d9aa40e0f`. Девять изменённых геометрий и пять удалений относительно 1.2.0. В [рабочей копии](layers/residential-continuous__spb-center__v1.2.1.geojson) 222 объекта, 100,267 км. Сохранены координаты, идентификаторы и схема. По геометрии уточнено семь длин geom_len_m. Проверено совпадение с [версией 1.2.1](layers/residential-continuous__spb-center__v1.2.1.geojson), SHA-256 `afca43a738ad7d0d2c3f3a9375ea33bfc1bfd18d06f3c87ae29e315202474936`. [Методика](RESIDENTIAL_STREETS.md).
+[Снимок пользователя из current](originals/ingest-0017/residential-continuous__spb-center__v1.2.0__clean.geojson) сохранён без изменений, SHA-256 `8ec3586fb30e65e19b625397a2aafb186972da7366454a8d65a6893d9aa40e0f`. Девять изменённых геометрий и пять удалений относительно 1.2.0. В [рабочей копии](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.2.1.geojson) 222 объекта, 100,267 км. Сохранены координаты, идентификаторы и схема. По геометрии уточнено семь длин geom_len_m. Проверено совпадение с [версией 1.2.1](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.2.1.geojson), SHA-256 `afca43a738ad7d0d2c3f3a9375ea33bfc1bfd18d06f3c87ae29e315202474936`. [Методика](RESIDENTIAL_STREETS.md).
 
 ## 2026-12-17 — ручные правки ingest-0016 и residential-continuous 1.2.0
 
 Сохранён [точный снимок рабочей версии с правками пользователя](originals/ingest-0016/residential-continuous__spb-center__v1.1.0__clean.geojson), SHA-256 `f316e94c629720f0620c6a3aaa7f1623eb918391e3c545ff86ae11571904c4a3`. Вход через current, 279 записей, прежняя схема из восьми полей. 28 изменений геометрии свыше 1 см и одна пустая геометрия cont-0027. Все 278 непустых линий учтены. Пустая запись осталась в архиве. Слой frontage без изменений.
 
-Восстановлены 38 связей вдоль улиц и набережных и 67 отрезков на примыканиях по всей территории. [Рабочий слой](layers/residential-continuous__spb-center__v1.2.0.geojson) и [версия 1.2.0](layers/residential-continuous__spb-center__v1.2.0.geojson) идентичны, SHA-256 `6a36d43a5e73829aee4b8877a4a4cca97f56196ae422e255496286ae3bbd0019`. 227 объектов, 100,512 км. [Методика и ограничения](RESIDENTIAL_STREETS.md). Версия 1.1.0 сохранена в layers.
+Восстановлены 38 связей вдоль улиц и набережных и 67 отрезков на примыканиях по всей территории. [Рабочий слой](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.2.0.geojson) и [версия 1.2.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.2.0.geojson) идентичны, SHA-256 `6a36d43a5e73829aee4b8877a4a4cca97f56196ae422e255496286ae3bbd0019`. 227 объектов, 100,512 км. [Методика и ограничения](RESIDENTIAL_STREETS.md). Версия 1.1.0 сохранена в layers.
 
 ## 2026-12-17 — residential-continuous 1.1.0
 
-Восстановлены 28 связей (+3,043 км). Улицы и набережные объединены в 279 объектов, 90,392 км. Сохранены [версия 1.0.0](layers/residential-continuous__spb-center__v1.0.0.geojson) и неизменный frontage. [Методика и отчёты](RESIDENTIAL_STREETS.md). SHA-256 current и layers совпадают, `e5d3f3940be74f11f80034b89d704dc3252195c96d34f227ddfedc8d4bb33c43`.
+Восстановлены 28 связей (+3,043 км). Улицы и набережные объединены в 279 объектов, 90,392 км. Сохранены [версия 1.0.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.0.0.geojson) и неизменный frontage. [Методика и отчёты](RESIDENTIAL_STREETS.md). SHA-256 current и layers совпадают, `e5d3f3940be74f11f80034b89d704dc3252195c96d34f227ddfedc8d4bb33c43`.
 
 ## 2026-12-17 — две версии улиц с жилой застройкой
 

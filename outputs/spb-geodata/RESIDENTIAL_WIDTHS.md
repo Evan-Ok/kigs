@@ -22,7 +22,7 @@
 
 ## 2026-12-17 — ширина на границе территории
 
-[Continuous 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
+[Continuous 1.4.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.3.geojson) · [Sections 1.3.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.3.geojson) · [Проверка восьми осей](reports/residential-width-edge-v1.3.3.csv) · [Скрипт](../../work/residential_edge_widths.py)
 
 Для пропусков у границы применены 46 630 контуров basemap-buildings 1.0.0 без обрезки по проектной границе. Прежние группы, поиск по 80 м, модальная оценка и пороги сохранены. Расстояние до границы определено по ближайшему центру сечения. Изменены только street_width_m и width_status на трёх осях и 40 секциях. Некрасова 21 м, Бородинская 22 м и Моисеенко 21 м. На последних двух доля сечений около выбранной ширины 34,7 % и 17,9 %, статус review. У 5 осей (17 секций) недостаточно измерений, включая Синопскую, где ограничивающим фактором является расстояние до берега. Геометрии и отдельный слой buildings-enriched не менялись.
 
@@ -30,11 +30,11 @@
 
 По разметке пользователя исключена ось cont-0033 у Никольского сада (175,63 м, 4 секции, набережная канала Грибоедова). Промежуточные версии continuous 1.4.1 и sections 1.3.1 сохранены в layers. У Воронежской cont-0121 убран хвост вдоль Обводного канала, ось продолжена до пересечения с cont-0022. Длина уменьшена на 33,16 м. Исключена cont-0121-01-001, удлинена до нового стыка cont-0121-01-002. Прочие геометрии сохранены. Боровая примыкала корректно. В проекте проверки набережные рисуются поверх улиц.
 
-[Continuous 1.4.2](layers/residential-continuous__spb-center__v1.4.2.geojson) — 221 ось. [Sections 1.3.2](layers/residential-sections__spb-center__v1.3.2.geojson) — 2 007 секций. [Связи](reports/residential-links-v1.3.2.csv) пересчитаны для 100 057,778 м. Учтены 6 415 POI, 302 бара, паба и клуба, 19 577,5 ночного часа за неделю. Обновлены окна и индексы. Ширина Воронежской сохранена 28 м, исходные living_count и source_m не переоценивались. [Исключение оси](../../work/exclude_cont_0033.py) и [исправление стыка](../../work/obvodny_junction.py) применять после исторических расчётов.
+[Continuous 1.4.2](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.2.geojson) — 221 ось. [Sections 1.3.2](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.2.geojson) — 2 007 секций. [Связи](reports/residential-links-v1.3.2.csv) пересчитаны для 100 057,778 м. Учтены 6 415 POI, 302 бара, паба и клуба, 19 577,5 ночного часа за неделю. Обновлены окна и индексы. Ширина Воронежской сохранена 28 м, исходные living_count и source_m не переоценивались. [Исключение оси](../../work/exclude_cont_0033.py) и [исправление стыка](../../work/obvodny_junction.py) применять после исторических расчётов.
 
 ## Предыдущие расчёты
 
-[Расчётные участки 1.4.0](layers/residential-sections__spb-center__v1.4.0.geojson) · [Непрерывные оси 1.4.3](layers/residential-continuous__spb-center__v1.4.3.geojson) · [Группы и покрытие](reports/residential-width-groups-v1.3.0.csv) · [Расчёт](../../work/residential_widths.py)
+[Расчётные участки 1.4.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) · [Непрерывные оси 1.4.3](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-continuous__spb-center__v1.4.3.geojson) · [Группы и покрытие](reports/residential-width-groups-v1.3.0.csv) · [Расчёт](../../work/residential_widths.py)
 
 - street_width_m — характерная ширина между контурами зданий по обе стороны улицы.
 - embankment_width_m — от здания со стороны суши до ближайшей границы воды на противоположной стороне оси. Это геометрическая оценка берега. Положение парапета отдельно не проверялось.

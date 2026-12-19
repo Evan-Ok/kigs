@@ -8,7 +8,7 @@ H/W рассчитано у 2 001 секции, из них 1 412 с двух с
 
 ## Исходный расчёт 1.4.0
 
-[Архив расчёта](layers/residential-sections__spb-center__v1.4.0.geojson) · [Предыдущая версия](layers/residential-sections__spb-center__v1.3.3.geojson) · [Сводка](reports/residential-hw-v1.4.0.json) · [Связи с фасадами](reports/residential-hw-links-v1.4.0.csv) · [Скрипт](../../work/residential_hw.py)
+[Архив расчёта](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.4.0.geojson) · [Предыдущая версия](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/residential-sections__spb-center__v1.3.3.geojson) · [Сводка](reports/residential-hw-v1.4.0.json) · [Связи с фасадами](reports/residential-hw-links-v1.4.0.csv) · [Скрипт](../../work/residential_hw.py)
 
 H/W показывает, как оценочная высота застройки соотносится с шириной улицы в данной секции. При H/W = 1 высота равна ширине. Это отдельный показатель. В [пробном расчёте конфликтности](CONFLICT_TRIAL.md) для улиц принят множитель от 0,9 до 1,1, для набережных — 1. По решению пользователя при `hw_ratio IS NULL` в будущей модели применять нейтральный множитель 1. Исходное отношение оставлять пустым.
 

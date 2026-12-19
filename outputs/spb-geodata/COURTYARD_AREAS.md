@@ -2,7 +2,7 @@
 
 Создано 2026-12-02 по запросу пользователя для первого просмотра результата.
 
-Рабочий файл: [дворовые территории](current/courtyard-areas__spb-center__v2.1.0__clean.geojson). Сохранённая версия: [1.0.0](layers/courtyard-areas__spb-center__v1.0.0.geojson).
+Рабочий файл: [дворовые территории](current/courtyard-areas__spb-center__v2.1.0__clean.geojson). Сохранённая версия: [1.0.0](https://github.com/Evan-Ok/kigs/blob/43ae16697a980920fd3be83ee2b6863ec60218f7/outputs/spb-geodata/layers/courtyard-areas__spb-center__v1.0.0.geojson).
 
 ## Ручные правки и историческая застройка — 2.1.0
 

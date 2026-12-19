@@ -2,6 +2,8 @@
 
 [Расчётные участки 1.5.1](current/residential-sections__spb-center__v1.5.1__clean.geojson) · [Методика](RESIDENTIAL_SECTIONS.md) · [Транспорт](TRANSPORT.md)
 
+На уровне улиц доступны [морфология](current/анализ%20улиц/README.md), [сервисы](current/анализ%20улиц/SERVICES.md) и [поправка на население](current/анализ%20улиц/POPULATION.md). [Расчёт движения](reports/transport-01/README.md) остаётся пробным. Для него выбран вариант без парковки.
+
 ## Рассчитаны
 
 | № | Показатель | Поле для карты | Как читать | Источник |

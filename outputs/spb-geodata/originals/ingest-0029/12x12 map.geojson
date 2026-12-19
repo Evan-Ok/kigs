@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "12x12 map",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"name":"Квадрат 12 × 12 км — центр Санкт-Петербурга","width_m":12000,"height_m":12000,"area_km2":144,"center_lon":30.3158,"center_lat":59.939,"center_landmark":"Дворцовая площадь","construction":"Local geodesic square, WGS84"},"geometry":{"type":"Polygon","coordinates":[[[30.233154462244038,59.87766536495586],[30.44746558816432,59.87766536495586],[30.447813611111773,59.985374259255536],[30.232806439296585,59.985374259255536],[30.233154462244038,59.87766536495586]]]}}
+]
+}
