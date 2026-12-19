@@ -1,8 +1,14 @@
 # История данных
 
+## 2026-12-19 — пересчёт морфологии дворов 1.1.0
+
+[GeoJSON](current/анализ%20дворов/courtyard-morphology__spb-center__v1.1.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-morphology__spb-center__v1.1.0__clean.qml) · [Методика](current/анализ%20дворов/README.md) · [Источник](reports/courtyard-areas__spb-center__v2.1.0__living-audit.geojson) · [Сопоставление частей](reports/courtyard-morphology-changes-v1.1.0.csv)
+
+После уточнения жилых территорий из 1 930 контуров версии 04 осталось 1 912 без изменений, 3 исключены целиком, 15 заменены 33 жилыми частями. В версии 05 заново рассчитаны пути и пропорции для 1 945 контуров площадью 216,27 га. Веса 60/40 сохранены. Среднее М из 100 изменилось с 21,67 до 21,59. Оба выпуска хранятся в layers. Исправленная копия исходных дворов сохранена для воспроизводимости в reports.
+
 ## 2026-12-19 — морфология жилых исторических дворов 1.0.0
 
-[GeoJSON](current/анализ%20дворов/courtyard-morphology__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-morphology__spb-center__v1.0.0__clean.qml) · [Методика и стиль](current/анализ%20дворов/README.md)
+[GeoJSON](layers/courtyard-morphology__spb-center__v1.0.0.geojson) · [QML](layers/courtyard-morphology__spb-center__v1.0.0.qml)
 
 В папке «анализ дворов» опубликована проба 04. Сохранены ID и геометрии 1 930 дворов с обоими признаками в courtyard-areas 2.1.0. Проходимость даёт до 60 баллов, пропорции до 40. Режим входа учтён только на сквозном маршруте. Шкала цветов совпадает со слоем улиц. Данные и стиль сохранены в layers.
 
