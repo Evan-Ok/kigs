@@ -1,0 +1,8 @@
+﻿old_osm_id;source_id;evidence;old_court_id;overlap_ratio;model_yard;courtyard_id
+node/6145478885;poi-54022;operator_entrance;court-0231;0.999327;yard-000023-0010;yard-000023-0011
+node/6145478885;n6145478885;operator_entrance;court-0231;0.999327;yard-000023-0010;yard-000023-0011
+node/13521660617;poi-147106;osm_entrance_in_or_at_court;court-0325;0.999697;yard-000029-0010-01;yard-000029-0010-01
+node/1286697482;poi-4127;osm_entrance_in_or_at_court;court-0074;0.999147;;yard-000010-0015
+node/1286697482;n1286697482;osm_entrance_in_or_at_court;court-0074;0.999147;;yard-000010-0015
+node/6202396898;poi-54643;osm_entrance_in_or_at_court;court-0071;0.998749;yard-000010-0001;yard-000010-0001
+node/6202396898;n6202396898;osm_entrance_in_or_at_court;court-0071;0.998749;yard-000010-0001;yard-000010-0001

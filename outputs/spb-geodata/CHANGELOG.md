@@ -1,5 +1,11 @@
 # История данных
 
+## 2026-12-19 — сервисы жилых исторических дворов 1.0.0
+
+[GeoJSON](current/анализ%20дворов/courtyard-services__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-services__spb-center__v1.0.0__clean.qml) · [Методика и стиль](current/анализ%20дворов/SERVICES.md) · [Проверка вариантов](reports/courtyard-services-scenarios-v1.0.0.csv)
+
+Для 1 945 дворов сохранены контуры и идентификаторы морфологии 1.1.0. Веса сервисов совпадают с улицами, 40 % за прочие заведения, 30 % за бары, пабы и клубы, 30 % за ночную работу. Плотности рассчитаны на 100 м фасадов. Из 1 451 точки NextGIS 1 407 предположительно отнесены по фасаду. В 1 418 дворах нет привязанных точек, нулевой балл выделен отдельно. Графики оценены независимо. Формула и ограничения сохранены с рабочей версией. Копии слоя и стиля сохранены в layers.
+
 ## 2026-12-19 — пересчёт морфологии дворов 1.1.0
 
 [GeoJSON](current/анализ%20дворов/courtyard-morphology__spb-center__v1.1.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-morphology__spb-center__v1.1.0__clean.qml) · [Методика](current/анализ%20дворов/README.md) · [Источник](reports/courtyard-areas__spb-center__v2.1.0__living-audit.geojson) · [Сопоставление частей](reports/courtyard-morphology-changes-v1.1.0.csv)

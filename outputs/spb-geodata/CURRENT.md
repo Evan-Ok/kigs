@@ -1,9 +1,10 @@
 # Актуальный рабочий набор
 
-Обновлено 2026-12-19. В `current/` — по одной актуальной версии каждого из 21 слоя. Версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
+Обновлено 2026-12-19. В `current/` — по одной актуальной версии каждого из 22 слоёв. Версии и исходники сохранены в `layers/` и `originals/`. Пометка `__clean` означает компактную схему, а не отсутствие ограничений анализа.
 
 | Слой | Рабочий файл | Версия в layers | Ограничения |
 |---|---|---|---|
+| courtyard-services | [GeoJSON](current/анализ%20дворов/courtyard-services__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-services__spb-center__v1.0.0__clean.qml) | [1.0.0](layers/courtyard-services__spb-center__v1.0.0.geojson) · [QML](layers/courtyard-services__spb-center__v1.0.0.qml) | Предварительная оценка S по 1 945 дворам. У 527 есть привязанные точки, у 491 из них основание только геометрическое по фасаду. [Методика и стиль](current/анализ%20дворов/SERVICES.md) |
 | courtyard-morphology | [GeoJSON](current/анализ%20дворов/courtyard-morphology__spb-center__v1.1.0__clean.geojson) · [QML](current/анализ%20дворов/courtyard-morphology__spb-center__v1.1.0__clean.qml) | [1.1.0](layers/courtyard-morphology__spb-center__v1.1.0.geojson) · [QML](layers/courtyard-morphology__spb-center__v1.1.0.qml) | 1 945 жилых исторических дворов, 216,27 га. [Уточнённые контуры](reports/courtyard-areas__spb-center__v2.1.0__living-audit.geojson). Проходимость 60 %, пропорции 40 %. Неизвестный режим допускает проход. [Методика и стиль](current/анализ%20дворов/README.md) |
 | street-morphology | [GeoJSON](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.geojson) · [QML](current/анализ%20улиц/street-morphology__spb-center__v1.0.0__clean.qml) | [1.0.0](layers/street-morphology__spb-center__v1.0.0.geojson) · [QML](layers/street-morphology__spb-center__v1.0.0.qml) | 233 группы ширины, 166 названий. Цвет по среднему М улицы. 55 оценок ширины требуют проверки. [Описание](current/анализ%20улиц/README.md) |
 | residential-sections | [residential-sections__spb-center__v1.5.1__clean.geojson](current/residential-sections__spb-center__v1.5.1__clean.geojson) | [1.5.1](layers/residential-sections__spb-center__v1.5.1.geojson) | 2 007 участков с шириной, 441 с отметкой `review`, 137 без расписаний. [Реестр показателей](INDICATORS.md) · [Методика](RESIDENTIAL_SECTIONS.md) · [Ширина](RESIDENTIAL_WIDTHS.md) · [H/W](RESIDENTIAL_HW.md) у 2 001 секции · [Население и фронт](RESIDENTIAL_POPULATION.md) |
@@ -32,6 +33,8 @@
 
 | Файл | Объектов | SHA-256 |
 |---|---:|---|
+| анализ дворов/courtyard-services__spb-center__v1.0.0__clean.geojson | 1 945 | `b971424b3d6c3ec68cf7d170073582f2a9d8ba48ae29c92820153bdcc5735b55` |
+| анализ дворов/courtyard-services__spb-center__v1.0.0__clean.qml | Стиль | `2bd616332d88a7f30b43d5f9a4fb4f6360a9a5837f3bf3b3c1bb9bca4f43a5a7` |
 | анализ дворов/courtyard-morphology__spb-center__v1.1.0__clean.geojson | 1 945 | `8fc523b762997fdfebe8bb323e363bbd99d2587132574e98d50741cd20ad3b72` |
 | анализ дворов/courtyard-morphology__spb-center__v1.1.0__clean.qml | Стиль | `988a70b282a5ad02dd5506a87c263ad936e935500899a878d7468254db16282a` |
 | анализ улиц/street-morphology__spb-center__v1.0.0__clean.geojson | 233 | `3e4d492405828649c2836ccdff877e7aad776ca5fff704b7b20d01ba17cbeb47` |
@@ -64,6 +67,6 @@
 
 Сотрудники и организации добавлены в buildings-enriched 3.2.0; исходный файл ingest-0011, метод и ограничения BUILDING_EMPLOYMENT.md.
 
-Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Морфология улиц с одноимённым стилем QGIS и описанием находится в [анализ улиц](current/анализ%20улиц/README.md). Морфология дворов, стиль QGIS и описание находятся в папке [анализ дворов](current/анализ%20дворов/README.md). Остальные слои находятся непосредственно в current/.
+Подложка размещена в current/подложки/: пять GeoJSON и пять одноимённых QML. Морфология улиц с одноимённым стилем QGIS и описанием находится в [анализ улиц](current/анализ%20улиц/README.md). В папке «анализ дворов» находятся [морфология](current/анализ%20дворов/README.md) и [сервисы](current/анализ%20дворов/SERVICES.md) со стилями QGIS. Остальные слои находятся непосредственно в current/.
 
 [Пробная оценка конфликтности](CONFLICT_TRIAL.md) опубликована в `reports/` и не дублирует рабочий слой. Исходная «Проба 01» основана на Sections 1.5.0. В `current` для новых расчётов используются Sections 1.5.1. Промежуточные расчёты [1.3.3](layers/residential-sections__spb-center__v1.3.3.geojson) и [1.4.0](layers/residential-sections__spb-center__v1.4.0.geojson) доступны в архиве версий. [Передача проекта](../../PROJECT_HANDOFF.md).
